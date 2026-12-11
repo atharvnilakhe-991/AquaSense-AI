@@ -1,0 +1,979 @@
+{
+  "task_id": "track_c_stage08_9_recovery",
+  "created_utc": "2026-12-08T13:52:25Z",
+  "duration_seconds": 164.44,
+  "script": "src/extensions/module_a_reliability/stage08_9_recovery/recover_stage08_9.py",
+  "baseline_classification": "parity_verified_new_experimental_baseline",
+  "frozen_input": {
+    "relative_path": "data/processed/advanced_ml/irregular_observation/groundwater_irregular_observation_features.csv",
+    "rows": 3844,
+    "cols": 31,
+    "wells": 170,
+    "sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+    "post_run_unchanged": true
+  },
+  "frozen_parity_references": {
+    "intervals_temporal": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_temporal.csv",
+      "sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "post_run_unchanged": true
+    },
+    "intervals_repeated": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_repeated.csv",
+      "sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "post_run_unchanged": true
+    },
+    "intervals_spatial": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_spatial.csv",
+      "sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "post_run_unchanged": true
+    },
+    "calibration_summary": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/calibration/conformal_calibration_summary.csv",
+      "sha256": "fce1b08b1bb7948fecb627d34d33bb07291853b59c7288e892566575240b988a",
+      "post_run_unchanged": true
+    },
+    "metrics_summary": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/evaluations/uncertainty_metrics_summary.csv",
+      "sha256": "d83e39198285c257383be6f72e3b8ac1c939289744eb1a6058dcccd0e85df998",
+      "post_run_unchanged": true
+    }
+  },
+  "model_count": 96,
+  "models": [
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/xgb_point_a3.ubj",
+      "bytes": 1763443,
+      "sha256": "8783dbc114e6efe792aced10d03ceef3ef9001b6c0c3493e8c1fb33bf287814f"
+    },
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/rf_reference_a3.joblib",
+      "bytes": 116417121,
+      "sha256": "a7d1eb014decf46db4bdd1c4bac58d074b5904b31902b735d4b310e245462671"
+    },
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/xgb_cqr_alpha_005.ubj",
+      "bytes": 536212,
+      "sha256": "b18f8dba22f86c69b6af8f30978f7b6e92c9623802e8f931b8eabb384e5bc659"
+    },
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/xgb_cqr_alpha_095.ubj",
+      "bytes": 524790,
+      "sha256": "f33ea21f792cb9ded411fe1b46c17c06cc1f0a06c0e5ffd81b9970ddfb5aa811"
+    },
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/xgb_cqr_alpha_0025.ubj",
+      "bytes": 534782,
+      "sha256": "1f0440d732ce00c14da225517cde5a2f7a4cdf1059a0946849ae22b6f7cfb836"
+    },
+    {
+      "regime": "Temporal_Holdout",
+      "split_id": "Temporal_2023_2024",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/temporal_holdout/Temporal_2023_2024/xgb_cqr_alpha_0975.ubj",
+      "bytes": 552943,
+      "sha256": "b8cdf4883a1de65e7f86a293ccf72f0083f1f63c005741a1fc93af8a0e558e0a"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/xgb_point_a3.ubj",
+      "bytes": 1671136,
+      "sha256": "722f1af038a76aa75976e94d605b4d92e17d49cbc438601658f5688a5789c29d"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/rf_reference_a3.joblib",
+      "bytes": 87032481,
+      "sha256": "80ac493e5cb392d10ce2745676f1b5f22a2db770d59e80012dca25fb9d8974ad"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/xgb_cqr_alpha_005.ubj",
+      "bytes": 521048,
+      "sha256": "03350177c88df1b244f88261aa7df0986608bf28851126a9a5816faa566c9194"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/xgb_cqr_alpha_095.ubj",
+      "bytes": 495685,
+      "sha256": "2d1fca113cad9521d04f3b40e8ce84d6d9f2a55c2db8a0343eddbab851c5112b"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/xgb_cqr_alpha_0025.ubj",
+      "bytes": 526757,
+      "sha256": "462b5e8bb82a9c71bfada61fe43d6558a26be9ed50f3b2db0c28b7187a0ddf6c"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_42",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_42/xgb_cqr_alpha_0975.ubj",
+      "bytes": 507179,
+      "sha256": "720656540c7f83bf2e3309866f160201d73ed6b6f49ce3301e0813623a0d88c4"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/xgb_point_a3.ubj",
+      "bytes": 1718944,
+      "sha256": "0c0822893a5cd771069d3f1ef9d3f4dc372f4e7be7f532a103ed3106c1cae88c"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/rf_reference_a3.joblib",
+      "bytes": 90064977,
+      "sha256": "68c5ee43e11633788c5b33f0f7a86873c0cbe321dc9ae19969ae9a8866a49e5e"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/xgb_cqr_alpha_005.ubj",
+      "bytes": 537572,
+      "sha256": "abbccd2cc30ab2c375480bb32c5830a2a8d2d22b57bd03464e4a536ee63d134e"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/xgb_cqr_alpha_095.ubj",
+      "bytes": 523428,
+      "sha256": "09f340c13883a8ff66ece3343f2c4f85ad9de60295a9743a1249ccd7a68e6871"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/xgb_cqr_alpha_0025.ubj",
+      "bytes": 535942,
+      "sha256": "5a04dea28cbedc671177ef9325e8db8897be59601cc1f6ee1cb696d3aaa496d9"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_101",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_101/xgb_cqr_alpha_0975.ubj",
+      "bytes": 549339,
+      "sha256": "cd6dce62031d2a2d9279bd67edfe274ae67c14709f34bbef5656928823b7d953"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/xgb_point_a3.ubj",
+      "bytes": 1698197,
+      "sha256": "dfb83b95575580b715016a48261ccb2bc253afe13b5ab06aa8f74bde489952b7"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/rf_reference_a3.joblib",
+      "bytes": 87882801,
+      "sha256": "f8d1dcb5144d08789dbbfeaf2fb7ce5e1fde4b5b8bfd4049268197433537e147"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/xgb_cqr_alpha_005.ubj",
+      "bytes": 521860,
+      "sha256": "619216e83858c6b4bdce67c37d3af4dd06eebbe0562043fc18fd740a104b4625"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/xgb_cqr_alpha_095.ubj",
+      "bytes": 533358,
+      "sha256": "de2c3cb2e1e24798f728b7287c39a255a611a3cc588f270bba272525ec55ac18"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/xgb_cqr_alpha_0025.ubj",
+      "bytes": 531314,
+      "sha256": "8983c3f37524466353693e94ccc143b8a48eebe38910f94ae0a86cb783987e4f"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_202",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_202/xgb_cqr_alpha_0975.ubj",
+      "bytes": 518669,
+      "sha256": "0405a05607079ccc5f1c111563c44652fb581f93d059ad5902c184d7037d438f"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/xgb_point_a3.ubj",
+      "bytes": 1682474,
+      "sha256": "8d04708e9b2a6c9a0efbe07bfaaa93fed6e7064314e428117a2f13f076f4aad5"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/rf_reference_a3.joblib",
+      "bytes": 85165377,
+      "sha256": "027b53d33ddef8fa0896c8522dc6b4cd8ece57b248099bb8894677a8cd004836"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/xgb_cqr_alpha_005.ubj",
+      "bytes": 516759,
+      "sha256": "e05a8b7dd7879e16fc347be929c2e513653d2dc71ac96ea196bcfb0078f50e07"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/xgb_cqr_alpha_095.ubj",
+      "bytes": 513568,
+      "sha256": "ab4a24bb9f08129efab66436c0c67b9f72100879927161d73ceb2253eb1a71db"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/xgb_cqr_alpha_0025.ubj",
+      "bytes": 522609,
+      "sha256": "f0698a605eab6d951576f261e059831dff2152b15eb848535d7a83ee5eba7f6e"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_303",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_303/xgb_cqr_alpha_0975.ubj",
+      "bytes": 528325,
+      "sha256": "95b9b5932df3fb6f4b4d8d069acdcfacd8645e6d2882cfd67d377ae57c75baca"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/xgb_point_a3.ubj",
+      "bytes": 1681195,
+      "sha256": "b2cccfa818d3bdf233e40124f70a94cda89be3c2056f261343a0997d22897729"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/rf_reference_a3.joblib",
+      "bytes": 87855297,
+      "sha256": "d85b352bd0384daee632fd192d2ade9ffe121cf4d7a6af5317adc86a12e55064"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/xgb_cqr_alpha_005.ubj",
+      "bytes": 534916,
+      "sha256": "70fe749c6eb48356b2066b45d2cc2ab4c323bcbac65e0d37ddd2b9ef773c9623"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/xgb_cqr_alpha_095.ubj",
+      "bytes": 527578,
+      "sha256": "60275dc87f16df4ba4267332577c769008af4126cf2ac9c0f6ec7580af4bd9ac"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/xgb_cqr_alpha_0025.ubj",
+      "bytes": 541450,
+      "sha256": "89f7d5bfeee3e29d8fc45c372294f364c018d7e921e85280e68973379c3c5f44"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_404",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_404/xgb_cqr_alpha_0975.ubj",
+      "bytes": 527918,
+      "sha256": "8b50a0cae62f73eab60073bede9549a1e04a0cc58f8d1ca8c60aaf498674d008"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/xgb_point_a3.ubj",
+      "bytes": 1693628,
+      "sha256": "0023069af1802d961e592e3ebac9b517ed0d364fed8ae4548208dc22dcd4df24"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/rf_reference_a3.joblib",
+      "bytes": 86065233,
+      "sha256": "8a95000d3775090e33dec6c175b2d5f51b178c924cef9e805b1632fbaf22de90"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/xgb_cqr_alpha_005.ubj",
+      "bytes": 529543,
+      "sha256": "40bd1ebecd374a23c52d2f30606d94f3014c6e02aeb52046d111de9341e8c878"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/xgb_cqr_alpha_095.ubj",
+      "bytes": 500240,
+      "sha256": "a36a204615298c94627115562a8eaba6fccb322b1ce4f24dce92260fc7134c55"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/xgb_cqr_alpha_0025.ubj",
+      "bytes": 532202,
+      "sha256": "838d0d1cc4645c8c4f82fda564cba2f9b5635802e62fc1926e55e9bc4df95ac9"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_505",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_505/xgb_cqr_alpha_0975.ubj",
+      "bytes": 542199,
+      "sha256": "ded9366c7f8ae9f098d4637f41911d1006fe51fe4e2f579606c6fbf94e6cf4bf"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/xgb_point_a3.ubj",
+      "bytes": 1723237,
+      "sha256": "d9aad4b1f16eefbe6631fad04950994c37e5cf0ba9c97317d948de19586a7be6"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/rf_reference_a3.joblib",
+      "bytes": 88080945,
+      "sha256": "21542b60106935db7a1d5a3516aa67f1a37ea0d5c920185dff5a07c6150d4e71"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/xgb_cqr_alpha_005.ubj",
+      "bytes": 529340,
+      "sha256": "97be6ad06b1dddf287df17a7f297c446e4ed04edaf640db04a48a3563385586b"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/xgb_cqr_alpha_095.ubj",
+      "bytes": 510033,
+      "sha256": "8c2197b35f7f625af546ed11717c8ad4f32f763ac95398b9ab7f9f34de5df573"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/xgb_cqr_alpha_0025.ubj",
+      "bytes": 534310,
+      "sha256": "c9257cb05eb0e985b47d7456e41ef129c8f1f384f37deb0780851a29ab17daa4"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_606",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_606/xgb_cqr_alpha_0975.ubj",
+      "bytes": 531182,
+      "sha256": "39fe727b3723d0aaa4ad1fc5d776afac80f9dffa37e9ca6e96f72977ae81c16c"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/xgb_point_a3.ubj",
+      "bytes": 1714657,
+      "sha256": "4b837fa203b230307c8404686e3af21325e1e6b2d6080262b73b3f117c953591"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/rf_reference_a3.joblib",
+      "bytes": 88061073,
+      "sha256": "85d2964a443d86af1eab57f71e41b6233edd26c001c37edeaeb864d5ea285749"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/xgb_cqr_alpha_005.ubj",
+      "bytes": 511528,
+      "sha256": "2240b26b048d1f222a6c12c702efda488aa29c7f1c3d031b4f437a2fac7c9eab"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/xgb_cqr_alpha_095.ubj",
+      "bytes": 507650,
+      "sha256": "c91c76ac8ab496c622578447d1617731f7aad395a97ceb782b5485f8466ee129"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/xgb_cqr_alpha_0025.ubj",
+      "bytes": 516490,
+      "sha256": "6d1c2e0e28c9e432cce9e7bffcd0fbcb22b83a368688f95e25c35a4857c9ab8f"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_707",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_707/xgb_cqr_alpha_0975.ubj",
+      "bytes": 518807,
+      "sha256": "c24f9bdda0c9236878635147cf1edf8a4a4f4d9b47a55eda6eda094f44be35e6"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/xgb_point_a3.ubj",
+      "bytes": 1679757,
+      "sha256": "61afa921b69ed38c129bd8532f605dbdb884f3d8f63c311b67f721af359bcb14"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/rf_reference_a3.joblib",
+      "bytes": 86067393,
+      "sha256": "f252ff8467bcc7e028e08313af98acc36b81a9d6e8deffc695d9d6a4ec69408c"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/xgb_cqr_alpha_005.ubj",
+      "bytes": 531248,
+      "sha256": "b5f952e1b68fbe87fa6e2bd1bd643daa708377ae476688853dc9fa61d16ac6d5"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/xgb_cqr_alpha_095.ubj",
+      "bytes": 551786,
+      "sha256": "5779e4b8ce88169950f30d30fff533a5924b19e1aac43e809f0d1bb7c6783ac2"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/xgb_cqr_alpha_0025.ubj",
+      "bytes": 539546,
+      "sha256": "9c026f15ea718b5ebff2a92b7c50b0480da38dc4fc0332dc171249b241199c36"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_808",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_808/xgb_cqr_alpha_0975.ubj",
+      "bytes": 552872,
+      "sha256": "e4f4fdca3aff2b76f3b5059d0ca9876be95d1aeba02b6bb1165bf322c4d1560a"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/xgb_point_a3.ubj",
+      "bytes": 1706221,
+      "sha256": "9919ee92f1ca6831d0a5bcedfaa61b54c19efadadc7eb6d5c190ce450e09e86d"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/rf_reference_a3.joblib",
+      "bytes": 91060737,
+      "sha256": "04c3d5473e937c8cc91f6448510a356dcb0feeffb0b7a8b7fdf3f57b04d99ccd"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/xgb_cqr_alpha_005.ubj",
+      "bytes": 530020,
+      "sha256": "98ac593655b5a0f1ff5fa16a76fcd2bdbfec6fd148304a0fb0c22a8e6b97ec64"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/xgb_cqr_alpha_095.ubj",
+      "bytes": 542876,
+      "sha256": "0f852c37ce19520862ae87424f5eaa7dbb20e1e9c24931fd93ebd8958338ae5c"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/xgb_cqr_alpha_0025.ubj",
+      "bytes": 532946,
+      "sha256": "a9c005d72bcf8e0140e1907cbd92f728b5c1d1aeaa0af00c4264da2bbd09d56d"
+    },
+    {
+      "regime": "Repeated_Grouped_Well",
+      "split_id": "Seed_909",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/repeated_grouped_well/Seed_909/xgb_cqr_alpha_0975.ubj",
+      "bytes": 542945,
+      "sha256": "d5c27a985c1068f980f1b9cc10b8d3a81bc57c4f398d3d82a99127e2664ed4d9"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/xgb_point_a3.ubj",
+      "bytes": 1707102,
+      "sha256": "08e277a2a0a9790487968b35187576796b38569b985377aaad2eb902cde393c1"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/rf_reference_a3.joblib",
+      "bytes": 89958705,
+      "sha256": "2cba21be4facc4d1bf6ffe59684b856ed2f69856d34aa731b6cb8789d1e9c3e1"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/xgb_cqr_alpha_005.ubj",
+      "bytes": 526484,
+      "sha256": "3780e7c8e50535ada69a0fe02f55f1bd0b5e52a6f6d9d5eaeee732f1fae16719"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/xgb_cqr_alpha_095.ubj",
+      "bytes": 550562,
+      "sha256": "8d4261473831378c10c51230b1989b29bfb4c088ac4936ca6ad49e8a6869f9cf"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/xgb_cqr_alpha_0025.ubj",
+      "bytes": 532878,
+      "sha256": "59241127310a1c81a55198476a847f080388e112c3e1d1576874e8f7bb8dabe9"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_0",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_0/xgb_cqr_alpha_0975.ubj",
+      "bytes": 559539,
+      "sha256": "f403f8c41a63132e18c3315385b87dc48e806df79feb3ffabb8075d6b5ac796f"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/xgb_point_a3.ubj",
+      "bytes": 1660441,
+      "sha256": "65e0894262d0c74feacd6a4f035db20ed60be9b2d73687b642b2f0a45fef7846"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/rf_reference_a3.joblib",
+      "bytes": 88926081,
+      "sha256": "5a65048740aceec2ec8b5827a7789ce441d90b242ac8e9e3b5cdef641341f527"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/xgb_cqr_alpha_005.ubj",
+      "bytes": 563068,
+      "sha256": "eff7ab18aa3d0215b76f1915b65b7b31b8ab70bd4c5bb776777f730cf1c6f4a1"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/xgb_cqr_alpha_095.ubj",
+      "bytes": 513162,
+      "sha256": "29b9b8a4005e7bfde89db324069dc1aed1d73c6df61af692debbe75c21c82819"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/xgb_cqr_alpha_0025.ubj",
+      "bytes": 573610,
+      "sha256": "c4aade27ee1d5018260fda22374ec7deb8e32ee81f08a2949c9459099b3b57d9"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_1",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_1/xgb_cqr_alpha_0975.ubj",
+      "bytes": 562531,
+      "sha256": "9d647b52c8d9293a9417cb8ba4cd44e930869599cb727d23120ba8b238d5fe9e"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/xgb_point_a3.ubj",
+      "bytes": 1705673,
+      "sha256": "2ca78a00de80f0d6f8dffe3aaf5f9d93fe864abe5e4e2f427a1179cb5fb18891"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/rf_reference_a3.joblib",
+      "bytes": 85112097,
+      "sha256": "71192bc7ab3d4dbdb6fe57dd2493067cfb6ed874f042ee6c63a1bb38007f7a18"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/xgb_cqr_alpha_005.ubj",
+      "bytes": 519072,
+      "sha256": "e09b6f1ca10a8fed05cda84e04e65e17c2c45294852e35510d895553f5b8be38"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/xgb_cqr_alpha_095.ubj",
+      "bytes": 514519,
+      "sha256": "bf02596ef29f77014d9c8a4fba415c288dfc8850df5aedb81b454169f2c1ce94"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/xgb_cqr_alpha_0025.ubj",
+      "bytes": 516897,
+      "sha256": "124aa160397ecab359b77042f7055b6b9cab2c988f0fc01247a0cad6a2bc651b"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_2",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_2/xgb_cqr_alpha_0975.ubj",
+      "bytes": 544372,
+      "sha256": "a38a02497ccdad62944a8c908911a0c4ce18c4a1ac362b1549604d4fbf0aeec4"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/xgb_point_a3.ubj",
+      "bytes": 1740096,
+      "sha256": "572bc571af908546c947b22d26a7319ccb9ca70c74367aa63fa58a6afdfa3c22"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/rf_reference_a3.joblib",
+      "bytes": 83702913,
+      "sha256": "6ff8c8ed2e68a6fcc05ec24c0667a65936ae3e667d452d66a790f5b997ef6f3d"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/xgb_cqr_alpha_005.ubj",
+      "bytes": 520501,
+      "sha256": "ac29bb3915f686cb23538b3e71b15497d938afb62a6fc3aa0cb05bdc73f4f595"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/xgb_cqr_alpha_095.ubj",
+      "bytes": 540837,
+      "sha256": "0ff594019aa17c105ddd0bf9013d5f20d3192a5b6526e3048c3b587b83c92195"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/xgb_cqr_alpha_0025.ubj",
+      "bytes": 517104,
+      "sha256": "c9e922df576d232919a6f9af3aea0aad09429d4f352e956139b7180f4ec95224"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_3",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_3/xgb_cqr_alpha_0975.ubj",
+      "bytes": 532403,
+      "sha256": "2e122106f548aa66cc6e8a456d7e524efdf9f03163caa7d4248dfb6ae0f6dc24"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "xgb_point_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/xgb_point_a3.ubj",
+      "bytes": 1668123,
+      "sha256": "56589321319fa5785d2d49b149a5ae3498b7b020cb2d322a7ebb678938c3b38e"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "rf_reference_a3",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/rf_reference_a3.joblib",
+      "bytes": 87132273,
+      "sha256": "f18527f8d860deb5e216be2c7c54110266b4b7a90f51bfa61afdf32ca5f48084"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "xgb_cqr_alpha_005",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/xgb_cqr_alpha_005.ubj",
+      "bytes": 531515,
+      "sha256": "507d967c5e6333af9a5a301ed9b2ffc7ad42b1995debc73e330a7001050d0220"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "xgb_cqr_alpha_095",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/xgb_cqr_alpha_095.ubj",
+      "bytes": 537980,
+      "sha256": "d2e639570d05f0d69927fc32b10c1690db270b730f96856e1407c20a7ce65663"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "xgb_cqr_alpha_0025",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/xgb_cqr_alpha_0025.ubj",
+      "bytes": 534645,
+      "sha256": "4b6a1f98b9480ff46e5ce9dcf5cf6e1eb8d8616ebf6dc373ae5ff815092bcd17"
+    },
+    {
+      "regime": "Spatial_Cluster",
+      "split_id": "Cluster_4",
+      "estimator": "xgb_cqr_alpha_0975",
+      "relative_path": "models/extensions/stage08_9_recovery/spatial_cluster/Cluster_4/xgb_cqr_alpha_0975.ubj",
+      "bytes": 541449,
+      "sha256": "b2fa07b5ffc47ef1edd5b87d0318fcab9f981a21635d7da9a45d33df91f1a268"
+    }
+  ],
+  "outputs": [
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/baseline_parity_report.csv",
+      "type": "csv",
+      "rows": 676,
+      "bytes": 94324,
+      "sha256": "35cebdd75ba3dc0a197e90f687b20816221e71ec85fd5885f5c4e2985af7e5d1"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/baseline_parity_summary.json",
+      "type": "json",
+      "rows": null,
+      "bytes": 406,
+      "sha256": "7c0f74f8b0968e0868c3926b3aa2ba661dbc6d53e36c471d9f20f1a6cadef2d8"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/calibration_summary_historical08_9.csv",
+      "type": "csv",
+      "rows": 16,
+      "bytes": 3943,
+      "sha256": "92ebf41de9f52a09138490bdcd7a9876c77c254f8da6a401d9a2c44b3eaa2cfa"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/calibration_summary_standard_conformal.csv",
+      "type": "csv",
+      "rows": 16,
+      "bytes": 3412,
+      "sha256": "0ee6465b29739b3053651b675ff55285b9e3022bdc359b60af83230c0a19baf3"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_repeated.csv",
+      "type": "csv",
+      "rows": 6247,
+      "bytes": 1204229,
+      "sha256": "eaaca87f8fd8c672b6b9e856e585d00e7d8c0267273b9039eb087206d1a3d930"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_spatial.csv",
+      "type": "csv",
+      "rows": 3272,
+      "bytes": 614053,
+      "sha256": "0b3f640ee2c9a34c44af9f259d5240c030709d18634704f2104a90666a24d4d1"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_temporal.csv",
+      "type": "csv",
+      "rows": 409,
+      "bytes": 81294,
+      "sha256": "8e0e0c828fdeb038d6b05118d305e6beb5b8abef1ead16d90d6bf81f1ea9146c"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_repeated.csv",
+      "type": "csv",
+      "rows": 6247,
+      "bytes": 886897,
+      "sha256": "60b9463358ec0f3fca7506f5dc3a95fc9da3fcbfef4eaca09e69bd73c891ccd3"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_spatial.csv",
+      "type": "csv",
+      "rows": 3272,
+      "bytes": 449108,
+      "sha256": "75efe5ca8e63478f98de50e794f03db886a6c3a2383245e93b5d482527bc8764"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_temporal.csv",
+      "type": "csv",
+      "rows": 409,
+      "bytes": 60657,
+      "sha256": "3428a4c3f2a46126b76065890d1a49d66f1cb0fa10961e05840d24a637d4439f"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/environment_manifest.json",
+      "type": "json",
+      "rows": null,
+      "bytes": 576,
+      "sha256": "d0a0782a5734b40b39745591d618a85f0306ba9d89b5136f33d7d81d01f9208f"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/evaluation_metrics_summary.csv",
+      "type": "csv",
+      "rows": 24,
+      "bytes": 16315,
+      "sha256": "a54146ce7706f3923628201d0b3cd1b7cb446136e7264a203639e84a862e6b21"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/execution_log.txt",
+      "type": "txt",
+      "rows": null,
+      "bytes": 3585,
+      "sha256": "e189e1a33ccc13e0499fa07ef07516d8918fbd6b2daa8fb4025048b62fcd8966"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/model_config_snapshot.json",
+      "type": "json",
+      "rows": null,
+      "bytes": 2335,
+      "sha256": "ab92230ccfce71eba1f6759a3c93f784c5198fc8df0a39204d4aa9e56cc96049"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_repeated.csv",
+      "type": "csv",
+      "rows": 7788,
+      "bytes": 4788908,
+      "sha256": "07184e45a1ad9f3eecde0b2d6fd1f2dfcb79ff6409df14cbaefe1d33b2d3f4bb"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_spatial.csv",
+      "type": "csv",
+      "rows": 3844,
+      "bytes": 2416862,
+      "sha256": "345ed3aa90a84de894ff960414ad0e6fc38455e4d3c4a588ac0d45116d8c922d"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_temporal.csv",
+      "type": "csv",
+      "rows": 188,
+      "bytes": 115854,
+      "sha256": "58342b2becc8fe1be9f812597aa61e0d45ddb35230682c17102322d18281ae1a"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/split_membership_repeated.csv",
+      "type": "csv",
+      "rows": 38440,
+      "bytes": 3178328,
+      "sha256": "e5e128d8ce7b803dcc964f7046cb762cccd0c55e8cb5f7ac553b3897010dcf34"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/split_membership_spatial.csv",
+      "type": "csv",
+      "rows": 19220,
+      "bytes": 1494781,
+      "sha256": "aed189379bcbe10c8823a8cb165fd3fb809a4698f4b5c3b00c35e87c975541e7"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/split_membership_temporal.csv",
+      "type": "csv",
+      "rows": 3844,
+      "bytes": 338535,
+      "sha256": "b6264e6fef53c82f6002f17d6618061b4b0a7c9834f4ba3eeaf755ff85b165e4"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/warm_vs_cold_comparison.csv",
+      "type": "csv",
+      "rows": 6,
+      "bytes": 4394,
+      "sha256": "c9eadad89d94fa13c48199e541765ad6f7c1fb2f1045a3d783704960f8280f60"
+    }
+  ],
+  "parity_summary": {
+    "total_checks": 676,
+    "grade_counts": {
+      "A": 199,
+      "B": 473,
+      "C": 0,
+      "D": 0,
+      "E": 4
+    },
+    "max_point_pred_diff_ft": {
+      "Temporal_Holdout": 2.842170943040401e-14,
+      "Repeated_Grouped_Well": 5.684341886080802e-14,
+      "Spatial_Cluster": 5.684341886080802e-14
+    },
+    "max_eval_mae_diff_ft": 4.925792161536435e-05,
+    "max_eval_picp90_diff": 4.913494809688501e-05
+  }
+}

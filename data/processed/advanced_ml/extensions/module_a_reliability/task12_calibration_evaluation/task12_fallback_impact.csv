@@ -1,0 +1,13 @@
+Approach,Fallback_Status,Audit_Records
+A1,Merge_Adjacent,32
+A1,None (Standard_No_Fallback),16
+A1,Cold_Pooled_Fallback,1
+A2,None (Standard_No_Fallback),16
+A2,Merge_Adjacent,4
+A2,Cold_Pooled_Fallback,1
+A3,Exact_Combined,296
+A3,Merge_Adjacent_Staleness,252
+A3,Fallback_All_Calibration_Historical,32
+A3,Cold_Start_Preserved_Below_Min,32
+A3,Merge_Adjacent_History,16
+A3,Fallback_History_Group_A2,4

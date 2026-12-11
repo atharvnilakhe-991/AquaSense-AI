@@ -1,0 +1,204 @@
+{
+  "task_id": "module_a_task08_global_conformal_a0",
+  "created_utc": "2026-12-08T14:20:51Z",
+  "duration_seconds": 0.957,
+  "script": "src/extensions/module_a_reliability/task08_global_conformal.py",
+  "script_sha256": "a7f9be77f6f515bcab3b089af9f044217e5803d1ed062d3b95b539d6f626fe37",
+  "calibrated_model": "XGBRegressor_A3",
+  "environment": {
+    "python_version": "3.13.7",
+    "numpy_version": "2.5.2",
+    "pandas_version": "3.0.5"
+  },
+  "inputs": {
+    "dcal_residuals_temporal": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_temporal.csv",
+      "rows": 409,
+      "cols": 12,
+      "bytes": 60657,
+      "sha256": "3428a4c3f2a46126b76065890d1a49d66f1cb0fa10961e05840d24a637d4439f",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "dcal_residuals_repeated": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_repeated.csv",
+      "rows": 6247,
+      "cols": 12,
+      "bytes": 886897,
+      "sha256": "60b9463358ec0f3fca7506f5dc3a95fc9da3fcbfef4eaca09e69bd73c891ccd3",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "dcal_residuals_spatial": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_residuals_spatial.csv",
+      "rows": 3272,
+      "cols": 12,
+      "bytes": 449108,
+      "sha256": "75efe5ca8e63478f98de50e794f03db886a6c3a2383245e93b5d482527bc8764",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "dcal_cqr_scores_temporal": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_temporal.csv",
+      "rows": 409,
+      "cols": 13,
+      "bytes": 81294,
+      "sha256": "8e0e0c828fdeb038d6b05118d305e6beb5b8abef1ead16d90d6bf81f1ea9146c",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "dcal_cqr_scores_repeated": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_repeated.csv",
+      "rows": 6247,
+      "cols": 13,
+      "bytes": 1204229,
+      "sha256": "eaaca87f8fd8c672b6b9e856e585d00e7d8c0267273b9039eb087206d1a3d930",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "dcal_cqr_scores_spatial": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/dcal_cqr_scores_spatial.csv",
+      "rows": 3272,
+      "cols": 13,
+      "bytes": 614053,
+      "sha256": "0b3f640ee2c9a34c44af9f259d5240c030709d18634704f2104a90666a24d4d1",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "prediction_intervals_temporal": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_temporal.csv",
+      "rows": 188,
+      "cols": 45,
+      "bytes": 115854,
+      "sha256": "58342b2becc8fe1be9f812597aa61e0d45ddb35230682c17102322d18281ae1a",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "prediction_intervals_repeated": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_repeated.csv",
+      "rows": 7788,
+      "cols": 45,
+      "bytes": 4788908,
+      "sha256": "07184e45a1ad9f3eecde0b2d6fd1f2dfcb79ff6409df14cbaefe1d33b2d3f4bb",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    },
+    "prediction_intervals_spatial": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/stage08_9_recovery/prediction_intervals_spatial.csv",
+      "rows": 3844,
+      "cols": 46,
+      "bytes": 2416862,
+      "sha256": "345ed3aa90a84de894ff960414ad0e6fc38455e4d3c4a588ac0d45116d8c922d",
+      "verified_pre_run": true,
+      "post_run_unchanged": true
+    }
+  },
+  "stage08_9_parity_max_abs_diff": {
+    "Lower_90": 8.526512829121202e-14,
+    "Upper_90": 8.526512829121202e-14,
+    "Lower_95": 8.526512829121202e-14,
+    "Upper_95": 8.526512829121202e-14,
+    "StdConf_Lower_90": 8.526512829121202e-14,
+    "StdConf_Upper_90": 8.526512829121202e-14,
+    "StdConf_Lower_95": 8.526512829121202e-14,
+    "StdConf_Upper_95": 1.1368683772161603e-13,
+    "CQR_Lower_90": 1.4210854715202004e-14,
+    "CQR_Upper_90": 1.4210854715202004e-14,
+    "CQR_Lower_95": 1.4210854715202004e-14,
+    "CQR_Upper_95": 1.4210854715202004e-14
+  },
+  "task7_thresholds": {
+    "warm_preferred": {
+      "min_rows": 50,
+      "min_wells": 25
+    },
+    "warm_acceptable": {
+      "min_rows": 30,
+      "min_wells": 15
+    },
+    "cold_dedicated": {
+      "min_rows": 30,
+      "min_wells": 30
+    },
+    "cold_constrained_95_tie_min": 15
+  },
+  "outputs": [
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_cqr_quantiles.csv",
+      "rows": 16,
+      "cols": 17,
+      "bytes": 3716,
+      "sha256": "68d49a969d7fed0cf76fe8dfed282a511e583efdde17264c8613c9ec56f1eda6"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_group_sizes.csv",
+      "rows": 48,
+      "cols": 12,
+      "bytes": 5949,
+      "sha256": "d62043425c0b8eb75f00854ca5b45d141c8db4ad409dd6a724d47e0ac9afaf6a"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_historical_quantiles.csv",
+      "rows": 32,
+      "cols": 15,
+      "bytes": 6162,
+      "sha256": "dfccf8f5d2ad4c46f200c8144bcbdcba780b5f76e6dfccf8634d875614d27485"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_intervals_repeated.csv",
+      "rows": 7788,
+      "cols": 48,
+      "bytes": 5248954,
+      "sha256": "8d08de03e40d11b2667776889e9cacd3c586cf603a5bda2f0150ab8a7f938bff"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_intervals_spatial.csv",
+      "rows": 3844,
+      "cols": 48,
+      "bytes": 2569813,
+      "sha256": "fec0ae8aa5278aef7ce0b6d91bb36c4b5b2c334e363b3fe1a9904a8b2562f92b"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_intervals_temporal.csv",
+      "rows": 188,
+      "cols": 48,
+      "bytes": 128170,
+      "sha256": "dea00da0eeb741e00aa1535c8a9578b9265b55734f0d2aa9763dcb4ef985f389"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_metrics_by_regime_cohort.csv",
+      "rows": 36,
+      "cols": 30,
+      "bytes": 14434,
+      "sha256": "d065368aee25460a925e518ba7d59d3ac72377ea6561e168f7cb7b4c5a22cf95"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_metrics_by_split.csv",
+      "rows": 192,
+      "cols": 32,
+      "bytes": 82058,
+      "sha256": "e2d4e9f75f91baf253688bab9cf1df0bba1bf2636819aaa9cad426d29ba6502b"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_quantile_method_comparison.csv",
+      "rows": 48,
+      "cols": 26,
+      "bytes": 17533,
+      "sha256": "a296b40a8992160d998955feae914bc9e6db76c218a56ab9a40afd2ce27a81cd"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_standard_quantiles.csv",
+      "rows": 32,
+      "cols": 15,
+      "bytes": 5434,
+      "sha256": "2bbc038eea2ede872a316bdda74feb131a8823fd65be7079c42c56c8886ccacc"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task08_global_conformal/task08_a0_warm_vs_cold_comparison.csv",
+      "rows": 12,
+      "cols": 28,
+      "bytes": 5335,
+      "sha256": "b4bcbea636d414bee841e7483c0490a1825b5f3a3ac2e43778b034a326d240d7"
+    }
+  ]
+}

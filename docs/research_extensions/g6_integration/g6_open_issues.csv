@@ -1,0 +1,6 @@
+Issue_ID,Severity,Description
+G6-O1,MEDIUM,src/App.jsx reads static src/data/*.js instead of apiService.js
+G6-O2,HIGH,"Member 4 research extensions (src/extensions/, data/.../extensions/, docs/research_extensions/, models/) are untracked in Git"
+G6-O3,HIGH,Task 19 Widest-Interval remains BLOCKED (0/18 feasible) and must not be exposed as executable
+G6-O4,MEDIUM,Live remote state not verified (git fetch prohibited in read-only Step 1)
+G6-O5,MEDIUM,No backend pytest API integration suite or frontend test runner currently exists

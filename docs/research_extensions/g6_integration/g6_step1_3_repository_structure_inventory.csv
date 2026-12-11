@@ -1,0 +1,14 @@
+Path,Tracked_In_Main,Role,Owner
+index.html,True,Active Standalone Production GIS Dashboard (calls /api/v1/*),Member 1
+src/App.jsx,True,Modular React Prototype UI (uses static src/data/*.js),Member 1
+src/services/apiService.js,True,Prototype React API Client (/api/v1/*),Member 1
+ml/amdfe/,True,"AMDFE v1/v2/v2.1/v2.2 Quality, Reliability & Fusion",Member 2
+app/main.py,True,FastAPI Application Entry Point,Member 3
+app/routers/dashboard_api.py,True,Dashboard REST Endpoints (/api/v1/*),Member 3
+app/services/data_adapter.py,True,Scientific Artifact Adapter Service,Member 3 / Member 4
+src/01..08_10_*.py,True,"Core ML, Irregular Obs, TreeSHAP XAI, Uncertainty, Recharge",Member 4
+src/extensions/,False,Module A (Tasks 5-12) & Module B (Tasks 17-23) Scripts (16 files),Member 4
+data/processed/advanced_ml/extensions/,False,Module A & Module B Manifest-Verified Artifacts (226 files),Member 4
+models/extensions/,False,Stage 08.9 Recovered Estimators (96 files),Member 4
+docs/research_extensions/,False,"Module A, Module B, Task 23 & G6 Reports/Reviews",Member 4
+external/,True,External Reference Documentation,Shared

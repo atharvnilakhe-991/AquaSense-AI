@@ -1,0 +1,10 @@
+Test ID,Category,Test,Expected result,Actual result,Status,Evidence
+REG-01,Backend,Full pytest suite (26 tests),26 passed 0 failed,26 passed 11 warnings (8.30s),PASS,task-2188
+REG-02,API,All 10 /api/v1/* GET endpoints,HTTP 200 OK,All 10 returned HTTP 200,PASS,step6_api_latency_security.json
+REG-03,API,Legacy ORM GET endpoints (/wells/ /groundwater/ /predictions/ /alerts/),401 on /wells/; 200 [] on others,401 / 200 [] observed,PASS,step6_api_latency_security.json
+REG-04,Security,SQLi & invalid parameter rejection,404/400 without stack trace,sqli=404; bad_regime=400; bad_budget=400,PASS,step6_api_latency_security.json
+REG-05,Database,Disposable DB Alembic & FK/Unique/CRUD,5/5 tests pass; aquasense_dev.db untouched,5/5 passed; dev DB hash unchanged,PASS,test_database_integration_g6.py
+REG-06,Database,Live PostgreSQL runtime connection,Connect to live PG server,No local PG / psycopg2-binary,NOT TESTED,Environment limitation
+REG-07,Frontend,All 11 views/features render in Chrome CDP,0 JS errors; 169/169 unique IDs,All 11 rendered; 0 exceptions; 169/169 IDs,PASS,step6_cdp_telemetry.json
+REG-08,Responsive,1536x900; 1280x800; 375x812 dark/light,overflowX=false on all 3,overflowX=false on all 3,PASS,step6_cdp_telemetry.json
+REG-09,GIS & Scientific,170 risk + 16 priority pins + Module A/B parity,Exact counts & CSV hashes unchanged,170/16 pins; 21/21 CSV parity tests pass,PASS,step6_map_overlay_1536_dark.png

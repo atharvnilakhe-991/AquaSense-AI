@@ -1,6 +1,11 @@
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, HTTPException, Query
 from typing import Optional
-from app.services.data_adapter import data_adapter
+from app.services.data_adapter import (
+    ArtifactUnavailableError,
+    InvalidQueryParameterError,
+    ResourceNotFoundError,
+    data_adapter,
+)
 
 router = APIRouter(tags=["AquaSense Dashboard & Scientific Data"])
 
@@ -88,3 +93,51 @@ def health_check():
         "monitored_stations": 170,
         "observations_analyzed": 3943
     }
+
+
+@router.get("/api/v1/reliability")
+def get_reliability_metrics(
+    regime: Optional[str] = Query(None),
+    approach: Optional[str] = Query(None),
+    method: Optional[str] = Query(None),
+    level: Optional[int] = Query(None),
+):
+    """Provides Module A conformal reliability summaries across separate evaluation tables."""
+    try:
+        return data_adapter.get_reliability_data(
+            regime=regime,
+            approach=approach,
+            method=method,
+            level=level,
+        )
+    except InvalidQueryParameterError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ArtifactUnavailableError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+
+
+@router.get("/api/v1/monitoring-priority")
+def get_monitoring_priority(
+    decision_date: str = Query("2023-01-01"),
+    regime: str = Query("Temporal_Holdout"),
+    budget_k: Optional[int] = Query(None),
+    well_id: Optional[str] = Query(None),
+    limit: Optional[int] = Query(None),
+    offset: int = Query(0),
+):
+    """Provides Module B precomputed AquaSense_Priority_v1.0 well triage rankings."""
+    try:
+        return data_adapter.get_monitoring_priority_data(
+            decision_date=decision_date,
+            regime=regime,
+            budget_k=budget_k,
+            well_id=well_id,
+            limit=limit,
+            offset=offset,
+        )
+    except InvalidQueryParameterError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ResourceNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except ArtifactUnavailableError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc

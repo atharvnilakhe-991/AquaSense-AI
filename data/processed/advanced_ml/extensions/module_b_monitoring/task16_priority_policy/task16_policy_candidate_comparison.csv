@@ -1,0 +1,5 @@
+Candidate,Features,Selected,Reason
+A: Staleness Priority,Staleness_At_td,False,Identical to Stalest-First baseline (Task 18)
+B: Information Deficit,Prior_Obs_Count_At_td,False,Ignores elapsed staleness
+C: Reliability-Aware (Module A),Conformal_Interval_Width,False,Excluded: NOT YET FEASIBLE for 2018-2022 t_d
+D: Combined Rank-Sum (AquaSense_Priority_v1.0),Staleness_At_td + Prior_Obs_Count_At_td,True,"Decision-time safe, weight-free percentile rank, 0 leakage"

@@ -1,0 +1,5 @@
+Member,Responsibility_Doc,Primary_Paths,Status_In_Main,Missing_For_G6
+Member 1,Frontend & GIS Dashboard.md,index.html; src/App.jsx; src/services/apiService.js; src/data/*.js,Merged (a8bbf6d),UI wiring for /api/v1/reliability & /api/v1/monitoring-priority in index.html
+Member 2,AMDFE & Data Engineering.md,ml/amdfe/*.py; ml/experiments/*.py; ml/tests/test_amdfe*.py,Merged (c827eb8),None for AMDFE core (preserved as-is)
+Member 3,"Backend, Database & APIs.md",app/main.py; app/routers/*.py; app/database/; app/models/; aquasense_dev.db,Merged (f73ea91),Add /api/v1/reliability & /api/v1/monitoring-priority + pytest API tests
+Member 4,"AI-ML , XAI, Recharge & Risk.md",src/01..08_10_*.py; app/services/data_adapter.py; untracked src/extensions/,Baseline merged; Tasks 5-23 local untracked,Expose Module A & B frozen CSVs read-only in data_adapter.py

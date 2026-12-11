@@ -45,6 +45,47 @@ LGBM_TEST_PATH = BASE_DIR / "data" / "processed" / "advanced_ml" / "lightgbm_tes
 XGB_TEST_PATH = BASE_DIR / "data" / "processed" / "advanced_ml" / "xgboost_test_predictions.csv"
 RF_TEST_PATH = BASE_DIR / "data" / "processed" / "advanced_ml" / "random_forest_test_predictions.csv"
 
+# Authoritative G6 Module A & Module B Read-Only Extension Artifacts
+EXT_MOD_A_DIR = BASE_DIR / "data" / "processed" / "advanced_ml" / "extensions" / "module_a_reliability"
+EXT_MOD_B_DIR = BASE_DIR / "data" / "processed" / "advanced_ml" / "extensions" / "module_b_monitoring"
+
+RELIABILITY_REGIME_PATH = EXT_MOD_A_DIR / "task13_final_assessment" / "task13_regime_reliability_summary.csv"
+RELIABILITY_WARM_COLD_PATH = EXT_MOD_A_DIR / "task13_final_assessment" / "task13_warm_cold_reliability_summary.csv"
+RELIABILITY_COND_GROUPS_PATH = EXT_MOD_A_DIR / "task12_calibration_evaluation" / "task12_metrics_by_conditioning_group.csv"
+RELIABILITY_LIMITATIONS_PATH = EXT_MOD_A_DIR / "task13_final_assessment" / "task13_limitations_register.csv"
+
+PRIORITY_FULL_RANKINGS_PATH = EXT_MOD_B_DIR / "task20_aquasense_priority" / "task20_full_rankings.csv"
+PRIORITY_SELECTIONS_PATH = EXT_MOD_B_DIR / "task20_aquasense_priority" / "task20_priority_selections.csv"
+BUDGET_OVERALL_PATH = EXT_MOD_B_DIR / "task22_budget_response" / "task22_overall_budget_summary.csv"
+BUDGET_REGIMEWISE_PATH = EXT_MOD_B_DIR / "task22_budget_response" / "task22_regimewise_budget_summary.csv"
+TASK19_FEASIBILITY_PATH = EXT_MOD_B_DIR / "task19_widest_interval" / "task19_interval_feasibility_audit.csv"
+
+VALID_REGIMES = ("Temporal_Holdout", "Repeated_Grouped_Well", "Spatial_Cluster")
+VALID_APPROACHES = ("A0", "A1", "A2", "A3")
+VALID_METHODS = ("SplitConf_Hist", "SplitConf_Std", "CQR_Hist", "CQR_Std")
+VALID_LEVELS = (90, 95)
+VALID_DECISION_DATES = (
+    "2018-01-01",
+    "2019-01-01",
+    "2020-01-01",
+    "2021-01-01",
+    "2022-01-01",
+    "2023-01-01",
+)
+VALID_BUDGETS = (16, 32, 48)
+
+
+class InvalidQueryParameterError(ValueError):
+    """Raised when client supplies an unsupported query parameter value (HTTP 400)."""
+
+
+class ResourceNotFoundError(LookupError):
+    """Raised when a targeted resource identifier is absent from verified artifacts (HTTP 404)."""
+
+
+class ArtifactUnavailableError(RuntimeError):
+    """Raised when a required read-only scientific artifact is missing or unreadable (HTTP 503)."""
+
 
 def _clean_float(val: Any, default: Optional[float] = None) -> Optional[float]:
     if val is None or pd.isna(val):
@@ -77,6 +118,10 @@ class AquaSenseDataAdapter:
         self._risk_cache: Optional[Dict[str, Any]] = None
         self._amdfe_cache: Optional[Dict[str, Any]] = None
         self._xai_cache: Optional[Dict[str, Any]] = None
+        self._reliability_cache: Optional[Dict[str, Any]] = None
+        self._reliability_cache_paths: Optional[tuple] = None
+        self._monitoring_priority_cache: Optional[Dict[str, Any]] = None
+        self._monitoring_priority_cache_paths: Optional[tuple] = None
         self._initialized = True
 
     def get_wells(self, risk_filter: Optional[str] = None, search: Optional[str] = None) -> List[Dict[str, Any]]:
@@ -843,6 +888,333 @@ class AquaSenseDataAdapter:
             "localPrototypes": local_exps,
             "directives": directives
         }
+
+    def _load_reliability_cache(self) -> Dict[str, Any]:
+        """Loads and caches all four Module A read-only CSV artifacts."""
+        paths = (
+            RELIABILITY_REGIME_PATH,
+            RELIABILITY_WARM_COLD_PATH,
+            RELIABILITY_COND_GROUPS_PATH,
+            RELIABILITY_LIMITATIONS_PATH,
+        )
+        for p in paths:
+            if not p.exists():
+                raise ArtifactUnavailableError("Required Module A reliability artifact unavailable.")
+
+        path_sig = tuple(str(p) for p in paths)
+        if self._reliability_cache is not None and self._reliability_cache_paths == path_sig:
+            return self._reliability_cache
+
+        try:
+            df_regime = pd.read_csv(RELIABILITY_REGIME_PATH)
+            df_warm_cold = pd.read_csv(RELIABILITY_WARM_COLD_PATH)
+            df_groups = pd.read_csv(RELIABILITY_COND_GROUPS_PATH)
+            df_limits = pd.read_csv(RELIABILITY_LIMITATIONS_PATH)
+        except Exception as exc:
+            raise ArtifactUnavailableError("Required Module A reliability artifact unreadable.") from exc
+
+        def _base_metrics(row: pd.Series) -> Dict[str, Any]:
+            return {
+                "approach": str(row["Approach"]),
+                "method": str(row["Method"]),
+                "level": int(row["Level"]),
+                "regime": str(row["Regime"]),
+                "wells": int(row["Wells"]),
+                "n": int(row["N"]),
+                "nominal": _clean_float(row["Nominal"]),
+                "picp": _clean_float(row["PICP"]),
+                "coverageError": _clean_float(row["Coverage_Error"]),
+                "coverageDiffPp": _clean_float(row["Coverage_Diff_pp"]),
+                "nFinite": int(row["n_finite"]),
+                "nInf": int(row["n_inf"]),
+                "meanIntervalScore": _clean_float(row["Mean_Interval_Score"]),
+                "mpiw": _clean_float(row["MPIW"]),
+            }
+
+        regime_rows: List[Dict[str, Any]] = []
+        for _, row in df_regime.iterrows():
+            rec = _base_metrics(row)
+            rec.update({
+                "splits": int(row["Splits"]),
+                "minPicp": _clean_float(row["Min_PICP"]),
+                "maxPicp": _clean_float(row["Max_PICP"]),
+                "stdPicp": _clean_float(row["Std_PICP"]),
+                "splitsBelowNominal": int(row["Splits_Below_Nominal"]),
+            })
+            regime_rows.append(rec)
+
+        warm_cold_rows: List[Dict[str, Any]] = []
+        for _, row in df_warm_cold.iterrows():
+            rec = _base_metrics(row)
+            rec["cohort"] = str(row["Cohort"])
+            warm_cold_rows.append(rec)
+
+        group_rows: List[Dict[str, Any]] = []
+        for _, row in df_groups.iterrows():
+            rec = _base_metrics(row)
+            rec["group"] = str(row["Group"])
+            group_rows.append(rec)
+
+        limitation_rows = [
+            {
+                "category": str(row["Category"]),
+                "limitation": str(row["Limitation"]),
+            }
+            for _, row in df_limits.iterrows()
+        ]
+
+        cache = {
+            "regimeSummary": regime_rows,
+            "warmColdSummary": warm_cold_rows,
+            "conditioningGroups": group_rows,
+            "limitations": limitation_rows,
+        }
+        self._reliability_cache = cache
+        self._reliability_cache_paths = path_sig
+        return cache
+
+    def get_reliability_data(
+        self,
+        regime: Optional[str] = None,
+        approach: Optional[str] = None,
+        method: Optional[str] = None,
+        level: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """Serves Module A conformal reliability summaries with null preservation and level separation."""
+        if regime is not None and regime not in VALID_REGIMES:
+            raise InvalidQueryParameterError(
+                f"Invalid regime '{regime}'. Supported values: {list(VALID_REGIMES)}."
+            )
+        if approach is not None and approach not in VALID_APPROACHES:
+            raise InvalidQueryParameterError(
+                f"Invalid approach '{approach}'. Supported values: {list(VALID_APPROACHES)}."
+            )
+        if method is not None and method not in VALID_METHODS:
+            raise InvalidQueryParameterError(
+                f"Invalid method '{method}'. Supported values: {list(VALID_METHODS)}."
+            )
+        if level is not None and level not in VALID_LEVELS:
+            raise InvalidQueryParameterError(
+                f"Invalid level '{level}'. Supported values: {list(VALID_LEVELS)}."
+            )
+
+        data = self._load_reliability_cache()
+
+        def _matches(rec: Dict[str, Any]) -> bool:
+            if regime is not None and rec["regime"] != regime:
+                return False
+            if approach is not None and rec["approach"] != approach:
+                return False
+            if method is not None and rec["method"] != method:
+                return False
+            if level is not None and rec["level"] != level:
+                return False
+            return True
+
+        return {
+            "status": "ok",
+            "disclaimer": "Empirical historical conformal metrics across dependent splits; not guaranteed future or conditional coverage.",
+            "thresholds": {
+                "preferred": ">=50 rows and >=25 wells",
+                "acceptable": ">=30 rows and >=15 wells",
+            },
+            "filtersApplied": {
+                "regime": regime,
+                "approach": approach,
+                "method": method,
+                "level": level,
+            },
+            "regimeSummary": [r for r in data["regimeSummary"] if _matches(r)],
+            "warmColdSummary": [r for r in data["warmColdSummary"] if _matches(r)],
+            "conditioningGroups": [r for r in data["conditioningGroups"] if _matches(r)],
+            "limitations": list(data["limitations"]),
+        }
+
+    def _load_monitoring_priority_cache(self) -> Dict[str, Any]:
+        """Loads and caches Module B precomputed full rankings, selections, and budget summaries."""
+        paths = (
+            PRIORITY_FULL_RANKINGS_PATH,
+            PRIORITY_SELECTIONS_PATH,
+            BUDGET_OVERALL_PATH,
+            BUDGET_REGIMEWISE_PATH,
+            TASK19_FEASIBILITY_PATH,
+        )
+        for p in paths:
+            if not p.exists():
+                raise ArtifactUnavailableError("Required Module B monitoring-priority artifact unavailable.")
+
+        path_sig = tuple(str(p) for p in paths)
+        if self._monitoring_priority_cache is not None and self._monitoring_priority_cache_paths == path_sig:
+            return self._monitoring_priority_cache
+
+        try:
+            df_full = pd.read_csv(PRIORITY_FULL_RANKINGS_PATH, dtype={"CSD_ID": str})
+            df_sel = pd.read_csv(PRIORITY_SELECTIONS_PATH, dtype={"CSD_ID": str})
+            df_overall = pd.read_csv(BUDGET_OVERALL_PATH)
+            df_reg_budget = pd.read_csv(BUDGET_REGIMEWISE_PATH)
+            df_t19 = pd.read_csv(TASK19_FEASIBILITY_PATH)
+        except Exception as exc:
+            raise ArtifactUnavailableError("Required Module B monitoring-priority artifact unreadable.") from exc
+
+        selection_sets: Dict[tuple, set] = {}
+        for (reg, dt, k_val), grp in df_sel.groupby(["Regime", "Decision_Date", "K"]):
+            selection_sets[(str(reg), str(dt), int(k_val))] = set(grp["CSD_ID"].astype(str).str.strip())
+
+        # Preserve precomputed rankings strictly ordered by persisted Rank ASC; never recompute from CSV floats.
+        rankings_by_key: Dict[tuple, List[Dict[str, Any]]] = {}
+        for (reg, dt), grp in df_full.groupby(["Regime", "Decision_Date"], sort=False):
+            reg_s, dt_s = str(reg), str(dt)
+            ordered = grp.sort_values("Rank", ascending=True, kind="mergesort")
+            k16 = selection_sets.get((reg_s, dt_s, 16), set())
+            k32 = selection_sets.get((reg_s, dt_s, 32), set())
+            k48 = selection_sets.get((reg_s, dt_s, 48), set())
+
+            rows: List[Dict[str, Any]] = []
+            for _, row in ordered.iterrows():
+                wid = str(row["CSD_ID"]).strip()
+                rows.append({
+                    "regime": reg_s,
+                    "decisionDate": dt_s,
+                    "rank": int(row["Rank"]),
+                    "wellId": wid,
+                    "stalenessDays": int(row["Staleness_At_td"]),
+                    "priorObsCount": int(row["Prior_Obs_Count_At_td"]),
+                    "rStale": _clean_float(row["R_stale"]),
+                    "rHistDeficit": _clean_float(row["R_hist_deficit"]),
+                    "priorityScore": _clean_float(row["AquaSense_Priority_Score"]),
+                    "selectedAtK16": wid in k16,
+                    "selectedAtK32": wid in k32,
+                    "selectedAtK48": wid in k48,
+                })
+            rankings_by_key[(reg_s, dt_s)] = rows
+
+        overall_budget = [
+            {
+                "strategy": str(row["Strategy"]),
+                "k": int(row["K"]),
+                "evaluableSelectedWells": _clean_float(row["Evaluable_Selected_Wells"]),
+                "evaluabilityRatePct": _clean_float(row["Evaluability_Rate_Pct"]),
+                "unevaluableRatePct": _clean_float(row["Unevaluable_Rate_Pct"]),
+                "uniqueEventsCaptured": _clean_float(row["Unique_Events_Captured"]),
+                "networkEventCaptureFractionPct": _clean_float(row["Network_Event_Capture_Fraction_Pct"]),
+                "eventsPerSelectedWell": _clean_float(row["Events_Per_Selected_Well"]),
+            }
+            for _, row in df_overall.iterrows()
+            if str(row["Strategy"]) != "Widest_Interval"
+        ]
+
+        regime_budget: Dict[str, List[Dict[str, Any]]] = {}
+        for reg, grp in df_reg_budget.groupby("Regime", sort=False):
+            regime_budget[str(reg)] = [
+                {
+                    "strategy": str(row["Strategy"]),
+                    "regime": str(row["Regime"]),
+                    "k": int(row["K"]),
+                    "evaluableSelectedWells": _clean_float(row["Evaluable_Selected_Wells"]),
+                    "evaluabilityRatePct": _clean_float(row["Evaluability_Rate_Pct"]),
+                    "unevaluableRatePct": _clean_float(row["Unevaluable_Rate_Pct"]),
+                    "uniqueEventsCaptured": _clean_float(row["Unique_Events_Captured"]),
+                    "networkEventCaptureFractionPct": _clean_float(row["Network_Event_Capture_Fraction_Pct"]),
+                    "eventsPerSelectedWell": _clean_float(row["Events_Per_Selected_Well"]),
+                }
+                for _, row in grp.iterrows()
+                if str(row["Strategy"]) != "Widest_Interval"
+            ]
+
+        total_t19 = len(df_t19)
+        feasible_t19 = int((df_t19["Feasibility_Status"].astype(str) == "FEASIBLE").sum()) if total_t19 > 0 else 0
+        blocked_strategies = [
+            {
+                "strategy": "Widest_Interval",
+                "task": "Task 19",
+                "status": "BLOCKED — INSUFFICIENT DECISION-TIME INTERVAL DATA",
+                "feasibleCombinations": f"{feasible_t19}/{total_t19}",
+            }
+        ]
+
+        cache = {
+            "totalFullRankingRows": int(len(df_full)),
+            "rankingsByKey": rankings_by_key,
+            "overallBudget": overall_budget,
+            "regimeBudget": regime_budget,
+            "blockedStrategies": blocked_strategies,
+        }
+        self._monitoring_priority_cache = cache
+        self._monitoring_priority_cache_paths = path_sig
+        return cache
+
+    def get_monitoring_priority_data(
+        self,
+        decision_date: str = "2023-01-01",
+        regime: str = "Temporal_Holdout",
+        budget_k: Optional[int] = None,
+        well_id: Optional[str] = None,
+        limit: Optional[int] = None,
+        offset: int = 0,
+    ) -> Dict[str, Any]:
+        """Serves verified precomputed AquaSense_Priority_v1.0 rankings ordered by Rank ASC."""
+        if decision_date not in VALID_DECISION_DATES:
+            raise InvalidQueryParameterError(
+                f"Invalid decision_date '{decision_date}'. Supported dates: {list(VALID_DECISION_DATES)}."
+            )
+        if regime not in VALID_REGIMES:
+            raise InvalidQueryParameterError(
+                f"Invalid regime '{regime}'. Supported regimes: {list(VALID_REGIMES)}."
+            )
+        if budget_k is not None and budget_k not in VALID_BUDGETS:
+            raise InvalidQueryParameterError(
+                f"Invalid budget_k '{budget_k}'. Supported budgets: {list(VALID_BUDGETS)}."
+            )
+        if limit is not None and limit < 1:
+            raise InvalidQueryParameterError("Parameter 'limit' must be >= 1.")
+        if offset < 0:
+            raise InvalidQueryParameterError("Parameter 'offset' must be >= 0.")
+
+        cache = self._load_monitoring_priority_cache()
+        pool = cache["rankingsByKey"].get((regime, decision_date), [])
+        eligible_count = len(pool)
+
+        if well_id is not None:
+            clean_wid = str(well_id).strip()
+            matched = [row for row in pool if row["wellId"] == clean_wid]
+            if not matched:
+                raise ResourceNotFoundError(
+                    f"Well '{clean_wid}' was not found in eligible pool for ({regime}, {decision_date})."
+                )
+            working = matched
+        else:
+            working = pool
+
+        end_idx = None if limit is None else offset + limit
+        sliced = [dict(row) for row in working[offset:end_idx]]
+
+        if budget_k is not None:
+            flag_key = f"selectedAtK{budget_k}"
+            for row in sliced:
+                row["selectedAtRequestedBudget"] = bool(row[flag_key])
+
+        resp: Dict[str, Any] = {
+            "status": "ok",
+            "policyName": "AquaSense_Priority_v1.0",
+            "formula": "0.5 * R_stale + 0.5 * R_hist_deficit",
+            "regime": regime,
+            "decisionDate": decision_date,
+            "eligibleWellsCount": eligible_count,
+            "totalFullRankingRows": cache["totalFullRankingRows"],
+            "limit": limit,
+            "offset": offset,
+            "totalRankingsReturned": len(sliced),
+            "scopeDisclaimer": "Retrospective open-loop monitoring triage analysis; does not prove prospective operational error reduction.",
+            "blockedStrategies": list(cache["blockedStrategies"]),
+            "rankings": sliced,
+            "budgetReferenceSummary": {
+                "overall": list(cache["overallBudget"]),
+                "byRegime": list(cache["regimeBudget"].get(regime, [])),
+            },
+        }
+        if budget_k is not None:
+            resp["requestedBudgetK"] = budget_k
+        return resp
 
 
 # Singleton instance

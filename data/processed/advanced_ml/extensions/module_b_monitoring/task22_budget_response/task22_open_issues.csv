@@ -1,0 +1,5 @@
+Issue_ID,Description
+O1,"Random baseline draws K=16, 32, 48 independently (not nested); paired marginal inference is not valid for Random."
+O2,All 3 regime labels share identical 161/162 eligible-well populations (Tasks 15-21 contract).
+O3,Task 19 Widest-Interval remains BLOCKED and excluded.
+O4,Historical observation availability is non-random (retrospective monitoring-schedule bias).

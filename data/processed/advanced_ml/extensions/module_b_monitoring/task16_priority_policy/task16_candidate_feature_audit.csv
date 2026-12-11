@@ -1,0 +1,5 @@
+Feature,Source,Units,Pre_td_Safe,Missing_In_Eligible,Included
+Staleness_At_td,t_d - max(DateMsr < t_d),days,True,0,True
+Prior_Obs_Count_At_td,"count(unique (CSD_ID, DateMsr) < t_d)",count,True,0,True
+Conformal_Interval_Width,Module A (A0-A3),m,False,N/A,False
+Observed_WatLevel_Future,"(t_d, t_d+365d]",m,False,N/A,False

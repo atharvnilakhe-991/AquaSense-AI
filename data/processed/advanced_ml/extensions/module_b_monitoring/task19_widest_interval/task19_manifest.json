@@ -1,0 +1,40 @@
+{
+  "implementation_status": "BLOCKED \u2014 INSUFFICIENT DECISION-TIME INTERVAL DATA",
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "feasible_combinations": 0,
+  "total_combinations": 18,
+  "reference_artifacts": {
+    "module_a_final_report_sha256": "c4142a419af357d5e384ce1d7283b6fe343e7be006452aa6a2e72e7e22c94b46",
+    "task14_manifest_sha256": "06ba014f3ec3fc4297f74c6d1ddc2ae0ab36f42b658022e3123ded2efcb075e0",
+    "task15_manifest_sha256": "31ce95b55e3f035877781db0b700e44f601cadebbd02b56aef4758b197101c88",
+    "task16_manifest_sha256": "43352ed2a35015775344719bff28bde0e6ebd06bfb8a0cda761af5e486ca29b8",
+    "task17_manifest_sha256": "b76291e7e50dc1f27b68c83f7823a2a3f76fb13f22eb5baffcac613660fe755c",
+    "task18_manifest_sha256": "0ba4d69211db4d80fb60a01de690f6568ae3f0cf40da5d549749e08f4ce35f37"
+  },
+  "files": {
+    "task19_interval_feasibility_audit.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task19_widest_interval/task19_interval_feasibility_audit.csv",
+      "bytes": 8502,
+      "rows": 18,
+      "sha256": "31be31cef313dd096645c2585f1b6dab7f624c7a12347d861050cd6ca921017b"
+    },
+    "task19_open_issues.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task19_widest_interval/task19_open_issues.csv",
+      "bytes": 960,
+      "rows": 3,
+      "sha256": "503e1e44fd54f7b6518f34bc6fdaec5b9c23b8845af819b4e19fd1a7b23ab7fa"
+    },
+    "task19_reproducibility_tests.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task19_widest_interval/task19_reproducibility_tests.csv",
+      "bytes": 444,
+      "rows": 9,
+      "sha256": "835342f369bfde34d6fd07fbd7ee533ce485fe59b9ceaa9fb865fdf05839369f"
+    },
+    "task19_validation_results.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task19_widest_interval/task19_validation_results.csv",
+      "bytes": 444,
+      "rows": 9,
+      "sha256": "835342f369bfde34d6fd07fbd7ee533ce485fe59b9ceaa9fb865fdf05839369f"
+    }
+  }
+}

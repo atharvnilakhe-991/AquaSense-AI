@@ -1,0 +1,6 @@
+Feature,Source,Units,Known_Before_Decision,Permitted_In_Policy
+Days_Since_Previous,groundwater_irregular_observation_features.csv,days,True,True
+Previous_Observation_Count,groundwater_irregular_observation_features.csv,count,True,True
+Conformal_Interval_Width,Module A (A0-A3) pre-t_d intervals,m,True,True
+Observed_WatLevel (future),"Evaluation window (t_d, t_d + W]",m,False,False
+Absolute_Error (future),"Evaluation window (t_d, t_d + W]",m,False,False

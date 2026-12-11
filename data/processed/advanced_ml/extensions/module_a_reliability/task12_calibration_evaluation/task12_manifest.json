@@ -1,0 +1,16 @@
+{
+  "task12_a0_a3_comparisons.csv": "87f6d62be5bad039f7878e74b93d42963203fd709fda7c93ed99a05a406c8eb5",
+  "task12_coverage_stability.csv": "bfedb384026fe839e9368f94028b2ffeed010f1b7289e9b045faede7ae08392e",
+  "task12_fallback_impact.csv": "c4e685f0275a8cde3c0f9b775e001c47db4a883d1e9c9f070a3c6bebb42da3fb",
+  "task12_input_integrity_audit.csv": "9b3a4f770bb45d86ce3fbb4f4758b63e04ca4c3bda1b49dc797c39415001a0b7",
+  "task12_method_ranking.csv": "4bf1d513f3c1221deed8c227cbe46d68d87b7d05b0c96a0fba4020e1ab0845bf",
+  "task12_metrics_by_cohort.csv": "8015b59bd5885686a72d0fb74e98a6a31f8c6f2faeda644a5a9c5eec5f1f9e74",
+  "task12_metrics_by_conditioning_group.csv": "79475e890fd3d21502396e055550d42f408b8059e423799e0f4c6bfdbc18993f",
+  "task12_metrics_by_regime.csv": "af834a87047215149e751495dabfd792fa9058567279587385a857568666c389",
+  "task12_metrics_by_split.csv": "9fd029e055f3e5a791959bed6d46f1583317fe7b06b95439d8cf9209e2a4c7cc",
+  "task12_tail_error_analysis.csv": "09edb59f297d7a410e38df13f6a417bc50e05fb9917b43a00ca08ec44b3d9f31",
+  "figures/fig_mpiw90_comparison.png": "6697bb3dca558425c2b0eb5ba1ff12fbdd48b734c6505fbb7bac11171967ad9d",
+  "figures/fig_mpiw95_comparison.png": "415c4011a08f5fff681d1dc77b31dbcb6ea60abd7a96e5cf846e3ed7a1b266a0",
+  "figures/fig_picp90_comparison.png": "26e5ec0e73f0b6526db895744aabccbd312e04855118cf9611d519d0371d7f4f",
+  "figures/fig_picp95_comparison.png": "91e43c0be1959bb657af8cbd726601cc04e83921e42af7c8c94c5579766415f8"
+}

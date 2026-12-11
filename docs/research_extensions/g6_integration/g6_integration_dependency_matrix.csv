@@ -1,0 +1,7 @@
+Component,Status,Source_Paths,Notes
+Baseline_Application_Repo,READY,app/main.py; src/App.jsx; ml/amdfe/,All 4 member branches merged in main (a8bbf6d)
+Reliability_Conformal_A0_A3,READY WITH DEPENDENCIES,data/.../task12_calibration_evaluation/; task13_final_assessment/,Needs data_adapter.py + /api/v1/reliability wiring
+Monitoring_Priority_AquaSense,READY WITH DEPENDENCIES,data/.../task20_aquasense_priority/task20_component_scores.csv,Needs data_adapter.py + /api/v1/monitoring-priority wiring
+Widest_Interval_Strategy_T19,BLOCKED,docs/research_extensions/module_b_task19_widest_interval_selection.md,0/18 feasible due to post-t_d calibration leakage
+Frontend_API_Connection,READY WITH DEPENDENCIES,src/App.jsx; src/services/apiService.js,App.jsx does not yet call apiService.js
+Backend_API_Regression_Tests,NOT FOUND,N/A,Need pytest TestClient suite in G6 Step 2

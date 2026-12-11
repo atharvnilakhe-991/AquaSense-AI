@@ -1,0 +1,99 @@
+{
+  "task_id": "Task_23_Robustness_Lab",
+  "timestamp_utc": "2026-12-09T11:34:47.973943+00:00",
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "script_sha256": "a592998c76383ea29241e968e59677968e6001c4e9129eacc68dab84aae955d2",
+  "validation_summary": "22/22 PASS",
+  "files": {
+    "calibration_robustness/task23_calibration_robustness.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/calibration_robustness/task23_calibration_robustness.csv",
+      "bytes": 34121,
+      "rows": 96,
+      "sha256": "8fb9d5239a4e26995d697d6c3762c3ad0f8b588f43cffd3b22c8885b71f9af08"
+    },
+    "calibration_robustness/task23_calibration_stability.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/calibration_robustness/task23_calibration_stability.csv",
+      "bytes": 14046,
+      "rows": 96,
+      "sha256": "d574822f37137861dc0e14e7e4f8226d1818f96f41dc28e9de9760e6d6c47f5d"
+    },
+    "cross_analysis/task23_open_issues.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/cross_analysis/task23_open_issues.csv",
+      "bytes": 345,
+      "rows": 3,
+      "sha256": "f452801068a07c5d70a6f9d5c7abc12814578e32b12a0dfb678043a23b03efcd"
+    },
+    "cross_analysis/task23_research_question_assessment.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/cross_analysis/task23_research_question_assessment.csv",
+      "bytes": 3591,
+      "rows": 20,
+      "sha256": "91d601980e4596683788223b8b20d5477b0b285be473819e57614c32047f1237"
+    },
+    "cross_analysis/task23_scientific_robustness_matrix.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/cross_analysis/task23_scientific_robustness_matrix.csv",
+      "bytes": 1420,
+      "rows": 6,
+      "sha256": "d8c5dccf250e4199a409af678d281a083bca9767f25465cd485ae554d8137a36"
+    },
+    "cross_analysis/task23_validation_results.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/cross_analysis/task23_validation_results.csv",
+      "bytes": 921,
+      "rows": 22,
+      "sha256": "94d049aa7619e10d4226c50a64bccc680e7ddc2ca436b8ccaac1d1505945aa10"
+    },
+    "policy_stability/task23_policy_rank_stability.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/policy_stability/task23_policy_rank_stability.csv",
+      "bytes": 1062,
+      "rows": 18,
+      "sha256": "746b1792e4def94361c797c0525b784fe25218ced40db075e77bfde97b98bd50"
+    },
+    "policy_stability/task23_policy_selection_overlap.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/policy_stability/task23_policy_selection_overlap.csv",
+      "bytes": 3544,
+      "rows": 51,
+      "sha256": "42dbb46f49a448944873900fc4f4e26b25476276ef0e85e174483fcf7c7f1e06"
+    },
+    "policy_weight_sensitivity/task23_policy_sensitivity_outcome_evaluation.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/policy_weight_sensitivity/task23_policy_sensitivity_outcome_evaluation.csv",
+      "bytes": 4061,
+      "rows": 54,
+      "sha256": "6db242aa70272920da536941ea5ad1ae504cfbfa3a7b7aa5d169ac7a1ade19a5"
+    },
+    "policy_weight_sensitivity/task23_policy_weight_sensitivity.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/policy_weight_sensitivity/task23_policy_weight_sensitivity.csv",
+      "bytes": 288055,
+      "rows": 2907,
+      "sha256": "6d35bf0d558c27c41aee686b6e6cc7862f17ed62f3ebfbc639e5cb14d92d7dff"
+    },
+    "regime_robustness/task23_module_a_regime_robustness.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/regime_robustness/task23_module_a_regime_robustness.csv",
+      "bytes": 39298,
+      "rows": 96,
+      "sha256": "5eb51407d2305cc1be5938e46d6fe4a8883a1dce4919ddc40933e87cfdef200f"
+    },
+    "regime_robustness/task23_module_b_regime_robustness.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/regime_robustness/task23_module_b_regime_robustness.csv",
+      "bytes": 6251,
+      "rows": 27,
+      "sha256": "43ca3f61ecc4455c3ce659386aeaa864ccf0d7f6df7392a0b622f2e70426bdb7"
+    },
+    "reliability_robustness/task23_high_risk_case_analysis.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/reliability_robustness/task23_high_risk_case_analysis.csv",
+      "bytes": 4759,
+      "rows": 32,
+      "sha256": "3bf921c7f67839e06dae5ab085ebdb563140a33a673774e1871ed0f1bfe0f859"
+    },
+    "reliability_robustness/task23_reliability_group_robustness.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/reliability_robustness/task23_reliability_group_robustness.csv",
+      "bytes": 151957,
+      "rows": 416,
+      "sha256": "04fb60d8576c898dde58eef81855f1bd0790dd4c3dfb796d5dcea04cb681f89e"
+    },
+    "tail_risk/task23_tail_risk_summary.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task23_robustness_lab/tail_risk/task23_tail_risk_summary.csv",
+      "bytes": 5794,
+      "rows": 37,
+      "sha256": "9faa676f35595c49d6b64f29429d09b3f0412fcac3da84aba780c9df1dc4988f"
+    }
+  }
+}

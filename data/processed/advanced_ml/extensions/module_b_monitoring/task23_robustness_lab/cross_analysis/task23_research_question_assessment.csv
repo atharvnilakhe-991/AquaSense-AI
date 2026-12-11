@@ -1,0 +1,21 @@
+RQ_ID,Question,Evidence_Summary
+RQ01,Does A0-A3 behaviour remain consistent across validation regimes?,"Partially: Temporal achieves >=96.8% PICP90, whereas Repeated (85.8-87.2%) and Spatial (76.9-79.3%) show systematic undercoverage."
+RQ02,Does conditional calibration improve coverage consistently?,"No: A3 improves Spatial (+2.37 pp) and Repeated (+0.86 pp) over A0, but A1 slightly dips in Repeated (-0.49 pp)."
+RQ03,Where does wider uncertainty compensate for better coverage?,In Repeated (A3 MPIW90 19.27 vs A0 16.11) and Spatial (A3 18.94 vs A0 17.12).
+RQ04,Which reliability groups remain problematic?,"Cold_Start (cal n=1 in Temporal), >730.5d, and 83/157 A3 cells below Task 7 minimum (30 rows, 15 wells)."
+RQ05,Which clusters show persistent undercoverage?,2 of 5 Spatial clusters consistently fall below 0.90 (minimum cluster PICP90 = 0.4532 A0 to 0.4783 A3).
+RQ06,Does tail-risk performance agree with average-error performance?,No: heavy right tails exist in all regimes (P95/Max abs error far exceed median abs error).
+RQ07,"Which claims are supported, and which remain uncertain?","Supported: A2 temporal efficiency, A3 spatial/repeated gains at wider widths, persistent spatial shift; Uncertain: prospective external generalization."
+RQ08,Does AquaSense Priority consistently outperform Stalest-First?,"Yes across all 3 budgets (+1.04 pp K16, +8.85 pp K32, +5.21 pp K48) and 6/6 dates at K32."
+RQ09,Does its advantage vary by date or budget?,Yes: largest relative gain vs Stalest-First occurs at K32 (+8.85 pp; Stalest-First is 0% in 2019-2023 K32).
+RQ10,How much do historical monitoring patterns affect evaluability?,"Critically: dormant/stalest wells lack historical follow-up visits, explaining why Random (~66.4%) beats targeted policies in open-loop capture."
+RQ11,Are budget-response conclusions consistent across dates?,"Directional ordering (Random > AquaSense >= Stalest-First) holds, with 2018 having higher baseline evaluability (79.5%) than 2022 (52.5%)."
+RQ12,How sensitive are selected-well rankings to weights?,Moderate overlap shift between 25/75 and 75/25 relative to 50/50 while retaining positive rank correlation.
+RQ13,Does 50/50 produce substantially different selections from alternatives?,"Jaccard similarity and entering/leaving well counts quantify partial set turnover across K16, K32, K48."
+RQ14,Does any sensitivity configuration produce unstable rankings?,All weightings are deterministic with 0 missing values; rank stability varies smoothly with weight shifts.
+RQ15,Can any configuration be described as universally superior?,No: no single conformal approach or weight vector dominates across all regimes and criteria.
+RQ16,Which scientific conclusions are robust?,"Spatial undercoverage under shift, non-random historical persistence bias in open-loop evaluation, and AquaSense >= Stalest-First event capture."
+RQ17,Which conclusions depend heavily on assumptions?,Absolute open-loop capture rates depend heavily on historical monitoring persistence and shared 161/162 eligible pools.
+RQ18,What remains blocked by unavailable data?,"Widest-Interval pre-t_d strategy (Task 19: 0/18 feasible), DEM/remote-sensing modalities, and rolling historical retraining."
+RQ19,What should be communicated as a research limitation?,"Repeated/spatial dependence, open-loop non-random sampling bias, shared Module B pools, and un-tuned 50/50 weights."
+RQ20,What evidence should G6 preserve during final integration?,"All verified manifests (Tasks 1-23), strict non-causal framing, Task 19 blocker, and independent verification hashes."

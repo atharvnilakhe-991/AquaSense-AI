@@ -1,0 +1,20 @@
+Test_ID,Description,Method,Expected,Actual,Status
+T01_Three_Strategies_Loaded,Check compat_df rows==3,row count,3,3,PASS
+T02_Six_Dates_Present,Check comp_df Decision_Date nunique==6,nunique,6,6,PASS
+T03_Three_Regimes_Present,Check comp_df Regime nunique==3,nunique,3,3,PASS
+T04_Three_Budgets_Present,Check comp_df K nunique==3,nunique,3,3,PASS
+T05_T17_30_Trials_Per_Combo,Check r_sum_df Trials==30 & r_trial_df==1620,eq,30/1620,30/1620,PASS
+T06_T18_Matches_Budgets,Check T18 selected rows==1728,len,1728,1728,PASS
+T07_T20_Matches_Budgets,Check T20 selected rows==1728,len,1728,1728,PASS
+T08_All_Selections_Eligible,Check Ineligible_Selections==0 across all 3,sum,0,0,PASS
+T09_Identical_Outcome_Windows,Check 6 dates in outcome_event_reconstruction,len,6,6,PASS
+T10_Unique_Events_Counted_Once,Matches Task 17 trial Unique_Well_Date_Events,exact eq,True,True,PASS
+T11_Duplicates_Preserved_In_Source,18 duplicate pairs preserved in source dataset,duplicated.sum(),18,18,PASS
+T12_Eval_Plus_Uneval_Eq_K,Check Evaluable+Unevaluable==K across det & rand,sum check,True,True,PASS
+T13_Selected_Events_Leq_Eligible,Unique_Event_Capture <= All_Unique_Events,le check,True,True,PASS
+T14_Random_Summary_Matches_Trials,Compare Mean_Evaluability against trial means,abs diff<=1e-12,True,True,PASS
+T15_Deterministic_Reproducible,Check Temporal vs Spatial scores equal on same K,abs diff==0,0.0,0.0,PASS
+T16_Zero_Denominator_Explicit,Check All_Unique_Events_Among_Eligible_Wells > 0,min>0,True,True,PASS
+T17_No_Future_Info_In_Ranking,T20 Last_Observation_Date < Decision_Date,date compare,True,True,PASS
+T18_Source_Dataset_Unchanged,Verify source dataset SHA-256,sha256,28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20,28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20,PASS
+T19_ModA_And_Tasks_14_20_Preserved,Verify Module A report & Tasks 14-20 manifests,manifest check,True,"MA=True,T14_20=True",PASS

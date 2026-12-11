@@ -1,0 +1,68 @@
+{
+  "auth_guard": {
+    "/dashboard": {
+      "loginOpen": true,
+      "destName": "Dashboard",
+      "pageHidden": true
+    },
+    "/groundwater-map": {
+      "loginOpen": true,
+      "destName": "Groundwater Map",
+      "pageHidden": true
+    },
+    "/prediction-analysis": {
+      "loginOpen": true,
+      "destName": "Prediction Analysis",
+      "pageHidden": true
+    },
+    "/recharge-analysis": {
+      "loginOpen": true,
+      "destName": "Recharge Analysis",
+      "pageHidden": true
+    },
+    "/risk-assessment": {
+      "loginOpen": true,
+      "destName": "Risk Assessment",
+      "pageHidden": true
+    },
+    "/reliability": {
+      "loginOpen": true,
+      "destName": "Reliability",
+      "pageHidden": true
+    },
+    "/monitoring-priority": {
+      "loginOpen": true,
+      "destName": "Priority Triage",
+      "pageHidden": true
+    }
+  },
+  "logged_in_auth": "true",
+  "rel_Temporal_Holdout_A0_CQR_90": {
+    "regimeRows": 4,
+    "regimeEmptyVisible": false,
+    "cohortRows": 8,
+    "cohortEmptyVisible": false,
+    "groupsRows": 0,
+    "a0NoticeVisible": true
+  },
+  "rel_Temporal_Holdout_A3_Standard_90": {
+    "regimeRows": 4,
+    "regimeEmptyVisible": false,
+    "cohortRows": 8,
+    "cohortEmptyVisible": false,
+    "groupsRows": 32,
+    "a0NoticeVisible": false
+  },
+  "mon_switch_2018_spatial_k48": {
+    "eligible": "161 wells",
+    "budget": "K = 48",
+    "selCnt": "25 selected in loaded view",
+    "firstWell": "402756099270601"
+  },
+  "after_logout": {
+    "isAuth": false,
+    "storage": null,
+    "page": "/",
+    "homeVisible": true
+  }
+}

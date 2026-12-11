@@ -1,0 +1,50 @@
+check_id,category,method,endpoint,query_params,expected_status,actual_status,strict_json_no_nan,passed,observed_summary,notes
+API-01,Legacy/Health,GET,/,{},200,200,True,True,message=AquaSense AI Backend is running,
+API-02,Legacy/Health,GET,/api/v1/health,{},200,200,True,True,"status=healthy, stations=170, obs=3943",
+API-03,Legacy/Health,GET,/health,{},200,200,True,True,alias /health status=healthy,
+API-04,Legacy/Dashboard,GET,/api/v1/wells,{},200,200,True,True,wells_count=170,
+API-05,Legacy/Dashboard,GET,/wells/summary,{},200,200,True,True,alias wells_count=170,
+API-06,Legacy/Dashboard,GET,/api/v1/wells,"{""risk"": ""Critical""}",200,200,True,True,critical_wells_count=38,
+API-07,Legacy/Dashboard,GET,/api/v1/wells,"{""search"": ""402756099270601""}",200,200,True,True,matched_ids=['402756099270601'],
+API-08,Legacy/Dashboard,GET,/api/v1/wells/402756099270601,{},200,200,True,True,"well_id=402756099270601, waterDepthFt=83.78",
+API-09,Legacy/Dashboard,GET,/api/v1/wells/NE-PH-001,{},200,200,True,True,legacy NE-PH-001 mapped to id=08N 20W 06 AAA,Legacy NE-PH-XXX index mapping compatibility verified
+API-10,Legacy/Dashboard,GET,/api/v1/wells/NONEXISTENT_ID_XYZ,{},200,200,True,True,fallback_returned_first_well=08N 20W 06 AAA (no 404 on legacy route),Legacy route falls back to wells[0] instead of 404 when well_id is absent
+API-11,Legacy/Dashboard,GET,/api/v1/groundwater,{},200,200,True,True,"monitoredWells=170, kpis=6",
+API-12,Legacy/Dashboard,GET,/groundwater/overview,{},200,200,True,True,alias totalObservations=3943,
+API-13,Legacy/Dashboard,GET,/api/v1/predictions,{},200,200,True,True,"well_id=08N 20W 06 AAA, models=3",
+API-14,Legacy/Dashboard,GET,/api/v1/predictions,"{""timeframe"": ""fiveYears"", ""well_id"": ""402756099270601""}",200,200,True,True,"well_id=402756099270601, labels=['2020', '2021', '2022', '2023', '2024', '2025F']",
+API-15,Legacy/Dashboard,GET,/api/v1/predictions/402756099270601,{},200,200,True,True,path well_id=402756099270601,
+API-16,Legacy/Dashboard,GET,/api/v1/recharge,{},200,200,True,True,"categories=4, sum_tiers=170",
+API-17,Legacy/Dashboard,GET,/api/v1/risk,{},200,200,True,True,"dist=4, alerts=3",
+API-18,Legacy/Dashboard,GET,/api/v1/amdfe,{},200,200,True,True,"modalities=4, snrMean=93.8",
+API-19,Legacy/Dashboard,GET,/api/v1/xai,{},200,200,True,True,"globalFeatures=8, localPrototypes=6",
+API-20,Legacy/Auth,GET,/wells/,{},401,401,True,True,unauth /wells/ detail=Not authenticated,Protected by Depends(get_current_user) HTTPBearer
+API-21,Legacy/Auth,GET,/wells/,{},401,401,True,True,bad_jwt detail=Could not validate credentials,Invalid JWT rejected by jose.jwt.decode in get_current_user
+API-22,Legacy/DB-Read,GET,/groundwater/,{},200,200,True,True,unauth GET /groundwater/ rows=0,Unauthenticated GET allowed; returns [] from empty aquasense_dev.db
+API-23,Legacy/DB-Read,GET,/weather/,{},200,200,True,True,unauth GET /weather/ rows=0,Unauthenticated GET allowed; returns [] from empty aquasense_dev.db
+API-24,Legacy/DB-Read,GET,/predictions/,{},200,200,True,True,unauth GET /predictions/ rows=0,Unauthenticated GET allowed; returns [] from empty aquasense_dev.db
+API-25,Legacy/DB-Read,GET,/spatial/,{},200,200,True,True,unauth GET /spatial/ rows=0,Unauthenticated GET allowed; returns [] from empty aquasense_dev.db
+API-26,Legacy/DB-Read,GET,/alerts/,{},200,200,True,True,unauth GET /alerts/ rows=0,Unauthenticated GET allowed; returns [] from empty aquasense_dev.db
+API-27,ModuleA/Reliability,GET,/api/v1/reliability,{},200,200,True,True,"regime=96, warmCold=192, condGroups=416, limits=4",
+API-28,ModuleA/Reliability,GET,/api/v1/reliability,"{""regime"": ""Spatial_Cluster"", ""approach"": ""A3"", ""method"": ""CQR_Std"", ""level"": 95}",200,200,True,True,"regimeSummary=1, picp=0.7986472424557752, warmCold=2, condGroups=10",
+API-29,ModuleA/Reliability,GET,/api/v1/reliability,"{""approach"": ""A0""}",200,200,True,True,"A0 regimeSummary=24, conditioningGroups=[]",A0 baseline has no conditioning groups; returns empty list
+API-30,ModuleA/Reliability,GET,/api/v1/reliability,"{""regime"": ""Temporal_Holdout"", ""approach"": ""A3"", ""method"": ""SplitConf_Std"", ""level"": 90}",200,200,True,True,"Null semantics verified: stdPicp=None, Cold_Start nFinite=0, nInf=8, mpiw=None, meanIntervalScore=None",Preserves JSON null for single-split stdPicp and Cold_Start all-Inf mpiw/meanIntervalScore
+API-31,ModuleA/Reliability,GET,/api/v1/reliability,"{""regime"": ""Bad_Regime""}",400,400,True,True,"400 detail=Invalid regime 'Bad_Regime'. Supported values: ['Temporal_Holdout', 'Repeated_Grouped_Well', 'Spatial_Cluster'].",
+API-32,ModuleA/Reliability,GET,/api/v1/reliability,"{""approach"": ""A9""}",400,400,True,True,"400 detail=Invalid approach 'A9'. Supported values: ['A0', 'A1', 'A2', 'A3'].",
+API-33,ModuleA/Reliability,GET,/api/v1/reliability,"{""method"": ""InvalidMethod""}",400,400,True,True,"400 detail=Invalid method 'InvalidMethod'. Supported values: ['SplitConf_Hist', 'SplitConf_Std', 'CQR_Hist', 'CQR_Std'].",
+API-34,ModuleA/Reliability,GET,/api/v1/reliability,"{""level"": 80}",400,400,True,True,"400 detail=Invalid level '80'. Supported values: [90, 95].",
+API-35,ModuleA/Reliability,GET,/api/v1/reliability,"{""level"": ""not_an_int""}",422,422,True,True,FastAPI 422 validation error for non-int level,FastAPI query type validation rejects non-integer level
+API-36,ModuleA/Reliability,GET,/api/v1/reliability,"{""regime"": ""Temporal_Holdout' OR '1'='1""}",400,400,True,True,SQLi probe rejected with 400 allowlist error,Allowlist validation blocks SQLi payload before artifact lookup
+API-37,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,{},200,200,True,True,"eligible=162, totalFull=2907, rank1=402756099270601",
+API-38,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""decision_date"": ""2018-01-01"", ""regime"": ""Temporal_Holdout""}",200,200,True,True,"persisted Rank ASC preserved: Rank5=403540099260002, Rank6=403453099322801",Preserves CSV Rank ASC order (2018-01-01 Ranks 5 & 6 tie sensitivity)
+API-39,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""decision_date"": ""2021-01-01"", ""regime"": ""Spatial_Cluster"", ""budget_k"": 32}",200,200,True,True,"K=32 budget selection count=32, regime budget filtered to Spatial_Cluster",
+API-40,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""well_id"": ""402756099270601"", ""budget_k"": 16}",200,200,True,True,"Targeted well_id=402756099270601 returned rank=1, selectedAtRequestedBudget=True",
+API-41,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""well_id"": ""DOES_NOT_EXIST""}",404,404,True,True,"404 detail=Well 'DOES_NOT_EXIST' was not found in eligible pool for (Temporal_Holdout, 2023-01-01).",ResourceNotFoundError mapped to HTTP 404
+API-42,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""limit"": 10, ""offset"": 500}",200,200,True,True,"empty slice returned 200 with 0 rankings, eligibleWellsCount=162",Out-of-range offset returns HTTP 200 empty slice
+API-43,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""decision_date"": ""2023-01-01"", ""regime"": ""Repeated_Grouped_Well""}",200,200,True,True,Task 19 Widest_Interval blocked (0/18) and excluded from overall & byRegime summaries,Task 19 Widest_Interval blocked (0/18) and omitted from budget summaries
+API-44,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""decision_date"": ""2017-01-01""}",400,400,True,True,"400 detail=Invalid decision_date '2017-01-01'. Supported dates: ['2018-01-01', '2019-01-01', '2020-01-01', '2021-01-01', '2022-01-01', '2023-01-01'].",
+API-45,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""budget_k"": 24}",400,400,True,True,"400 detail=Invalid budget_k '24'. Supported budgets: [16, 32, 48].",
+API-46,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""limit"": 0}",400,400,True,True,400 detail=Parameter 'limit' must be >= 1.,
+API-47,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""offset"": -1}",400,400,True,True,400 detail=Parameter 'offset' must be >= 0.,
+API-48,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""well_id"": ""' OR '1'='1""}",404,404,True,True,SQLi probe in well_id safely treated as literal string -> 404,No SQL executed; string lookup against cached CSV keys returns 404
+API-49,ModuleB/MonitoringPriority,GET,/api/v1/monitoring-priority,"{""regime"": ""Temporal_Holdout'; DROP TABLE wells;--""}",400,400,True,True,SQLi probe in regime rejected with 400 allowlist error,Allowlist validation blocks SQLi payload with HTTP 400

@@ -1,0 +1,5 @@
+Category,Limitation
+Data,"No DEM or remote-sensing modalities; NASA POWER date-range constraints; 3,844 rows / 170 wells."
+Methodological,Repeated well and spatial cluster dependence; pooled metrics descriptive only; no guaranteed conditional coverage.
+Methodological,"83/157 A3 calibration cells below Task 7 minimum (30 rows, 15 wells), requiring fallback for 15.03% of D_test."
+Reproducibility,Stage 08.9 recovery is parity-verified (original models/residuals not persisted); Task 11 Temporal/Spatial D_cal verified from recovery residuals; Task 11 split-level A0-A3 comparison CSVs not generated.

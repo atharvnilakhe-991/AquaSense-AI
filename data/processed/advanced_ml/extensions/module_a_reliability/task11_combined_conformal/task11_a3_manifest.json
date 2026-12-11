@@ -1,0 +1,16 @@
+{
+  "task11_a3_calibration_group_sizes.csv": "6e905fc6b650e44cd4f116a33f080c666a6f781dbe0e8577369dc4f483c44cbf",
+  "task11_a3_calibration_quantiles.csv": "04ea7646633c2ad929cd4ed80b92ddc76a24928e2da3d1c5ef2eed0c759546cb",
+  "task11_a3_evaluation_group_sizes.csv": "9cf76ff84e60481b99024663991c8db5a60501054d5fcf864f23a6524e508f91",
+  "task11_a3_fallback_audit.csv": "325c43998ba0330d63b27addcd87307d441c0c446ab435d181cca180969aedb4",
+  "task11_a3_group_definitions.csv": "707b47c64198d05143bbd58cf362859044fba3ecd7ae1b2da895f89e22b8248a",
+  "task11_a3_intervals_repeated.csv": "ae6fe0d056b032a83c2c78dcdc83a999fd18a7be1b4c416ca3fcae9ba1c62dab",
+  "task11_a3_intervals_spatial.csv": "34e30bddf182cd2af876c5e64eb96aa2a8df89864000d3c9e69b900c1599cc05",
+  "task11_a3_intervals_temporal.csv": "de15f5e902501f35e977311aee1e9614fa6db48eb4e244a474504d1786bb049e",
+  "task11_a3_metrics_by_regime_group.csv": "b270c3f7e7f0565224a959e8b1d4639a58a9049d7f36e95323c41ea7d87c1687",
+  "task11_a3_metrics_by_split.csv": "8444da12b13f9ab31bbd6fabc100ab34430d8991992683994560d38ca0537718",
+  "task11_a3_per_split_group_sizes.csv": "dc7867c1a6796460bcd279f247a04e1d075f6609a3a5cfd6f71d4bcdc31abdb9",
+  "task11_a3_vs_a0_comparison_regime.csv": "a5538ac705da8400b27a90d7e91e9bbd8e071bcc363763f67e31055692437993",
+  "task11_a3_vs_a1_comparison_regime.csv": "bdcf5b89d3928edca144f8f48886505b13efb39ab394945793114bff345415eb",
+  "task11_a3_vs_a2_comparison_regime.csv": "32a940fd7ab6a46557b518b31111e3f26f400555f4c94aa208d7e9af8c357d4c"
+}

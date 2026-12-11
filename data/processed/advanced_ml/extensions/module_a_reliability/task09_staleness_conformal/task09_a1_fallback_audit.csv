@@ -1,0 +1,129 @@
+Regime,Split_ID,Model,Quantile_Paradigm,Original_Group,Original_Cal_Rows,Original_Unique_Wells,Original_Reliability_Classification,Actual_Source_Group,Fallback_Status,Calibration_Row_Count,Unique_Well_Count,Reliability_Classification
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Historical,<=180d,51,39,Preferred,<=180d,None,51,39,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Standard,<=180d,51,39,Preferred,<=180d,None,51,39,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Historical,"(180,730.5]d",338,105,Preferred,"(180,730.5]d",None,338,105,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Standard,"(180,730.5]d",338,105,Preferred,"(180,730.5]d",None,338,105,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Historical,>730.5d,19,19,Below_Minimum,>180d,Merge_Adjacent,357,114,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Standard,>730.5d,19,19,Below_Minimum,>180d,Merge_Adjacent,357,114,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Historical,Cold_Start,1,1,Cold_Pooled_Fallback,All_Dcal_Pooled,Cold_Pooled_Fallback,409,114,Preferred
+Temporal_Holdout,Temporal_2023_2024,XGBRegressor_A3,Standard,Cold_Start,1,1,Cold_Pooled_Fallback,Cold_Start,None (Standard_No_Fallback),1,1,Cold_Pooled_Fallback
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Historical,<=180d,138,24,Acceptable,<=180d,None,138,24,Acceptable
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Standard,<=180d,138,24,Acceptable,<=180d,None,138,24,Acceptable
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Historical,"(180,730.5]d",453,28,Preferred,"(180,730.5]d",None,453,28,Preferred
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Standard,"(180,730.5]d",453,28,Preferred,"(180,730.5]d",None,453,28,Preferred
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Historical,>730.5d,16,10,Below_Minimum,>180d,Merge_Adjacent,469,28,Preferred
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Standard,>730.5d,16,10,Below_Minimum,>180d,Merge_Adjacent,469,28,Preferred
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_42,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Historical,<=180d,135,25,Preferred,<=180d,None,135,25,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Standard,<=180d,135,25,Preferred,<=180d,None,135,25,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Historical,"(180,730.5]d",464,27,Preferred,"(180,730.5]d",None,464,27,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Standard,"(180,730.5]d",464,27,Preferred,"(180,730.5]d",None,464,27,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Historical,>730.5d,29,18,Below_Minimum,>180d,Merge_Adjacent,493,27,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Standard,>730.5d,29,18,Below_Minimum,>180d,Merge_Adjacent,493,27,Preferred
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_101,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Historical,<=180d,157,22,Acceptable,<=180d,None,157,22,Acceptable
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Standard,<=180d,157,22,Acceptable,<=180d,None,157,22,Acceptable
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Historical,"(180,730.5]d",449,27,Preferred,"(180,730.5]d",None,449,27,Preferred
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Standard,"(180,730.5]d",449,27,Preferred,"(180,730.5]d",None,449,27,Preferred
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Historical,>730.5d,12,10,Below_Minimum,>180d,Merge_Adjacent,461,27,Preferred
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Standard,>730.5d,12,10,Below_Minimum,>180d,Merge_Adjacent,461,27,Preferred
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_202,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Historical,<=180d,134,22,Acceptable,<=180d,None,134,22,Acceptable
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Standard,<=180d,134,22,Acceptable,<=180d,None,134,22,Acceptable
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Historical,"(180,730.5]d",464,28,Preferred,"(180,730.5]d",None,464,28,Preferred
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Standard,"(180,730.5]d",464,28,Preferred,"(180,730.5]d",None,464,28,Preferred
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Historical,>730.5d,17,11,Below_Minimum,>180d,Merge_Adjacent,481,28,Preferred
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Standard,>730.5d,17,11,Below_Minimum,>180d,Merge_Adjacent,481,28,Preferred
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_303,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Historical,<=180d,157,24,Acceptable,<=180d,None,157,24,Acceptable
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Standard,<=180d,157,24,Acceptable,<=180d,None,157,24,Acceptable
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Historical,"(180,730.5]d",466,28,Preferred,"(180,730.5]d",None,466,28,Preferred
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Standard,"(180,730.5]d",466,28,Preferred,"(180,730.5]d",None,466,28,Preferred
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Historical,>730.5d,11,9,Below_Minimum,>180d,Merge_Adjacent,477,28,Preferred
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Standard,>730.5d,11,9,Below_Minimum,>180d,Merge_Adjacent,477,28,Preferred
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_404,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Historical,<=180d,103,23,Acceptable,<=180d,None,103,23,Acceptable
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Standard,<=180d,103,23,Acceptable,<=180d,None,103,23,Acceptable
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Historical,"(180,730.5]d",455,27,Preferred,"(180,730.5]d",None,455,27,Preferred
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Standard,"(180,730.5]d",455,27,Preferred,"(180,730.5]d",None,455,27,Preferred
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Historical,>730.5d,11,10,Below_Minimum,>180d,Merge_Adjacent,466,27,Preferred
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Standard,>730.5d,11,10,Below_Minimum,>180d,Merge_Adjacent,466,27,Preferred
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_505,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Historical,<=180d,129,20,Acceptable,<=180d,None,129,20,Acceptable
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Standard,<=180d,129,20,Acceptable,<=180d,None,129,20,Acceptable
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Historical,"(180,730.5]d",432,27,Preferred,"(180,730.5]d",None,432,27,Preferred
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Standard,"(180,730.5]d",432,27,Preferred,"(180,730.5]d",None,432,27,Preferred
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Historical,>730.5d,21,16,Below_Minimum,>180d,Merge_Adjacent,453,27,Preferred
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Standard,>730.5d,21,16,Below_Minimum,>180d,Merge_Adjacent,453,27,Preferred
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_606,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Historical,<=180d,98,20,Acceptable,<=180d,None,98,20,Acceptable
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Standard,<=180d,98,20,Acceptable,<=180d,None,98,20,Acceptable
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Historical,"(180,730.5]d",385,27,Preferred,"(180,730.5]d",None,385,27,Preferred
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Standard,"(180,730.5]d",385,27,Preferred,"(180,730.5]d",None,385,27,Preferred
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Historical,>730.5d,17,14,Below_Minimum,>180d,Merge_Adjacent,402,27,Preferred
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Standard,>730.5d,17,14,Below_Minimum,>180d,Merge_Adjacent,402,27,Preferred
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_707,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Historical,<=180d,146,24,Acceptable,<=180d,None,146,24,Acceptable
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Standard,<=180d,146,24,Acceptable,<=180d,None,146,24,Acceptable
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Historical,"(180,730.5]d",484,27,Preferred,"(180,730.5]d",None,484,27,Preferred
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Standard,"(180,730.5]d",484,27,Preferred,"(180,730.5]d",None,484,27,Preferred
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Historical,>730.5d,11,8,Below_Minimum,>180d,Merge_Adjacent,495,27,Preferred
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Standard,>730.5d,11,8,Below_Minimum,>180d,Merge_Adjacent,495,27,Preferred
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_808,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Historical,<=180d,88,23,Acceptable,<=180d,None,88,23,Acceptable
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Standard,<=180d,88,23,Acceptable,<=180d,None,88,23,Acceptable
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Historical,"(180,730.5]d",465,27,Preferred,"(180,730.5]d",None,465,27,Preferred
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Standard,"(180,730.5]d",465,27,Preferred,"(180,730.5]d",None,465,27,Preferred
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Historical,>730.5d,20,14,Below_Minimum,>180d,Merge_Adjacent,485,27,Preferred
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Standard,>730.5d,20,14,Below_Minimum,>180d,Merge_Adjacent,485,27,Preferred
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Repeated_Grouped_Well,Seed_909,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Historical,<=180d,159,25,Preferred,<=180d,None,159,25,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Standard,<=180d,159,25,Preferred,<=180d,None,159,25,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Historical,"(180,730.5]d",496,28,Preferred,"(180,730.5]d",None,496,28,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Standard,"(180,730.5]d",496,28,Preferred,"(180,730.5]d",None,496,28,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Historical,>730.5d,10,9,Below_Minimum,>180d,Merge_Adjacent,506,28,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Standard,>730.5d,10,9,Below_Minimum,>180d,Merge_Adjacent,506,28,Preferred
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Historical,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None,28,28,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_0,XGBRegressor_A3,Standard,Cold_Start,28,28,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),28,28,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Historical,<=180d,111,23,Acceptable,<=180d,None,111,23,Acceptable
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Standard,<=180d,111,23,Acceptable,<=180d,None,111,23,Acceptable
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Historical,"(180,730.5]d",450,28,Preferred,"(180,730.5]d",None,450,28,Preferred
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Standard,"(180,730.5]d",450,28,Preferred,"(180,730.5]d",None,450,28,Preferred
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Historical,>730.5d,24,19,Below_Minimum,>180d,Merge_Adjacent,474,28,Preferred
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Standard,>730.5d,24,19,Below_Minimum,>180d,Merge_Adjacent,474,28,Preferred
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Historical,Cold_Start,29,29,Cold_Constrained_95_Tie,Cold_Start,None,29,29,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_1,XGBRegressor_A3,Standard,Cold_Start,29,29,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),29,29,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Historical,<=180d,135,24,Acceptable,<=180d,None,135,24,Acceptable
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Standard,<=180d,135,24,Acceptable,<=180d,None,135,24,Acceptable
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Historical,"(180,730.5]d",436,26,Preferred,"(180,730.5]d",None,436,26,Preferred
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Standard,"(180,730.5]d",436,26,Preferred,"(180,730.5]d",None,436,26,Preferred
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Historical,>730.5d,11,8,Below_Minimum,>180d,Merge_Adjacent,447,26,Preferred
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Standard,>730.5d,11,8,Below_Minimum,>180d,Merge_Adjacent,447,26,Preferred
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Historical,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None,27,27,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_2,XGBRegressor_A3,Standard,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),27,27,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Historical,<=180d,176,23,Acceptable,<=180d,None,176,23,Acceptable
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Standard,<=180d,176,23,Acceptable,<=180d,None,176,23,Acceptable
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Historical,"(180,730.5]d",494,27,Preferred,"(180,730.5]d",None,494,27,Preferred
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Standard,"(180,730.5]d",494,27,Preferred,"(180,730.5]d",None,494,27,Preferred
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Historical,>730.5d,13,9,Below_Minimum,>180d,Merge_Adjacent,507,27,Preferred
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Standard,>730.5d,13,9,Below_Minimum,>180d,Merge_Adjacent,507,27,Preferred
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Historical,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None,27,27,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_3,XGBRegressor_A3,Standard,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),27,27,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Historical,<=180d,154,22,Acceptable,<=180d,None,154,22,Acceptable
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Standard,<=180d,154,22,Acceptable,<=180d,None,154,22,Acceptable
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Historical,"(180,730.5]d",449,26,Preferred,"(180,730.5]d",None,449,26,Preferred
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Standard,"(180,730.5]d",449,26,Preferred,"(180,730.5]d",None,449,26,Preferred
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Historical,>730.5d,16,11,Below_Minimum,>180d,Merge_Adjacent,465,26,Preferred
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Standard,>730.5d,16,11,Below_Minimum,>180d,Merge_Adjacent,465,26,Preferred
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Historical,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None,27,27,Cold_Constrained_95_Tie
+Spatial_Cluster,Cluster_4,XGBRegressor_A3,Standard,Cold_Start,27,27,Cold_Constrained_95_Tie,Cold_Start,None (Standard_No_Fallback),27,27,Cold_Constrained_95_Tie

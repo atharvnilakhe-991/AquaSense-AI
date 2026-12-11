@@ -1,0 +1,236 @@
+{
+  "timestamp": "2026-12-10T19:45:14.651Z",
+  "runtimeExceptions": [],
+  "consoleWarnings": [
+    "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation",
+    "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation",
+    "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation",
+    "[AquaSense AI] Notice: No backend API URL configured for non-localhost host ''. Configure window.AQUASENSE_API_URL with your public FastAPI backend URL (e.g. https://<backend-service>.onrender.com)."
+  ],
+  "consoleErrors": [],
+  "failedNetworkRequests": [
+    {
+      "url": "http://localhost:8000/api/v1/wells",
+      "errorText": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "url": "http://127.0.0.1:5173/favicon.ico",
+      "status": 404
+    }
+  ],
+  "cartoTileResponses": [
+    {
+      "url": "https://c.basemaps.cartocdn.com/rastertiles/voyager/11/458/772.png",
+      "status": 200
+    },
+    {
+      "url": "https://c.basemaps.cartocdn.com/rastertiles/voyager/11/459/771.png",
+      "status": 200
+    },
+    {
+      "url": "https://a.basemaps.cartocdn.com/rastertiles/voyager/11/457/771.png",
+      "status": 200
+    },
+    {
+      "url": "https://c.basemaps.cartocdn.com/rastertiles/voyager/11/456/770.png",
+      "status": 200
+    },
+    {
+      "url": "https://a.basemaps.cartocdn.com/rastertiles/voyager/11/458/770.png",
+      "status": 200
+    }
+  ],
+  "domIntegrity": {
+    "totalIds": 160,
+    "uniqueIds": 160,
+    "duplicates": []
+  },
+  "authGuard": {
+    "unauthDirectReliability": {
+      "loginModalOpen": true,
+      "relPageHidden": true,
+      "destName": "Reliability"
+    },
+    "postLoginRedirect": {
+      "hash": "#/reliability",
+      "authStorage": "true",
+      "relRows": 96
+    },
+    "refreshAuthenticated": {
+      "hash": "#/reliability",
+      "loginModalHidden": true,
+      "relRows": 96
+    },
+    "postLogoutProtected": {
+      "authStorage": null,
+      "loginModalOpen": true,
+      "hash": "#/"
+    }
+  },
+  "features": {
+    "home": {
+      "visible": true,
+      "hasAmdfe": true,
+      "hasXai": true,
+      "modalVisible": true
+    },
+    "reliability": {
+      "regimeRows": 96,
+      "cohortRows": 192,
+      "groupRows": 0,
+      "limCards": 0,
+      "hasUnavailable": false,
+      "a0Notice": null
+    },
+    "monitoringPriority": {
+      "initialRows": 0,
+      "rank1HasWell": false,
+      "task19Blocked": true,
+      "evalChartActive": true,
+      "capChartActive": true,
+      "afterLoadMoreRows": 0,
+      "validLookupRows": 0,
+      "invalidLookup404": {
+        "hidden": true,
+        "text": ""
+      }
+    },
+    "dashboard": {
+      "dashChartActive": true,
+      "amdfeLoaded": true,
+      "kpiCardsCount": 12
+    },
+    "groundwaterMap": {
+      "totalMarkers": 170,
+      "criticalMarkers": 38,
+      "overlayDefaultOff": true,
+      "priorityCountOff": 0,
+      "panelWellId": "08N 20W 06 AAA"
+    },
+    "gisPriorityOverlay": {
+      "k16Count": 16,
+      "k32Count": 32,
+      "k48Count": 48,
+      "critWithOverlay": {
+        "riskCount": 38,
+        "priorityCount": 48
+      }
+    },
+    "prediction": {
+      "chartActive": true,
+      "shapHtmlLen": 1956,
+      "xaiLoaded": true,
+      "optCount": 170,
+      "selectedWell": "402107099262000"
+    },
+    "recharge": {
+      "visible": true,
+      "textLen": 1181
+    },
+    "risk": {
+      "visible": true,
+      "rows": 15
+    },
+    "dataExplorer": {
+      "modalExists": false,
+      "tbodyExists": false,
+      "exportFnExists": true,
+      "observationsCount": 20
+    }
+  },
+  "crossPage": {
+    "backHash": "#/monitoring-priority",
+    "fwdHash": "#/"
+  },
+  "viewports": [
+    {
+      "name": "desktop_1536_light",
+      "w": 1536,
+      "h": 900,
+      "mobile": false,
+      "theme": "light",
+      "route": "/monitoring-priority",
+      "shot": "step4_7_priority_1536_light.png",
+      "scrollWidth": 1529,
+      "innerWidth": 1536,
+      "overflowX": false,
+      "drawerOverflow": null
+    },
+    {
+      "name": "laptop_1280_dark",
+      "w": 1280,
+      "h": 800,
+      "mobile": false,
+      "theme": "dark",
+      "route": "/reliability",
+      "shot": "step4_7_reliability_1280_dark.png",
+      "scrollWidth": 1273,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "drawerOverflow": null
+    },
+    {
+      "name": "laptop_1280_light",
+      "w": 1280,
+      "h": 800,
+      "mobile": false,
+      "theme": "light",
+      "route": "/dashboard",
+      "shot": null,
+      "scrollWidth": 1273,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "drawerOverflow": null
+    },
+    {
+      "name": "mobile_375_dark",
+      "w": 375,
+      "h": 812,
+      "mobile": true,
+      "theme": "dark",
+      "route": "/monitoring-priority",
+      "shot": "step4_7_mobile_375_dark.png",
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "overflowX": false,
+      "drawerOverflow": {
+        "drawerOpen": true,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "mobile_375_light",
+      "w": 375,
+      "h": 812,
+      "mobile": true,
+      "theme": "light",
+      "route": "/monitoring-priority",
+      "shot": null,
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "overflowX": false,
+      "drawerOverflow": null
+    }
+  ],
+  "timeoutTest": {
+    "hidden": false,
+    "text": "MONITORING PRIORITY DATA UNAVAILABLE\n\nRequest timed out or was cancelled while querying /api/v1/monitoring-priority.\n\nRetry"
+  },
+  "fileOriginTest": {
+    "protocol": "file:",
+    "apiBaseUrl": "",
+    "title": "AquaSense AI — Hyperlocal Groundwater Intelligence Platform"
+  },
+  "screenshots": [
+    "step4_7_home_1536_dark.png",
+    "step4_7_reliability_1536_dark.png",
+    "step4_7_priority_1536_dark.png",
+    "step4_7_dashboard_1536_dark.png",
+    "step4_7_map_overlay_1536_dark.png",
+    "step4_7_prediction_1536_dark.png",
+    "step4_7_priority_1536_light.png",
+    "step4_7_reliability_1280_dark.png",
+    "step4_7_mobile_375_drawer.png",
+    "step4_7_mobile_375_dark.png"
+  ]
+}

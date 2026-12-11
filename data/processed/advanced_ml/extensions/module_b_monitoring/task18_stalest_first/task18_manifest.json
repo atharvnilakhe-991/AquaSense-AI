@@ -1,0 +1,41 @@
+{
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "files": {
+    "task18_duplicate_handling_audit.csv": {
+      "bytes": 1449,
+      "sha256": "a309d14d65707f2fd2907d120ab1447f3d03edd04818c1f66646bcde36bf62a2"
+    },
+    "task18_eligible_population.csv": {
+      "bytes": 27148,
+      "sha256": "22af6605555a9d6b5f80a388fa608a9009d6633a225e7b36fe1b4594839cbe65"
+    },
+    "task18_full_rankings.csv": {
+      "bytes": 188331,
+      "sha256": "9bd8f0073280b1d47478dfca1d5768fc90b7e0842371d93ba87fe2fa86e70b3c"
+    },
+    "task18_leakage_validation.csv": {
+      "bytes": 220,
+      "sha256": "479695a3ede6d5c7001b7ca6dc5205fd1e77097093c85f0dc9d588205f70a6ee"
+    },
+    "task18_open_issues.csv": {
+      "bytes": 106,
+      "sha256": "917fc0b125eaac4af43d3abfe02f12b3262e2e3fa15737ed3cf86d17c126b1bc"
+    },
+    "task18_reproducibility_tests.csv": {
+      "bytes": 532,
+      "sha256": "dca325ed292c607c89f4b4c25d05510bcd633e8a0cbd24d828e99e384a967393"
+    },
+    "task18_selected_wells.csv": {
+      "bytes": 98392,
+      "sha256": "f76e49e05117ff59efde069edf6792e33c88ce64a21cb0e49929ef13b0355c3d"
+    },
+    "task18_selection_summary.csv": {
+      "bytes": 2548,
+      "sha256": "817da0b3658eac544f60e1ad7ab6c10c64ffc86be583ae9b39f11713f20f6f6f"
+    },
+    "task18_stalest_first_config.json": {
+      "bytes": 497,
+      "sha256": "77cb8ed2f197d31ac7eb811ada1b668aba363cd77fd1e667403042b1d5d00d5f"
+    }
+  }
+}

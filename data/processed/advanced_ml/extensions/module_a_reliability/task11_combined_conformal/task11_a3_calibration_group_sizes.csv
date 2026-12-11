@@ -1,0 +1,29 @@
+Regime,S_Grp,H_Grp,A3_Combined_Group,Cal_Rows,Cal_Wells,Reliability
+Repeated_Grouped_Well,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",919,138,Preferred
+Repeated_Grouped_Well,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",2574,124,Preferred
+Repeated_Grouped_Well,"(180,730.5]d",>20,"(180,730.5]d x >20",1024,84,Preferred
+Repeated_Grouped_Well,<=180d,1-5,<=180d x 1-5,330,92,Preferred
+Repeated_Grouped_Well,<=180d,6-20,<=180d x 6-20,748,101,Preferred
+Repeated_Grouped_Well,<=180d,>20,<=180d x >20,207,46,Preferred
+Repeated_Grouped_Well,>730.5d,1-5,>730.5d x 1-5,35,18,Acceptable
+Repeated_Grouped_Well,>730.5d,6-20,>730.5d x 6-20,64,24,Acceptable
+Repeated_Grouped_Well,>730.5d,>20,>730.5d x >20,66,29,Preferred
+Repeated_Grouped_Well,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),280,142,Preferred
+Spatial_Cluster,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",440,88,Preferred
+Spatial_Cluster,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",1278,81,Preferred
+Spatial_Cluster,"(180,730.5]d",>20,"(180,730.5]d x >20",607,56,Preferred
+Spatial_Cluster,<=180d,1-5,<=180d x 1-5,189,61,Preferred
+Spatial_Cluster,<=180d,6-20,<=180d x 6-20,425,67,Preferred
+Spatial_Cluster,<=180d,>20,<=180d x >20,121,27,Preferred
+Spatial_Cluster,>730.5d,1-5,>730.5d x 1-5,18,11,Below_Minimum
+Spatial_Cluster,>730.5d,6-20,>730.5d x 6-20,28,17,Below_Minimum
+Spatial_Cluster,>730.5d,>20,>730.5d x >20,28,16,Below_Minimum
+Spatial_Cluster,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),138,90,Preferred
+Temporal_Holdout,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",3,2,Below_Minimum
+Temporal_Holdout,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",187,52,Preferred
+Temporal_Holdout,"(180,730.5]d",>20,"(180,730.5]d x >20",148,68,Preferred
+Temporal_Holdout,<=180d,6-20,<=180d x 6-20,13,13,Below_Minimum
+Temporal_Holdout,<=180d,>20,<=180d x >20,38,29,Acceptable
+Temporal_Holdout,>730.5d,6-20,>730.5d x 6-20,9,9,Below_Minimum
+Temporal_Holdout,>730.5d,>20,>730.5d x >20,10,10,Below_Minimum
+Temporal_Holdout,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),1,1,Below_Minimum

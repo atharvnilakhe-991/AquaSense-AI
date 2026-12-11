@@ -1,0 +1,96 @@
+{
+  "input_dataset": "data/processed/advanced_ml/irregular_observation/groundwater_irregular_observation_features.csv",
+  "target": "WatLevel",
+  "features_a3": [
+    "LatDD",
+    "LongDD",
+    "Surf_Elev",
+    "Annual_Temperature_Mean",
+    "Annual_Precipitation_Total",
+    "Annual_Humidity_Mean",
+    "Annual_WindSpeed_Mean",
+    "Annual_SolarRadiation_Mean",
+    "Previous_WatLevel",
+    "Previous2_WatLevel",
+    "Days_Since_Previous",
+    "Years_Since_Previous",
+    "Rolling_Mean_3",
+    "Rolling_Std_3",
+    "Previous_Level_Change",
+    "Recent_Trend",
+    "Historical_Mean",
+    "Historical_Std",
+    "Historical_Min",
+    "Historical_Max"
+  ],
+  "env_features": [
+    "LatDD",
+    "LongDD",
+    "Surf_Elev",
+    "Annual_Temperature_Mean",
+    "Annual_Precipitation_Total",
+    "Annual_Humidity_Mean",
+    "Annual_WindSpeed_Mean",
+    "Annual_SolarRadiation_Mean"
+  ],
+  "seeds_repeated": [
+    42,
+    101,
+    202,
+    303,
+    404,
+    505,
+    606,
+    707,
+    808,
+    909
+  ],
+  "spatial_kmeans": {
+    "n_clusters": 5,
+    "random_state": 42,
+    "n_init": 10,
+    "standardization": "pandas_ddof_1"
+  },
+  "estimators": {
+    "xgb_point_a3": {
+      "n_estimators": 500,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "min_child_weight": 2,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "reg:squarederror",
+      "eval_metric": "rmse",
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "rf_reference_a3": {
+      "n_estimators": 400,
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "xgb_cqr": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "reg:quantileerror",
+      "random_state": 42,
+      "n_jobs": -1,
+      "quantile_alphas": [
+        0.05,
+        0.95,
+        0.025,
+        0.975
+      ]
+    }
+  },
+  "conformal_variants": {
+    "historical_08_9": "q = min(1.0, ceil((n+1)*(1-alpha))/n), np.quantile(..., method='higher'), n_cold < 15 pooled fallback",
+    "standard_split_conformal": "k = ceil((n+1)*(1-alpha)), +inf when k > n, strict warm/cold stratification"
+  }
+}

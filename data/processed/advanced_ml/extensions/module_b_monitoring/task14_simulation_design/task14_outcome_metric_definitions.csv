@@ -1,0 +1,5 @@
+Metric,Definition,Measurable,Bias_Risk
+Monitoring Coverage,n_selected / n_eligible,True,Low
+Outcome Capture,"Fraction of selected wells with subsequent obs in (t_d, t_d+W]",True,Historical sampling bias
+Reliability-Aware Capture,Mean |y - yhat| and low-reliability fraction among selected wells,True,Irregular observation schedule
+Budget Efficiency,Outcome capture per selected well under fixed K_d,True,Varying n_eligible across t_d

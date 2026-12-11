@@ -1,0 +1,4 @@
+26 passed, 11 warnings in 6.36s (python -m pytest -v app/tests/)
+- app/tests/test_dashboard_api_g6.py: 21 passed
+- app/tests/test_database_integration_g6.py: 5 passed
+  (Alembic upgrade head on disposable SQLite DB + non-destructive downgrade, FK & unique well_id constraints, duplicate (well_id, observation_date) preservation, get_db rollback, PostgreSQL env validation without live PG server, CRUD persistence roundtrip)

@@ -1,0 +1,2 @@
+Dataset,SHA256,Rows,Cols,Unique_Wells,Date_Min,Date_Max,Duplicate_Well_Date_Pairs
+data\processed\advanced_ml\irregular_observation\groundwater_irregular_observation_features.csv,28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20,3844,32,170,2000-04-04,2024-05-01,18

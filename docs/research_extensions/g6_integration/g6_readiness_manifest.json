@@ -1,0 +1,50 @@
+{
+  "stage": "G6_Step1_Readiness_Audit",
+  "files": {
+    "g6_application_architecture_audit.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_application_architecture_audit.md",
+      "bytes": 1455,
+      "sha256": "5cbda391dd6259094c20493044aedc88ec078ffb55e5093b999a1e64c99345b4"
+    },
+    "g6_integration_dependency_matrix.csv": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_integration_dependency_matrix.csv",
+      "bytes": 873,
+      "sha256": "c172625bc3ca7ffa5289efbe7a243f34b2e446f35044621839a388e3ebbbefc8"
+    },
+    "g6_integration_plan.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_integration_plan.md",
+      "bytes": 1883,
+      "sha256": "87048a45aa6b31d93a90c4607e6bca7e6c1a034dbae95fca53c680ff4b1c1470"
+    },
+    "g6_member4_preservation_inventory.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_member4_preservation_inventory.md",
+      "bytes": 1193,
+      "sha256": "a704616f8a51e482cdef4dc276397dd799f2cdcc520f23b7c40199211b5700f0"
+    },
+    "g6_open_issues.csv": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_open_issues.csv",
+      "bytes": 538,
+      "sha256": "248073dd289963578702aac1d0d3c250d1dad0624bc8a6a9993c982e3fa1aaa9"
+    },
+    "g6_regression_testing_plan.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_regression_testing_plan.md",
+      "bytes": 1191,
+      "sha256": "24a14a60cafccb742cd6f25d4a1df6ad20a720c21b8138c2d85806945a02fc5c"
+    },
+    "g6_repository_state_audit.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_repository_state_audit.md",
+      "bytes": 1272,
+      "sha256": "9d575fb6e804ff576e3b22d81dd5e0550baa2d5b77b33686c1fda75744aa7c27"
+    },
+    "g6_scientific_artifact_inventory.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_scientific_artifact_inventory.md",
+      "bytes": 1415,
+      "sha256": "5fb9a58e2b5a93bcc04850fe442bf15665a629ec2ad4d9b0d5abf30a663a428c"
+    },
+    "g6_team_contribution_inventory.md": {
+      "relative_path": "docs\\research_extensions\\g6_integration\\g6_team_contribution_inventory.md",
+      "bytes": 1828,
+      "sha256": "5e67c07c332e6a6c5aaec1745cc2234994648bc991f68bf50b86838bfb29e7a4"
+    }
+  }
+}

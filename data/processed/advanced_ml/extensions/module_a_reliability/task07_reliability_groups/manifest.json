@@ -1,0 +1,106 @@
+{
+  "task_id": "phase1_module_a_task07_reliability_groups",
+  "created_utc": "2026-12-07T16:08:08Z",
+  "script": "src/extensions/module_a_reliability/task07_reliability_groups.py",
+  "python_executable": "C:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\.venv\\Scripts\\python.exe",
+  "python_version": "3.13.7",
+  "package_versions": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5"
+  },
+  "minimum_sample_size_policy": {
+    "warm_preferred": {
+      "min_rows": 50,
+      "min_unique_wells": 25
+    },
+    "warm_acceptable": {
+      "min_rows": 30,
+      "min_unique_wells": 15
+    },
+    "cold_dedicated_eligible": {
+      "min_rows": 30,
+      "min_unique_wells": 30
+    },
+    "cold_constrained_95_tie": {
+      "min_rows": 15,
+      "max_rows": 29
+    },
+    "cold_pooled_fallback": {
+      "max_rows_exclusive": 15
+    },
+    "below_minimum_action": "Merge_Adjacent if combined group meets Minimum; otherwise Global_Warm_Fallback"
+  },
+  "methodological_boundaries": {
+    "regimes_analyzed_strictly_separately": [
+      "Temporal",
+      "Repeated",
+      "Spatial"
+    ],
+    "warm_and_cold_kept_separate": true,
+    "model_attribution_inferred": false,
+    "conformal_recalibration_executed": false
+  },
+  "inputs": {
+    "Temporal": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_temporal.csv",
+      "bytes": 82805,
+      "rows": 188,
+      "cols": 35,
+      "expected_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "verified_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "sha256_match": true
+    },
+    "Repeated": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_repeated.csv",
+      "bytes": 3369009,
+      "rows": 7788,
+      "cols": 35,
+      "expected_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "verified_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "sha256_match": true
+    },
+    "Spatial": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_spatial.csv",
+      "bytes": 1738311,
+      "rows": 3844,
+      "cols": 36,
+      "expected_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "verified_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "sha256_match": true
+    }
+  },
+  "outputs": [
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task07_reliability_groups/task07_candidate_group_sizes.csv",
+      "type": "csv",
+      "rows": 99,
+      "cols": 22,
+      "bytes": 21086,
+      "sha256": "3cb978ac5dbd56bb1f00a54d1f77000abfc39b9dce8fec9e3998f66bcbc4aa2e"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task07_reliability_groups/task07_per_split_group_sizes.csv",
+      "type": "csv",
+      "rows": 528,
+      "cols": 8,
+      "bytes": 44357,
+      "sha256": "0f1e2acdfec946de8b8928bdb2463dee5589766afff489a9ecd6763d9917cb21"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task07_reliability_groups/task07_cartesian_sparsity.csv",
+      "type": "csv",
+      "rows": 108,
+      "cols": 13,
+      "bytes": 10669,
+      "sha256": "431db6d5b442699f555efd87f2e05a55f3c8f2c910c96bffc83784e5347f018e"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task07_reliability_groups/task07_policy_recommendations.csv",
+      "type": "csv",
+      "rows": 21,
+      "cols": 11,
+      "bytes": 2141,
+      "sha256": "f5605c0328a4f0b9684b0bf4924be649dabeeae2c6640b9f39efd3ea933a2113"
+    }
+  ]
+}

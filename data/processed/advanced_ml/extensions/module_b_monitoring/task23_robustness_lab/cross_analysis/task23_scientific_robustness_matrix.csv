@@ -1,0 +1,7 @@
+Analysis_Area,Scope,Main_Metric,Result,Sample_Count,Robustness_Assessment,Limitation
+Module A: Temporal_Holdout Calibration,188 rows (2023-2024),SplitConf_Std PICP90 / MPIW90,A2: 0.9681 / 10.45; A1: 0.9840 / 11.85; A3: 0.9787 / 11.42,188,Consistent,Single test year; Cold_Start cal n=1 (+inf Std)
+Module A: Repeated_Grouped_Well Calibration,"7,788 rows (10 seeds)",SplitConf_Std PICP90 / MPIW90,A3: 0.8715 / 19.27 vs A0: 0.8629 / 16.11 (8/10 seeds < 0.90),7788,Partially consistent,Within-well dependence; mild undercoverage persists
+Module A: Spatial_Cluster Calibration,"3,844 rows (5 clusters)",SplitConf_Std PICP90 / Min Cluster,A3: 0.7927 (min 0.4783) vs A0: 0.7690 (min 0.4532),3844,Partially consistent,Severe geographic shift; substantial cluster undercoverage
+Module B: AquaSense vs Stalest-First,54 combos x 3 budgets (161/162 wells),Evaluability & Unique Events,"AQ exceeds SF at K16 (+1.04pp), K32 (+8.85pp), K48 (+5.21pp)",3456,Consistent,Both trail Random due to open-loop inactive-well bias
+"Module B: Policy Weight Sensitivity (25/75, 75/25)",6 dates x 3 budgets,Jaccard Overlap & Spearman Rho,Mean rho vs 50/50 >= 0.798,969,Partially consistent,Exploratory sensitivity only; not for weight tuning
+Module B: Widest-Interval Strategy (Task 19),18 regime-date combinations,Decision-time interval coverage,0/18 feasible,0,Not assessable,Blocked by post-t_d calibration leakage & partial 2023 overlap

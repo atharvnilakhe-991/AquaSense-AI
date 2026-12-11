@@ -1,0 +1,29 @@
+Regime,S_Grp,H_Grp,A3_Combined_Group,Eval_Rows,Eval_Wells
+Repeated_Grouped_Well,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",1113,144
+Repeated_Grouped_Well,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",2907,130
+Repeated_Grouped_Well,"(180,730.5]d",>20,"(180,730.5]d x >20",1437,87
+Repeated_Grouped_Well,<=180d,1-5,<=180d x 1-5,412,97
+Repeated_Grouped_Well,<=180d,6-20,<=180d x 6-20,1061,109
+Repeated_Grouped_Well,<=180d,>20,<=180d x >20,334,52
+Repeated_Grouped_Well,>730.5d,1-5,>730.5d x 1-5,35,18
+Repeated_Grouped_Well,>730.5d,6-20,>730.5d x 6-20,74,26
+Repeated_Grouped_Well,>730.5d,>20,>730.5d x >20,75,30
+Repeated_Grouped_Well,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),340,149
+Spatial_Cluster,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",555,165
+Spatial_Cluster,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",1497,148
+Spatial_Cluster,"(180,730.5]d",>20,"(180,730.5]d x >20",688,102
+Spatial_Cluster,<=180d,1-5,<=180d x 1-5,199,110
+Spatial_Cluster,<=180d,6-20,<=180d x 6-20,493,124
+Spatial_Cluster,<=180d,>20,<=180d x >20,144,58
+Spatial_Cluster,>730.5d,1-5,>730.5d x 1-5,23,21
+Spatial_Cluster,>730.5d,6-20,>730.5d x 6-20,36,29
+Spatial_Cluster,>730.5d,>20,>730.5d x >20,39,33
+Spatial_Cluster,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),170,170
+Temporal_Holdout,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",9,7
+Temporal_Holdout,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",17,14
+Temporal_Holdout,"(180,730.5]d",>20,"(180,730.5]d x >20",103,72
+Temporal_Holdout,<=180d,6-20,<=180d x 6-20,3,3
+Temporal_Holdout,<=180d,>20,<=180d x >20,16,16
+Temporal_Holdout,>730.5d,6-20,>730.5d x 6-20,6,6
+Temporal_Holdout,>730.5d,>20,>730.5d x >20,26,26
+Temporal_Holdout,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),8,8

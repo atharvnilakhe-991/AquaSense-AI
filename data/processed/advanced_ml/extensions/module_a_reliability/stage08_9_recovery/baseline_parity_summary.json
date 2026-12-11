@@ -1,0 +1,17 @@
+{
+  "total_checks": 676,
+  "grade_counts": {
+    "A": 199,
+    "B": 473,
+    "C": 0,
+    "D": 0,
+    "E": 4
+  },
+  "max_point_pred_diff_ft": {
+    "Temporal_Holdout": 2.842170943040401e-14,
+    "Repeated_Grouped_Well": 5.684341886080802e-14,
+    "Spatial_Cluster": 5.684341886080802e-14
+  },
+  "max_eval_mae_diff_ft": 4.925792161536435e-05,
+  "max_eval_picp90_diff": 4.913494809688501e-05
+}
