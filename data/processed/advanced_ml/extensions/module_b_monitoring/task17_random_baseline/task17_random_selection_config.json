@@ -1,0 +1,25 @@
+{
+  "policy": "Random_Selection_Baseline_v1.0",
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "decision_dates": [
+    "2018-01-01",
+    "2019-01-01",
+    "2020-01-01",
+    "2021-01-01",
+    "2022-01-01",
+    "2023-01-01"
+  ],
+  "budgets": [
+    16,
+    32,
+    48
+  ],
+  "regimes": [
+    "Temporal_Holdout",
+    "Repeated_Grouped_Well",
+    "Spatial_Cluster"
+  ],
+  "n_trials": 30,
+  "base_seed": 42,
+  "outcome_window_days": 365
+}

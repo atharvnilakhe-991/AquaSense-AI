@@ -1,0 +1,25 @@
+[2026-12-08T13:49:39Z] Starting isolated Stage 08.9 Recovery (Track C)...
+[2026-12-08T13:49:39Z] Verified input CSV: 3844 rows, 31 cols, 170 wells, SHA-256=28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20
+[2026-12-08T13:49:40Z] Pre-training split reconstruction verified: 0 mismatches across Temporal, 10 Repeated seeds, and 5 Spatial clusters.
+[2026-12-08T13:49:42Z] Running Experiment 1: Temporal Holdout (6 fits)...
+[2026-12-08T13:49:51Z]   Finished Temporal_Holdout / Temporal_2023_2024: Train=3247, Cal=409 (W=408, C=1), Test=188, Q90_W=5.9771, Q90_C=5.9116, Q90_C_Std=inf
+[2026-12-08T13:49:51Z] Running Experiment 2: Repeated Grouped-Well (10 seeds x 6 = 60 fits)...
+[2026-12-08T13:50:05Z]   Finished Repeated_Grouped_Well / Seed_42: Train=2426, Cal=635 (W=607, C=28), Test=783, Q90_W=8.3258, Q90_C=28.6924, Q90_C_Std=28.12029876708985
+[2026-12-08T13:50:10Z]   Finished Repeated_Grouped_Well / Seed_101: Train=2503, Cal=656 (W=628, C=28), Test=685, Q90_W=4.6700, Q90_C=71.9328, Q90_C_Std=21.590171813964844
+[2026-12-08T13:50:14Z]   Finished Repeated_Grouped_Well / Seed_202: Train=2447, Cal=646 (W=618, C=28), Test=751, Q90_W=11.9693, Q90_C=37.9179, Q90_C_Std=32.73644470214845
+[2026-12-08T13:50:22Z]   Finished Repeated_Grouped_Well / Seed_303: Train=2371, Cal=643 (W=615, C=28), Test=830, Q90_W=7.0536, Q90_C=111.7094, Q90_C_Std=39.501436157226564
+[2026-12-08T13:50:28Z]   Finished Repeated_Grouped_Well / Seed_404: Train=2441, Cal=662 (W=634, C=28), Test=741, Q90_W=5.4541, Q90_C=71.8843, Q90_C_Std=22.80257720947266
+[2026-12-08T13:50:33Z]   Finished Repeated_Grouped_Well / Seed_505: Train=2393, Cal=597 (W=569, C=28), Test=854, Q90_W=5.6909, Q90_C=28.1493, Q90_C_Std=26.388225402832035
+[2026-12-08T13:50:38Z]   Finished Repeated_Grouped_Well / Seed_606: Train=2448, Cal=610 (W=582, C=28), Test=786, Q90_W=5.5007, Q90_C=26.5453, Q90_C_Std=22.723062591552733
+[2026-12-08T13:50:42Z]   Finished Repeated_Grouped_Well / Seed_707: Train=2449, Cal=528 (W=500, C=28), Test=867, Q90_W=9.0008, Q90_C=75.6805, Q90_C_Std=43.64217895507812
+[2026-12-08T13:50:47Z]   Finished Repeated_Grouped_Well / Seed_808: Train=2396, Cal=669 (W=641, C=28), Test=779, Q90_W=5.0504, Q90_C=42.9323, Q90_C_Std=40.48494171142579
+[2026-12-08T13:50:51Z]   Finished Repeated_Grouped_Well / Seed_909: Train=2531, Cal=601 (W=573, C=28), Test=712, Q90_W=7.6094, Q90_C=37.1081, Q90_C_Std=36.6128271484375
+[2026-12-08T13:50:51Z] Running Experiment 3: Spatial Cluster (5 clusters x 6 = 30 fits)...
+[2026-12-08T13:50:58Z]   Finished Spatial_Cluster / Cluster_0: Train=2503, Cal=693 (W=665, C=28), Test=648, Q90_W=8.1712, Q90_C=76.5426, Q90_C_Std=69.47357421875
+[2026-12-08T13:51:41Z]   Finished Spatial_Cluster / Cluster_1: Train=2471, Cal=614 (W=585, C=29), Test=759, Q90_W=6.6870, Q90_C=25.4767, Q90_C_Std=23.316926956176758
+[2026-12-08T13:52:10Z]   Finished Spatial_Cluster / Cluster_2: Train=2375, Cal=609 (W=582, C=27), Test=860, Q90_W=5.1040, Q90_C=31.8014, Q90_C_Std=27.436192131042482
+[2026-12-08T13:52:19Z]   Finished Spatial_Cluster / Cluster_3: Train=2328, Cal=710 (W=683, C=27), Test=806, Q90_W=7.9511, Q90_C=64.2990, Q90_C_Std=63.39599090576172
+[2026-12-08T13:52:22Z]   Finished Spatial_Cluster / Cluster_4: Train=2427, Cal=646 (W=619, C=27), Test=771, Q90_W=6.2376, Q90_C=66.6703, Q90_C_Std=55.855694580078136
+[2026-12-08T13:52:22Z] Completed all 96 model fits and persisted 96 model artifacts.
+[2026-12-08T13:52:23Z] Baseline parity summary: {'A': 199, 'B': 473, 'C': 0, 'D': 0, 'E': 4}
+[2026-12-08T13:52:23Z] Stage 08.9 recovery completed cleanly in 164.44s.

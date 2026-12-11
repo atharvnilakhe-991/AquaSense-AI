@@ -1,0 +1,76 @@
+{
+  "task_id": "Task_22_Budget_Response",
+  "timestamp_utc": "2026-12-09T11:17:59.539760+00:00",
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "script_sha256": "68c1cf8757e0422c7644b5df4697708f88ec1256103ede290609fc4bb8e96e4f",
+  "task21_manifest_sha256": "856e0d33d31f28ee69a58253696765fd8bb3fe59480a8ed611439fdedfaab1bb",
+  "validation_summary": "20/20 PASS",
+  "files": {
+    "task22_combination_level_metrics.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_combination_level_metrics.csv",
+      "bytes": 22698,
+      "rows": 162,
+      "sha256": "2e3d7c1ee9c655571fa70fa9587a76655f465a09781bee6a5c82579922749fd5"
+    },
+    "task22_datewise_budget_response.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_datewise_budget_response.csv",
+      "bytes": 5299,
+      "rows": 54,
+      "sha256": "d2fdabff6c29475cccb914da77749dffe22a934872291be6069656f7b4e1d451"
+    },
+    "task22_deterministic_nested_selection_audit.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_deterministic_nested_selection_audit.csv",
+      "bytes": 2953,
+      "rows": 36,
+      "sha256": "6ddab16007793fafe9751e29793d943bf515a8926874a1d8d4e896b014bb3069"
+    },
+    "task22_marginal_budget_efficiency.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_marginal_budget_efficiency.csv",
+      "bytes": 14898,
+      "rows": 108,
+      "sha256": "94c25a4255e277ea255c292db95d8593cb51ed7ad06dbc8851e6f31d047b39b2"
+    },
+    "task22_metric_definition_audit.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_metric_definition_audit.csv",
+      "bytes": 631,
+      "rows": 7,
+      "sha256": "5d5fe16b87fe28a6fecf83aeca12cf3a0bc54caa7b2955b058e4e52d8f63d696"
+    },
+    "task22_open_issues.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_open_issues.csv",
+      "bytes": 394,
+      "rows": 4,
+      "sha256": "0760e633df9a9e80c50ea38801a87b14843c491c09b35d0d51ac30adbf0bf802"
+    },
+    "task22_overall_budget_summary.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_overall_budget_summary.csv",
+      "bytes": 1274,
+      "rows": 9,
+      "sha256": "617d5c393ec9d01a64e1488d6044a3d132b4539709836e5b10b519381debdad4"
+    },
+    "task22_random_trial_distribution.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_random_trial_distribution.csv",
+      "bytes": 30726,
+      "rows": 54,
+      "sha256": "bdb11a6d5fce1139c725471ccfbae3c5ad55b1395d3ecec09587973b991f5a9a"
+    },
+    "task22_regimewise_budget_summary.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_regimewise_budget_summary.csv",
+      "bytes": 3926,
+      "rows": 27,
+      "sha256": "a4b9b067c4157124d634214a69fd31e5d91a93ec821f51080147be779c643324"
+    },
+    "task22_strategy_budget_comparison.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_strategy_budget_comparison.csv",
+      "bytes": 868,
+      "rows": 6,
+      "sha256": "2f03cb4b0c7ca89542c00396700ad6c4b3f7782738a421453d7ac67333e0ec8d"
+    },
+    "task22_validation_results.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task22_budget_response/task22_validation_results.csv",
+      "bytes": 705,
+      "rows": 20,
+      "sha256": "1568e51d70318d6750c5ca184722f855f92a41d4bd5d5024f78f60c0b920fe30"
+    }
+  }
+}

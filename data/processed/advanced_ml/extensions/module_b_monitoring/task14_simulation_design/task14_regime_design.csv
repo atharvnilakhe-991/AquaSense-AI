@@ -1,0 +1,4 @@
+Regime,Eval_Rows,Design_Requirement
+Temporal_Holdout,188,Strict chronological ordering; no post-t_d leakage
+Repeated_Grouped_Well,7788,Preserve well-level dependence; do not treat rows as independent
+Spatial_Cluster,3844,Preserve 5-cluster spatial separation; no held-out cluster leakage

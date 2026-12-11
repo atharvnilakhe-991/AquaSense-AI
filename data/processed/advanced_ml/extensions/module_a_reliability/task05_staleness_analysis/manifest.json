@@ -1,0 +1,119 @@
+{
+  "task_id": "phase1_module_a_task05_staleness_analysis",
+  "created_utc": "2026-12-07T10:09:40Z",
+  "script": "src/extensions/module_a_reliability/task05_staleness_analysis.py",
+  "python_executable": "C:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\.venv\\Scripts\\python.exe",
+  "python_version": "3.13.7",
+  "package_versions": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1"
+  },
+  "methodological_boundaries": {
+    "regimes_analyzed_strictly_separately": [
+      "Temporal",
+      "Repeated",
+      "Spatial"
+    ],
+    "pooled_11820_rows": false,
+    "low_sample_flag_threshold": 30,
+    "model_attribution_note": "Model identifier column is absent in persisted 08.9 interval CSVs and is intentionally not inferred.",
+    "final_reliability_thresholds_defined": false
+  },
+  "inputs": {
+    "Temporal": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_temporal.csv",
+      "bytes": 82805,
+      "rows": 188,
+      "cols": 34,
+      "expected_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "verified_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "sha256_match": true
+    },
+    "Repeated": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_repeated.csv",
+      "bytes": 3369009,
+      "rows": 7788,
+      "cols": 34,
+      "expected_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "verified_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "sha256_match": true
+    },
+    "Spatial": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_spatial.csv",
+      "bytes": 1738311,
+      "rows": 3844,
+      "cols": 35,
+      "expected_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "verified_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "sha256_match": true
+    }
+  },
+  "outputs": [
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/staleness_distribution_summary.csv",
+      "type": "csv",
+      "rows": 3,
+      "cols": 25,
+      "bytes": 775,
+      "sha256": "9ee1e0fb6ff4c6c48dd665aa18a78645f60de2bbe03ccb4f6913381233e25bca"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/staleness_error_by_bin.csv",
+      "type": "csv",
+      "rows": 21,
+      "cols": 13,
+      "bytes": 3930,
+      "sha256": "24dce7278ff9479f51f54aaffd7e77463770d1e1d9ff0926ff74d275253adb32"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/staleness_uncertainty_by_bin.csv",
+      "type": "csv",
+      "rows": 21,
+      "cols": 18,
+      "bytes": 5709,
+      "sha256": "85fd68eb37a07ba648d6800a06e2e2f8d0ab0258c294723be63a218d9edf3f3c"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/staleness_spearman_correlations.csv",
+      "type": "csv",
+      "rows": 15,
+      "cols": 13,
+      "bytes": 2140,
+      "sha256": "0ea3c66a42e32af3d53f8b33b983466292e2bb34924e1e85105c9440585d8edb"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/staleness_spearman_by_split.csv",
+      "type": "csv",
+      "rows": 80,
+      "cols": 7,
+      "bytes": 5761,
+      "sha256": "ab28f281d16fd06a67901a1165b1c2ff41843803f95e9138ec3b02cb23b2618f"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/fig1_staleness_distribution.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 176762,
+      "sha256": "527897d07ffee4dd7a284e681773b3b46ba154d7c2d07eceb0ab8b302cbef7b9"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/fig2_error_vs_staleness_bins.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 262637,
+      "sha256": "7a14519e16f0f5fa96d38b68a3154cc46255c6cea579fd538992f5a98ad23b94"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task05_staleness_analysis/fig3_uncertainty_coverage_vs_staleness.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 346631,
+      "sha256": "7caac0f53d4f909066b8c89dfca74f5734cf6deb2a2a8705b78c199665464cc0"
+    }
+  ]
+}

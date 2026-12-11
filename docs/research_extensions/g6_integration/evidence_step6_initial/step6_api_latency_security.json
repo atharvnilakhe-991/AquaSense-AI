@@ -1,0 +1,66 @@
+{
+  "endpoints": {
+    "/api/v1/health": {
+      "status": 200,
+      "ms": 75.54
+    },
+    "/api/v1/wells": {
+      "status": 200,
+      "ms": 372.76
+    },
+    "/api/v1/groundwater": {
+      "status": 200,
+      "ms": 5.29
+    },
+    "/api/v1/predictions": {
+      "status": 200,
+      "ms": 4.77
+    },
+    "/api/v1/recharge": {
+      "status": 200,
+      "ms": 4.01
+    },
+    "/api/v1/risk": {
+      "status": 200,
+      "ms": 3.79
+    },
+    "/api/v1/amdfe": {
+      "status": 200,
+      "ms": 4.14
+    },
+    "/api/v1/xai": {
+      "status": 200,
+      "ms": 5.95
+    },
+    "/api/v1/reliability": {
+      "status": 200,
+      "ms": 80.23
+    },
+    "/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=25&offset=0": {
+      "status": 200,
+      "ms": 245.58
+    },
+    "/wells/": {
+      "status": 401,
+      "ms": 9.94
+    },
+    "/groundwater/": {
+      "status": 200,
+      "ms": 30.3
+    },
+    "/predictions/": {
+      "status": 200,
+      "ms": 15.68
+    },
+    "/alerts/": {
+      "status": 200,
+      "ms": 14.54
+    }
+  },
+  "security": {
+    "sqli_well_id": 404,
+    "invalid_regime": 400,
+    "invalid_budget": 400,
+    "unauth_wells": 401
+  }
+}

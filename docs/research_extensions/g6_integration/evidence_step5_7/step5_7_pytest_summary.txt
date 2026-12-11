@@ -1,0 +1,4 @@
+python -m pytest -v app/tests/
+26 passed, 0 failed, 0 skipped, 11 warnings in 7.77s
+- app/tests/test_dashboard_api_g6.py: 21 passed
+- app/tests/test_database_integration_g6.py: 5 passed

@@ -1,0 +1,4 @@
+Check,Result,Feasible
+Source_Dataset_SHA256,MATCH (28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20),True
+Dimensions,"3,844 rows, 31 cols, 170 wells (2000-04-04 to 2024-05-01)",True
+Duplicate_Well_Date,"18 (CSD_ID, DateMsr) pairs (36 rows); preserve Row_Seq",True

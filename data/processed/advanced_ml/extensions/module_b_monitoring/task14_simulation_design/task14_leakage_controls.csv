@@ -1,0 +1,4 @@
+Control_ID,Rule
+L1,Strict cutoff t_d: only observations with DateMsr < t_d inform features
+L2,"Observed_WatLevel and Absolute_Error in (t_d, t_d+W] prohibited from ranking"
+L3,Regime and split boundaries preserved; no cross-regime pooling

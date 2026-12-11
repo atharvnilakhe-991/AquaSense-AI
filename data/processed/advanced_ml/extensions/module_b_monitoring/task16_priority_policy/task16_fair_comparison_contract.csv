@@ -1,0 +1,5 @@
+Parameter,Value
+Eligible_Wells,>=1 obs < t_d (161-162 wells)
+Decision_Dates,2018-01-01..2023-01-01 (6 dates)
+Outcome_Window,W = 365 days
+Visit_Budgets,"K_d = 16, 32, 48 (10%, 20%, 30%)"

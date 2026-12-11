@@ -1,0 +1,4 @@
+Regime,Decision_Dates,W_Days,Budget_Pct
+Temporal_Holdout,2018-01-01..2023-01-01 (6 annual),365,"10%, 20%, 30%"
+Repeated_Grouped_Well,2018-01-01..2023-01-01 (6 annual),365,"10%, 20%, 30%"
+Spatial_Cluster,2018-01-01..2023-01-01 (6 annual),365,"10%, 20%, 30%"

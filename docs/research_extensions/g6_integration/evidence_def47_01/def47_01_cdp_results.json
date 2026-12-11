@@ -1,0 +1,72 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "domIntegrity": {
+    "totalIds": 169,
+    "duplicateCount": 0,
+    "duplicates": {}
+  },
+  "explorerTests": {
+    "openDark": {
+      "modalVisible": true,
+      "rows": 20,
+      "rowCountText": "Showing 20 of 3,844 Records (Page 1)",
+      "overflowX": false
+    },
+    "filteredMatch": {
+      "rows": 1,
+      "rowCountText": "Showing 1 of 3,844 Records (Page 1)"
+    },
+    "filteredEmpty": {
+      "rows": 0,
+      "rowCountText": "Showing 0 of 3,844 Records (Page 1)"
+    },
+    "exportCheck": {
+      "triggered": true,
+      "download": "aquasense_phelps_groundwater_observations.csv"
+    },
+    "openLight": {
+      "theme": "light",
+      "overflowX": false,
+      "modalBox": {
+        "x": 60.5,
+        "y": 40,
+        "width": 1152,
+        "height": 720,
+        "top": 40,
+        "right": 1212.5,
+        "bottom": 760,
+        "left": 60.5
+      }
+    },
+    "openMobile": {
+      "overflowX": false,
+      "modalFitsViewport": true
+    },
+    "closedOk": true,
+    "reopenRows": 20
+  },
+  "regression": {
+    "home": true,
+    "dashboard": true,
+    "mapAndGisOverlay": {
+      "risk": 170,
+      "priority": 16
+    },
+    "predictionAndXai": {
+      "pred": true,
+      "shap": true
+    },
+    "recharge": true,
+    "risk": 15,
+    "reliability": 96,
+    "monitoringPriority": 25
+  },
+  "runtimeExceptions": [],
+  "screenshots": [
+    "c:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\docs\\research_extensions\\g6_integration\\evidence_def47_01\\def47_01_explorer_dark_1536.png",
+    "c:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\docs\\research_extensions\\g6_integration\\evidence_def47_01\\def47_01_explorer_filtered.png",
+    "c:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\docs\\research_extensions\\g6_integration\\evidence_def47_01\\def47_01_explorer_export.png",
+    "c:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\docs\\research_extensions\\g6_integration\\evidence_def47_01\\def47_01_explorer_light_1280.png",
+    "c:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\docs\\research_extensions\\g6_integration\\evidence_def47_01\\def47_01_explorer_mobile_375.png"
+  ]
+}

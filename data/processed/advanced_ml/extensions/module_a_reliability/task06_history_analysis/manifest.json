@@ -1,0 +1,193 @@
+{
+  "task_id": "phase1_module_a_task06_history_analysis",
+  "created_utc": "2026-12-07T10:33:32Z",
+  "script": "src/extensions/module_a_reliability/task06_history_analysis.py",
+  "python_executable": "C:\\Users\\athar\\OneDrive\\Desktop\\EDI Project\\.venv\\Scripts\\python.exe",
+  "python_version": "3.13.7",
+  "package_versions": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1"
+  },
+  "methodological_boundaries": {
+    "primary_explanatory_variable": "Previous_Observation_Count",
+    "regimes_analyzed_strictly_separately": [
+      "Temporal",
+      "Repeated",
+      "Spatial"
+    ],
+    "pooled_11820_rows": false,
+    "pooled_correlations_descriptive_only": true,
+    "low_sample_flag_threshold": 30,
+    "model_attribution_note": "Model identifier column is absent in persisted 08.9 interval CSVs and is intentionally not inferred.",
+    "causal_claims": false,
+    "final_reliability_thresholds_defined": false
+  },
+  "inputs": {
+    "Temporal": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_temporal.csv",
+      "bytes": 82805,
+      "rows": 188,
+      "cols": 38,
+      "expected_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "verified_sha256": "a25ba4c79d180a1dc161744b97b2cdddeaeac05fec1490d641aa176781548dff",
+      "sha256_match": true
+    },
+    "Repeated": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_repeated.csv",
+      "bytes": 3369009,
+      "rows": 7788,
+      "cols": 38,
+      "expected_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "verified_sha256": "4d96b4f5688dee48488611227bc6bb4ea7b1575db7f45501e7a1040c7a5a2ba4",
+      "sha256_match": true
+    },
+    "Spatial": {
+      "relative_path": "data/processed/advanced_ml/uncertainty/intervals/prediction_intervals_spatial.csv",
+      "bytes": 1738311,
+      "rows": 3844,
+      "cols": 39,
+      "expected_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "verified_sha256": "ea5743f7e84f3c25d66e2eae323dcad877b38d37c8928148674fb2f93e9b67b5",
+      "sha256_match": true
+    }
+  },
+  "integrity_checks": {
+    "Temporal": {
+      "warm_cold_mapping_mismatches": 0,
+      "bound_vs_boolean_coverage_mismatches": {
+        "Covered_90": 0,
+        "Covered_95": 0,
+        "CQR_Covered_90": 0,
+        "CQR_Covered_95": 0
+      },
+      "max_width_bound_abs_diff": {
+        "Interval_Width_90": 3.019806626980426e-14,
+        "Interval_Width_95": 5.861977570020827e-14,
+        "CQR_Interval_Width_90": 2.842170943040401e-14,
+        "CQR_Interval_Width_95": 4.263256414560601e-14
+      }
+    },
+    "Repeated": {
+      "warm_cold_mapping_mismatches": 0,
+      "bound_vs_boolean_coverage_mismatches": {
+        "Covered_90": 0,
+        "Covered_95": 0,
+        "CQR_Covered_90": 0,
+        "CQR_Covered_95": 0
+      },
+      "max_width_bound_abs_diff": {
+        "Interval_Width_90": 8.526512829121202e-14,
+        "Interval_Width_95": 6.039613253960852e-14,
+        "CQR_Interval_Width_90": 5.684341886080802e-14,
+        "CQR_Interval_Width_95": 7.105427357601002e-14
+      }
+    },
+    "Spatial": {
+      "warm_cold_mapping_mismatches": 0,
+      "bound_vs_boolean_coverage_mismatches": {
+        "Covered_90": 0,
+        "Covered_95": 0,
+        "CQR_Covered_90": 0,
+        "CQR_Covered_95": 0
+      },
+      "max_width_bound_abs_diff": {
+        "Interval_Width_90": 5.861977570020827e-14,
+        "Interval_Width_95": 5.684341886080802e-14,
+        "CQR_Interval_Width_90": 5.684341886080802e-14,
+        "CQR_Interval_Width_95": 5.684341886080802e-14
+      }
+    }
+  },
+  "outputs": [
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_distribution_summary.csv",
+      "type": "csv",
+      "rows": 9,
+      "cols": 15,
+      "bytes": 880,
+      "sha256": "e9611c139b763047cb92ecf4246314e70dd2f999325239d2a669a1abf7299e76"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_error_by_count_group.csv",
+      "type": "csv",
+      "rows": 33,
+      "cols": 13,
+      "bytes": 5762,
+      "sha256": "ae0e7dd7a45ace7cb02993e60606e31c27dc32c16916fd6cd10a98e601d09186"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_uncertainty_by_count_group.csv",
+      "type": "csv",
+      "rows": 33,
+      "cols": 18,
+      "bytes": 8609,
+      "sha256": "eaabdf25e6a4f797f489471ca0a565533b0d1653449041978e144e9314bd5439"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_metrics_exact_counts.csv",
+      "type": "csv",
+      "rows": 123,
+      "cols": 25,
+      "bytes": 45062,
+      "sha256": "590bd8e3ea54cc2edfb2e07b47d130ed41cc4fbb963f3354400ead566cc8935a"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_spearman_correlations.csv",
+      "type": "csv",
+      "rows": 30,
+      "cols": 14,
+      "bytes": 5132,
+      "sha256": "0db206d55fb3ec8ee52cfd9c327ca2d99f2e9f4c86c1181907180e5bfe72d53d"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_spearman_by_split.csv",
+      "type": "csv",
+      "rows": 160,
+      "cols": 7,
+      "bytes": 11532,
+      "sha256": "e39d637d5560c36801039670ff2ebb95cd0d3af0a8bdf99d4710ce794cd0b5aa"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/history_well_level_sensitivity.csv",
+      "type": "csv",
+      "rows": 9,
+      "cols": 16,
+      "bytes": 2074,
+      "sha256": "d797b2f51cb26e2ec6c07e05f08716655a9b3ee4c78a1083f825c1a46e26c387"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/fig1_obs_count_distribution.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 193287,
+      "sha256": "e51c909638e4efe3db4ae99fc8bc175412ecc9c50915e82c21a36b2195082205"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/fig2_error_vs_obs_count.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 277967,
+      "sha256": "e23fc8ff598a7a8e602b3fed80f494d25141ec342bca514e3bbc250bae865491"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/fig3_uncertainty_coverage_vs_obs_count.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 364830,
+      "sha256": "a4e98b8a630d42d29d1e8915e0acaabb22add61f5f197bed719bc9598fadc742"
+    },
+    {
+      "relative_path": "data/processed/advanced_ml/extensions/module_a_reliability/task06_history_analysis/fig4_warm_vs_cold_comparison.png",
+      "type": "png",
+      "rows": null,
+      "cols": null,
+      "bytes": 257023,
+      "sha256": "5cf05552a6dbc6248ae45ea73f7b4145d5da0e868e80948141507ba7e1334f44"
+    }
+  ]
+}

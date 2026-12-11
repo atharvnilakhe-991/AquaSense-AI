@@ -1,0 +1,66 @@
+{
+  "policy_version": "AquaSense_Priority_v1.0",
+  "status": "PASS WITH LIMITATIONS",
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "script_sha256": "9a5ba50869692c73244c9191e37067d8aed2a5d8e7815365f162cc6df2ea92a3",
+  "reference_artifacts": {
+    "task15_manifest_sha256": "31ce95b55e3f035877781db0b700e44f601cadebbd02b56aef4758b197101c88",
+    "task16_manifest_sha256": "43352ed2a35015775344719bff28bde0e6ebd06bfb8a0cda761af5e486ca29b8"
+  },
+  "files": {
+    "task20_component_scores.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_component_scores.csv",
+      "bytes": 78454,
+      "rows": 969,
+      "sha256": "be4fe5537baeac2de703ef59809d9c195795ba81fcfdf6e25f412aa614af5b28"
+    },
+    "task20_decision_time_features.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_decision_time_features.csv",
+      "bytes": 44638,
+      "rows": 969,
+      "sha256": "f97c809f3d04b4a17c5dedf2b5528be677e56b6b8741506391e855f4a27db197"
+    },
+    "task20_full_rankings.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_full_rankings.csv",
+      "bytes": 288438,
+      "rows": 2907,
+      "sha256": "03f96bdc6f0e23c0a1f37763c3a0b89da424a531a2539d2439eed764cf8435a4"
+    },
+    "task20_open_issues.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_open_issues.csv",
+      "bytes": 274,
+      "rows": 3,
+      "sha256": "f3185d8c2eb63aea6507020337d05a82e31aa65179f14cd73e9b269a0d5020eb"
+    },
+    "task20_policy_configuration.json": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_policy_configuration.json",
+      "bytes": 778,
+      "rows": null,
+      "sha256": "0fde6a94f77f89dd245e8356ff3658b9ac4a28ed1fdc40442b116c87cccc07f4"
+    },
+    "task20_priority_selections.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_priority_selections.csv",
+      "bytes": 128346,
+      "rows": 1728,
+      "sha256": "3b58c29cb0e1f023158460d7b0b5a3d4cf3d3e2e5964c1b4a63cf4a31af3de77"
+    },
+    "task20_reproducibility_tests.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_reproducibility_tests.csv",
+      "bytes": 2208,
+      "rows": 19,
+      "sha256": "89b65bc43f8bb20c950c7528651242aad3ceffe840edb0fd6ab2ded38777b1cc"
+    },
+    "task20_selection_summary.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_selection_summary.csv",
+      "bytes": 4754,
+      "rows": 54,
+      "sha256": "cd3db0e47a4ce2145e1dbcb8137e3857d84c2596426f1476f9eb39aab6cd5084"
+    },
+    "task20_validation_results.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task20_aquasense_priority/task20_validation_results.csv",
+      "bytes": 2208,
+      "rows": 19,
+      "sha256": "89b65bc43f8bb20c950c7528651242aad3ceffe840edb0fd6ab2ded38777b1cc"
+    }
+  }
+}

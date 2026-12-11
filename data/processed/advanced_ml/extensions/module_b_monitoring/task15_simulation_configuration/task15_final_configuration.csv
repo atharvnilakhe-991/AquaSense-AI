@@ -1,0 +1,10 @@
+Parameter,Final_Value,Rationale
+Decision-date schedule,Annual Jan-01 (non-overlapping),Matches 338.5d median gap; 0 overlap
+Decision-date list,"2018-01-01, 2019-01-01, 2020-01-01, 2021-01-01, 2022-01-01, 2023-01-01","161-162 eligible wells, 52.5%-79.5% evaluability"
+Eligibility rule,>=1 valid observation strictly before t_d,Decision-time only; no future leakage
+Outcome window W,"365 days: (t_d, t_d + 365d]",75th percentile inter-obs gap = 365.0d
+Visit-budget values K_d,"10%, 20%, 30% of eligible wells (16, 32, 48)",Proportional capacity without exceeding n_eligible
+Decision unit,"(CSD_ID, DateMsr) unique well-date",1 well consumes at most 1 budget slot per t_d
+Duplicate outcome-counting rule,"1 well-visit capture per (CSD_ID, DateMsr); preserve both Row_Seqs; no WatLevel averaging",Prevents double-counting while preserving traceability
+Random baseline seed policy,30 reproducible seeds (42..71),Captures random-selection distribution
+Widest-Interval feasibility,NOT YET FEASIBLE (excluded for 2018-2022 t_d),No pre-t_d Module A intervals for 2018-2022

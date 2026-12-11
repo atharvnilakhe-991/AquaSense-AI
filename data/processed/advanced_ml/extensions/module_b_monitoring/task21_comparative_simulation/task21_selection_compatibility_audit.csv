@@ -1,0 +1,4 @@
+Strategy,Regimes,Decision_Dates,Budgets,Rows,Expected_Rows,Trials_Per_Combo,Ineligible_Selections,Compatible
+Random_Selection_T17,3,6,3,51840,51840,30,0,True
+Stalest_First_T18,3,6,3,1728,1728,1,0,True
+AquaSense_Priority_T20,3,6,3,1728,1728,1,0,True

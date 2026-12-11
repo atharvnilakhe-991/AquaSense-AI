@@ -1,0 +1,50 @@
+{
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "files": {
+    "task16_candidate_feature_audit.csv": {
+      "rows": 4,
+      "bytes": 326,
+      "sha256": "6ece43234f9a00b303a048c579e7a4e4993eb43440d26c653bbfbc4a7d491a92"
+    },
+    "task16_decision_time_availability.csv": {
+      "rows": 6,
+      "bytes": 228,
+      "sha256": "cdde49f746f390cc7a982d653c91d1a8082c8c8854eb767a36bd786a5c57a59f"
+    },
+    "task16_fair_comparison_contract.csv": {
+      "rows": 4,
+      "bytes": 191,
+      "sha256": "f53956a193ee85c11135abfed4c23b7148db9424b9cf38ad3395295859dbed9e"
+    },
+    "task16_final_policy_specification.csv": {
+      "rows": 5,
+      "bytes": 279,
+      "sha256": "47cbcdd7fdf6b9377b6d709e19a7548617045145e2040b0b29303cae5271818c"
+    },
+    "task16_missing_value_and_tie_break_rules.csv": {
+      "rows": 4,
+      "bytes": 286,
+      "sha256": "564e2e27a8a14e78be90757ae5cda9d1bc136a333561eff041518721717b3580"
+    },
+    "task16_normalization_and_weight_justification.csv": {
+      "rows": 2,
+      "bytes": 370,
+      "sha256": "a10a675ebd70f2483d2bd88966b73085e75636db4dc9263e285fb2742cfed8be"
+    },
+    "task16_open_issues.csv": {
+      "rows": 1,
+      "bytes": 97,
+      "sha256": "645969dfd973454d1752be01699d187298508df7229d768dfc6721372981eaad"
+    },
+    "task16_policy_candidate_comparison.csv": {
+      "rows": 4,
+      "bytes": 468,
+      "sha256": "6ff99bc1467fc6b60dcc938d9dacf1e7c5f5b575ad37a76d7dcbedc5a88d79e3"
+    },
+    "task16_regime_compatibility.csv": {
+      "rows": 3,
+      "bytes": 178,
+      "sha256": "bb714a3609b489e0ad7e78ad00572a2471cba79a0ba510a3a7fe66abf7ea772a"
+    }
+  }
+}

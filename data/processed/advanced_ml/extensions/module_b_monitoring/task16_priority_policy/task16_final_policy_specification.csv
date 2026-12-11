@@ -1,0 +1,6 @@
+Field,Value
+Policy_Name,AquaSense_Priority_v1.0
+Formula,"Score(w, t_d) = 0.5 * R_stale(w, t_d) + 0.5 * R_hist_deficit(w, t_d)"
+Ranking_Direction,Descending Score (1st = highest priority)
+Decision_Unit,1 entry per unique eligible CSD_ID at t_d
+Cutoff,Strictly DateMsr < t_d

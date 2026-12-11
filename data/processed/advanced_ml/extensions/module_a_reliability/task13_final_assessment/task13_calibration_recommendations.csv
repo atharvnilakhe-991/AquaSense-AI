@@ -1,0 +1,4 @@
+Regime,Preferred_Approach,Alternative,Rationale
+Temporal_Holdout,A2 (History-Conditioned),A1 (Staleness-Conditioned),Lowest MPIW90 (10.45) and Mean Interval Score (10.91) with PICP90=0.9681; A1 achieves highest PICP90=0.9840.
+Repeated_Grouped_Well,A3 (Combined),A0 (Global),"Highest PICP90 (0.8715 vs 0.8629 A0) and lowest undercoverage across seeds, at cost of wider intervals (19.27 vs 16.11)."
+Spatial_Cluster,A3 (Combined),A1 (Staleness-Conditioned),"Highest PICP90 (0.7927 vs 0.7690 A0) and lowest Mean Interval Score (45.12 vs 46.46 A0), though spatial undercoverage remains substantial."

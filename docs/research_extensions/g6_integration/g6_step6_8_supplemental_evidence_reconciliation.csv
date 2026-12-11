@@ -1,0 +1,7 @@
+Check_ID,Task,Requirement,Observed_Evidence,Classification,Notes
+SUP-01,Task 1,Identify canonical scientific artifacts,4 Module A CSVs + 2 Module B CSVs hashed and verified,PASS,task22_budget_summary.csv not present at that path
+SUP-02,Task 2,Module A null/nFinite=0/A0 verification,32 null Std_PICP; 14 n_finite=0; 0 A0 conditioning rows,PASS,Independently verified from CSVs
+SUP-03,Task 3,Module B 2907 rows & 50/50 formula,2907 rows; Rank ASC intact; max diff 1.11e-16,PASS,Independently verified from task20_full_rankings.csv
+SUP-04,Task 4,GIS Priority Overlay & 170 risk markers,priorityOverlayLayer (14 refs in index.html); CDP 0 exceptions,PASS,Cosmetic CartoDB watermark (LIM-CARTO-01)
+SUP-05,Task 5,Frontend count reconciliation,8 hash routes + 4 embedded/overlay features = 12 items,PASS,GIS Priority Overlay is a Leaflet layer
+SUP-06,Task 6,Preservation verification,All 11 protected + 8 scientific/test + 5 Step 6.8 files hashed,PASS,Git HEAD a8bbf6dce68f85be7eb7c1e8ba32d3db64942e20 unchanged

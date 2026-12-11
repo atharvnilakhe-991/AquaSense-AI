@@ -1,0 +1,643 @@
+{
+  "screenshots": {
+    "01_home_1536_dark.png": 1435236,
+    "02_auth_guard_login_modal.png": 251755,
+    "03_dashboard_1536_dark.png": 177587,
+    "04_data_explorer_modal.png": 223650,
+    "05_gis_map_overlay_off_1536_dark.png": 174762,
+    "06_gis_k16_overlay_1536_dark.png": 197496,
+    "07_gis_k16_rank1_popup.png": 218773,
+    "08_gis_k48_overlay_1536_dark.png": 211249,
+    "09_prediction_analysis_1536_dark.png": 130744,
+    "10_recharge_analysis_1536_dark.png": 148415,
+    "11_risk_assessment_1536_dark.png": 241636,
+    "12_reliability_1536_dark.png": 136883,
+    "13_monitoring_priority_1536_dark.png": 197415,
+    "14_dashboard_1280_light.png": 153223,
+    "15_monitoring_1280_light.png": 161872,
+    "16_gis_375_mobile_dark.png": 57958
+  },
+  "home": {
+    "check": {
+      "homeVisible": true,
+      "navLinks": [
+        "Home",
+        "Dashboard",
+        "Groundwater Map",
+        "Prediction Analysis",
+        "Recharge Analysis",
+        "Risk Assessment",
+        "Reliability",
+        "Priority Triage"
+      ],
+      "sections": 9,
+      "amdfeHeading": true,
+      "xaiHeading": true,
+      "gisPreview": true,
+      "hasHeroBg": true,
+      "allWellsLen": 170,
+      "isAuthenticated": false,
+      "aquaSenseDataKeys": [
+        "groundwater",
+        "predictions",
+        "recharge",
+        "risk",
+        "xai",
+        "amdfe"
+      ]
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/",
+      "hash": "#/"
+    }
+  },
+  "overview_modal": {
+    "opened": true,
+    "closed": true
+  },
+  "auth_guard": {
+    "/dashboard": {},
+    "/groundwater-map": {},
+    "/prediction-analysis": {},
+    "/recharge-analysis": {},
+    "/risk-assessment": {},
+    "/reliability": {},
+    "/monitoring-priority": {}
+  },
+  "dashboard": {
+    "check": {
+      "visible": true,
+      "kpis": [
+        "Monitoring Wells",
+        "Observations",
+        "Latest Water Level",
+        "30d Prediction",
+        "Recharge Indicator",
+        "Risk Indicator"
+      ],
+      "hasDashChart": true,
+      "chartCanvasW": 546,
+      "chartCanvasH": 256,
+      "authBadge": "Analyst\nLogout\n\u238b",
+      "amdfePresent": true
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/dashboard",
+      "hash": "#/dashboard"
+    }
+  },
+  "notif_modal": {
+    "opened": true
+  },
+  "data_explorer": {
+    "initial": {
+      "open": true,
+      "rows": 20,
+      "countTxt": "Showing 20 of 3,844 Records (Page 1)",
+      "firstWell": "08N 20W 06 AAA",
+      "firstQual": "95.3% SNR Validated",
+      "townshipOpts": [
+        "all"
+      ],
+      "sourceOpts": [
+        "all",
+        "SNR",
+        "USGS",
+        "NRD"
+      ]
+    },
+    "search_OBS_005": {
+      "rows": 1,
+      "countTxt": "Showing 1 of 3,844 Records (Page 1)"
+    },
+    "filter_SNR_rows": 20,
+    "filter_USGS_rows": 0,
+    "downloads_events": [
+      {
+        "suggestedFilename": "aquasense_phelps_groundwater_observations.csv",
+        "url": "data:text/csv;charset=utf-8,Observation_ID,Well_ID,Date,Latitude,Longitude,Water_Depth_m,Temperature,Rainfall,Soil_Moisture,Quality%0AOBS-001,08N%2020W%2006%20AAA,2015-05-05,40.6814,-99.6265,5.68,10.5%20%C2%B0C,510%20mm,0.240%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-002,402107099262000,2025-04-22,40.3508,-99.4377,197.2,10.7%20%C2%B0C,515%20mm,0.255%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-003,402110099140001,2020-04-13,40.352,-99.2329,166.5,10.9%20%C2%B0C,520%20mm,0.270%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-004,402115099213100,2025-04-22,40.3547,-99.3594,201.27,11.1%20%C2%B0C,525%20mm,0.285%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-005,402124099201601,2025-06-18,40.3563,-99.3404,180.9,11.3%20%C2%B0C,530%20mm,0.300%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-006,402159099301600,2025-04-28,40.3649,-99.5022,180.35,10.5%20%C2%B0C,535%20mm,0.315%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-007,402200099160700,2025-04-21,40.3669,-99.2672,148.6,10.7%20%C2%B0C,540%20mm,0.330%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-008,402233099341700,2025-04-22,40.3763,-99.5728,111.54,10.9%20%C2%B0C,545%20mm,0.345%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-009,402301099272901,2006-04-15,40.3836,-99.4584,192.14,11.1%20%C2%B0C,550%20mm,0.240%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-010,402320099231001,2025-04-22,40.3891,-99.3862,213.07,11.3%20%C2%B0C,555%20mm,0.255%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-011,402326099185300,2025-04-21,40.3904,-99.3165,148.6,10.5%20%C2%B0C,560%20mm,0.270%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-012,402334099293301,2025-04-10,40.3927,-99.4925,135.23,10.7%20%C2%B0C,565%20mm,0.285%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-013,402334099293302,2025-04-10,40.3927,-99.4925,135.35,10.9%20%C2%B0C,510%20mm,0.300%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-014,402340099353701,2019-04-17,40.3945,-99.594,24.11,11.1%20%C2%B0C,515%20mm,0.315%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-015,402342099143300,2025-04-21,40.3944,-99.2427,115.31,11.3%20%C2%B0C,520%20mm,0.330%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-016,402404099383400,2025-04-22,40.4017,-99.6419,86.77,10.5%20%C2%B0C,525%20mm,0.345%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-017,402406099311800,2025-04-22,40.4015,-99.521,180.22,10.7%20%C2%B0C,530%20mm,0.240%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-018,402421099112000,2025-04-21,40.4055,-99.1892,62.62,10.9%20%C2%B0C,535%20mm,0.255%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-019,402423099152001,2025-04-11,40.4064,-99.2555,93.7,11.1%20%C2%B0C,540%20mm,0.270%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated%0AOBS-020,402435099262900,2025-04-22,40.4077,-99.4408,207,11.3%20%C2%B0C,545%20mm,0.285%20m%C2%B3/m%C2%B3,95.3%25%20SNR%20Validated"
+      }
+    ],
+    "downloaded_files": [
+      {
+        "name": "bd237347-e029-4a04-979b-eb26cba2956a",
+        "size": 2264,
+        "lines": 21
+      }
+    ]
+  },
+  "gis": {
+    "default_state": {
+      "mapInitialized": true,
+      "markersLayerCount": 170,
+      "svgPathsCount": 171,
+      "overlayEnabled": false,
+      "overlayLayerCount": 0,
+      "overlayPinsDom": 0,
+      "countBadge": "Overlay OFF",
+      "legendText": "Priority Selected Marker (Overlay OFF)",
+      "statusHidden": true,
+      "staticBtnLabels": [
+        "All (170)",
+        "Critical (24)",
+        "High (19)",
+        "Moderate (42)",
+        "Stable (85)"
+      ],
+      "liveRiskCounts": {
+        "Moderate": 17,
+        "High": 88,
+        "Stable": 27,
+        "Critical": 38
+      },
+      "tileImgsLoaded": 12,
+      "tileImgsTotal": 12
+    },
+    "k16": {
+      "enabled": true,
+      "overlayLayerCount": 16,
+      "overlayPinsDom": 16,
+      "selectedLen": 16,
+      "skippedUnmatched": [],
+      "countBadge": "16 of 162 selected (K=16)",
+      "legendText": "Priority Selected Marker (K=16: 16 shown \u2022 2023-01-01)",
+      "statusHidden": true
+    },
+    "rank1_popup": "Rank #1\nBudget K=16\n402756099270601\nDecision Date: 2023-01-01\nRegime: Temporal_Holdout\nPriority Score: 0.9969\nStaleness: 8286 days | Prior Obs: 1\nR_stale: 1.0000 | R_hist_deficit: 0.9938\nSelection: Selected at K=16 (K16: Yes, K32: Yes, K48: Yes)\nWGS84: 40.4663\u00b0 N, 99.4548\u00b0 W\nRetrospective monitoring-priority baseline (pre-decision inputs); not a prediction of future groundwater depletion.",
+    "well_marker_popup_and_panel": {
+      "popupText": "08N 20W 06 AAA\nCluster 3 Township Township\nDepth: 5.68 ft\nStatus: Moderate",
+      "panelWellId": "08N 20W 06 AAA",
+      "panelLocation": "Cluster 3 Township, Phelps Co., NE",
+      "panelCoords": "40.6814\u00b0 N, 99.6265\u00b0 W",
+      "panelDepth": "5.68 ft depth",
+      "panelRisk": "Moderate"
+    },
+    "k32": {
+      "overlayLayerCount": 32,
+      "overlayPinsDom": 32,
+      "selectedLen": 32,
+      "skippedUnmatched": [],
+      "countBadge": "32 of 162 selected (K=32)",
+      "legendText": "Priority Selected Marker (K=32: 32 shown \u2022 2023-01-01)"
+    },
+    "k48": {
+      "overlayLayerCount": 48,
+      "overlayPinsDom": 48,
+      "selectedLen": 48,
+      "skippedUnmatched": [],
+      "countBadge": "48 of 162 selected (K=48)",
+      "legendText": "Priority Selected Marker (K=48: 48 shown \u2022 2023-01-01)"
+    },
+    "regime_date_switches": {
+      "Spatial_Cluster_2023-01-01": {
+        "pins": 16,
+        "skipped": 0,
+        "badge": "16 of 162 selected (K=16)",
+        "meta": {
+          "decisionDate": "2023-01-01",
+          "regime": "Spatial_Cluster",
+          "eligibleWellsCount": 162,
+          "budgetK": 16,
+          "expectedCount": 16
+        }
+      },
+      "Repeated_Grouped_Well_2022-01-01": {
+        "pins": 16,
+        "skipped": 0,
+        "badge": "16 of 162 selected (K=16)",
+        "meta": {
+          "decisionDate": "2022-01-01",
+          "regime": "Repeated_Grouped_Well",
+          "eligibleWellsCount": 162,
+          "budgetK": 16,
+          "expectedCount": 16
+        }
+      },
+      "Temporal_Holdout_2018-01-01": {
+        "pins": 16,
+        "skipped": 0,
+        "badge": "16 of 161 selected (K=16)",
+        "meta": {
+          "decisionDate": "2018-01-01",
+          "regime": "Temporal_Holdout",
+          "eligibleWellsCount": 161,
+          "budgetK": 16,
+          "expectedCount": 16
+        }
+      },
+      "Temporal_Holdout_2023-01-01": {
+        "pins": 16,
+        "skipped": 0,
+        "badge": "16 of 162 selected (K=16)",
+        "meta": {
+          "decisionDate": "2023-01-01",
+          "regime": "Temporal_Holdout",
+          "eligibleWellsCount": 162,
+          "budgetK": 16,
+          "expectedCount": 16
+        }
+      }
+    },
+    "independence": {
+      "filter_critical": {
+        "markers": 38,
+        "overlay": 16
+      },
+      "filter_high": {
+        "markers": 88,
+        "overlay": 16
+      },
+      "filter_moderate": {
+        "markers": 17,
+        "overlay": 16
+      },
+      "filter_stable": {
+        "markers": 27,
+        "overlay": 16
+      },
+      "filter_all": {
+        "markers": 170,
+        "overlay": 16
+      },
+      "critical_overlay_off": {
+        "markers": 38,
+        "overlay": 0,
+        "badge": "Overlay OFF"
+      },
+      "critical_overlay_back_on": {
+        "markers": 38,
+        "overlay": 16,
+        "badge": "16 of 162 selected (K=16)"
+      }
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/groundwater-map",
+      "hash": "#/groundwater-map"
+    }
+  },
+  "prediction_analysis": {
+    "initial": {
+      "visible": true,
+      "optionsCount": 170,
+      "selectedWell": "08N 20W 06 AAA",
+      "observed": "5.68 ft",
+      "forecast": "5.88 ft",
+      "interval": "\u00b14.8 ft",
+      "hasPredChart": true,
+      "chartW": 1166,
+      "chartH": 320,
+      "shapItems": 4
+    },
+    "five_year": {
+      "sub": "Observed soundings vs. ML trajectory with 90% conformal band (5-Year View)",
+      "labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025F"
+      ]
+    },
+    "switched_well": {
+      "selectedWell": "402159099301600",
+      "title": "Hydrograph Forecast: Station 402159099301600 (Cluster 1 Township)",
+      "observed": "180.35 ft",
+      "forecast": "180.89 ft"
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/prediction-analysis",
+      "hash": "#/prediction-analysis"
+    }
+  },
+  "recharge_analysis": {
+    "check": {
+      "visible": true,
+      "hasDisclaimer": true,
+      "cardsCount": 6,
+      "rrpiShown": true
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/recharge-analysis",
+      "hash": "#/recharge-analysis"
+    }
+  },
+  "risk_assessment": {
+    "check": {
+      "visible": true,
+      "rows": 15,
+      "firstWell": "402159099301600",
+      "cardsCount": 5
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/risk-assessment",
+      "hash": "#/risk-assessment"
+    }
+  },
+  "reliability": {
+    "default": {
+      "visible": true,
+      "bannerHidden": true,
+      "regimeBadge": "96 configurations",
+      "regimeRows": 96,
+      "cohortBadge": "192 cohort rows",
+      "cohortRows": 192,
+      "groupsBadge": "416 group rows",
+      "groupsRows": 416,
+      "limitationsCount": 4,
+      "charts": {
+        "picp": true,
+        "mpiw": true,
+        "cohort": true
+      },
+      "hasInfinityNote": true,
+      "hasSingleSplitNote": true
+    },
+    "a0_filter": {
+      "regimeRows": 24,
+      "groupsRows": 0,
+      "a0NoticeVisible": true
+    },
+    "reset_regime_rows": 96,
+    "error_state": {
+      "bannerVisible": true,
+      "bannerText": "RELIABILITY DATA UNAVAILABLE\n\nHTTP 500: Simulated 500 error for verification\n\nRetry",
+      "contentHidden": true
+    },
+    "recovered_after_retry": {
+      "bannerHidden": true,
+      "regimeRows": 96
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/reliability",
+      "hash": "#/reliability"
+    }
+  },
+  "monitoring_priority": {
+    "default": {
+      "visible": true,
+      "bannerHidden": true,
+      "task19BlockedText": "BLOCKED (0/18)",
+      "formulaText": "Score(w, t_d) = 0.5 * R_stale + 0.5 * R_hist_deficit",
+      "eligibleText": "162 wells",
+      "returnedText": "Loaded 25 of 162 rows",
+      "rowsLoaded": 25,
+      "ranksStrictlyAsc": true,
+      "firstRankWell": "402756099270601",
+      "budgetByRegimeRows": 9,
+      "widestIntervalExcluded": true,
+      "charts": {
+        "component": true,
+        "evaluability": true,
+        "capture": true
+      }
+    },
+    "after_load_more_rows": 50,
+    "budget_overall_rows": 9,
+    "well_filter_match": {
+      "rows": 1,
+      "well": "402756099270601"
+    },
+    "empty_well_filter": {
+      "rows": 1,
+      "emptyVisible": false
+    },
+    "error_state": {
+      "bannerVisible": true,
+      "bannerText": "MONITORING PRIORITY DATA UNAVAILABLE\n\nHTTP 500: Simulated 500 error for verification\n\nRetry",
+      "contentHidden": true
+    },
+    "recovered_after_retry": {
+      "bannerHidden": true,
+      "rowsLoaded": 25
+    },
+    "layout_1536_dark": {
+      "innerWidth": 1536,
+      "innerHeight": 900,
+      "scrollWidth": 1529,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/monitoring-priority",
+      "hash": "#/monitoring-priority"
+    }
+  },
+  "responsive": {
+    "1280x800_light_/dashboard": {
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1273,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "light",
+      "currentPage": "/dashboard",
+      "hash": "#/dashboard"
+    },
+    "1280x800_light_/groundwater-map": {
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1273,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "light",
+      "currentPage": "/groundwater-map",
+      "hash": "#/groundwater-map"
+    },
+    "1280x800_light_/reliability": {
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1273,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "light",
+      "currentPage": "/reliability",
+      "hash": "#/reliability"
+    },
+    "1280x800_light_/monitoring-priority": {
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1273,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "light",
+      "currentPage": "/monitoring-priority",
+      "hash": "#/monitoring-priority"
+    },
+    "375x812_dark_/": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/",
+      "hash": "#/"
+    },
+    "375x812_dark_/dashboard": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/dashboard",
+      "hash": "#/dashboard"
+    },
+    "375x812_dark_/groundwater-map": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/groundwater-map",
+      "hash": "#/groundwater-map"
+    },
+    "375x812_dark_/reliability": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/reliability",
+      "hash": "#/reliability"
+    },
+    "375x812_dark_/monitoring-priority": {
+      "innerWidth": 375,
+      "innerHeight": 812,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "totalIds": 169,
+      "duplicateIds": [],
+      "theme": "dark",
+      "currentPage": "/monitoring-priority",
+      "hash": "#/monitoring-priority"
+    },
+    "mobile_menu_open": true
+  },
+  "telemetry": {
+    "browser_version": "Chrome/158.0.8127.108",
+    "pre_simulated_500_counts": {
+      "console_errors": 0,
+      "runtime_exceptions": 0,
+      "log_errors": 1,
+      "api_non_200": 0
+    },
+    "console_errors": [],
+    "console_warnings": [
+      "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+    ],
+    "runtime_exceptions": [],
+    "log_errors": [
+      {
+        "source": "network",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "timestamp": 1796970728208.932,
+        "url": "http://127.0.0.1:5173/favicon.ico",
+        "networkRequestId": "19668.89"
+      },
+      {
+        "source": "network",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "timestamp": 1796970760946.481,
+        "url": "http://localhost:8000/api/v1/reliability",
+        "networkRequestId": "19668.128"
+      },
+      {
+        "source": "network",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "timestamp": 1796970766815.378,
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&well_id=NONEXISTENT-999&limit=25&offset=0",
+        "networkRequestId": "19668.133"
+      },
+      {
+        "source": "network",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "timestamp": 1796970768469.484,
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=25&offset=0",
+        "networkRequestId": "19668.135"
+      }
+    ],
+    "api_responses_count": 36,
+    "api_non_200": [
+      {
+        "url": "http://localhost:8000/api/v1/reliability",
+        "status": 500
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&well_id=NONEXISTENT-999&limit=25&offset=0",
+        "status": 404
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=25&offset=0",
+        "status": 500
+      }
+    ],
+    "tile_responses_count": 16,
+    "tile_non_200": [],
+    "failed_requests": []
+  }
+}

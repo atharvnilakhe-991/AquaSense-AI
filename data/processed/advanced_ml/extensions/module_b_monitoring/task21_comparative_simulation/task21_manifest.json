@@ -1,0 +1,84 @@
+{
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "script_sha256": "5968ae8748647f692eae17fa467487c1fe9d8761bf742d84de0971b7322141a5",
+  "files": {
+    "task21_budget_response.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_budget_response.csv",
+      "bytes": 1026,
+      "rows": 3,
+      "sha256": "cab21e1a7f260b025a854544a2ba16a96d535fba19c15c78bd2654e0a8a29b63"
+    },
+    "task21_date_wise_comparison.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_date_wise_comparison.csv",
+      "bytes": 2412,
+      "rows": 18,
+      "sha256": "1d3cff20b2bbf773030a26ba6f19906ed11f83d6ec479d8bbbbbf6383f9eb3c5"
+    },
+    "task21_metric_definitions.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_metric_definitions.csv",
+      "bytes": 362,
+      "rows": 5,
+      "sha256": "6fabf9bdcbe2f9369bdc23d2e8fb0e88ec4a2ca37d4be01ae71659e914517443"
+    },
+    "task21_open_issues.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_open_issues.csv",
+      "bytes": 283,
+      "rows": 3,
+      "sha256": "c22e1e837808e3954af526a312674bfdb93f212dfd33268f4ad1faba02da0b71"
+    },
+    "task21_outcome_event_reconstruction.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_outcome_event_reconstruction.csv",
+      "bytes": 489,
+      "rows": 6,
+      "sha256": "81c50a8f3a0d4c2803728b87a5139af509aa12ea54e3164b0e75383725b208ec"
+    },
+    "task21_random_baseline_summary.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_random_baseline_summary.csv",
+      "bytes": 27584,
+      "rows": 54,
+      "sha256": "340915c812330c4e44ccce36ef0a08c7de5f4bedf2d0fce6838a301c16834028"
+    },
+    "task21_random_trial_metrics.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_random_trial_metrics.csv",
+      "bytes": 155228,
+      "rows": 1620,
+      "sha256": "c06eb1e4f5db4e0aa6949bf8ba7e44b71b781de362f99301e9cf39df8aa51c13"
+    },
+    "task21_regime_comparison.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_regime_comparison.csv",
+      "bytes": 1982,
+      "rows": 9,
+      "sha256": "ef066251e7283e733127e244549f3f91b0e11551814dd75bb2b4646d46842350"
+    },
+    "task21_reproducibility_tests.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_reproducibility_tests.csv",
+      "bytes": 1937,
+      "rows": 19,
+      "sha256": "4c622f9e4b25cbd1b6b127d66d48e1191b50c98d9f780b84f7237232d5f6bb25"
+    },
+    "task21_selection_compatibility_audit.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_selection_compatibility_audit.csv",
+      "bytes": 253,
+      "rows": 3,
+      "sha256": "75fc384ccd581fca75b6f0e1dd4bb9c0864e0aa835337de20f71ed6aba2434d0"
+    },
+    "task21_strategy_comparison.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_strategy_comparison.csv",
+      "bytes": 36495,
+      "rows": 54,
+      "sha256": "703ad1d8c9d3185c776aacdd87b396e6e46a5110949a1ff7b24f6f3664dbfce7"
+    },
+    "task21_validation_results.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_validation_results.csv",
+      "bytes": 1937,
+      "rows": 19,
+      "sha256": "4c622f9e4b25cbd1b6b127d66d48e1191b50c98d9f780b84f7237232d5f6bb25"
+    },
+    "task21_well_level_evaluation.csv": {
+      "relative_path": "data/processed/advanced_ml/extensions/module_b_monitoring/task21_comparative_simulation/task21_well_level_evaluation.csv",
+      "bytes": 36244,
+      "rows": 969,
+      "sha256": "1083daa15140fe18226959fbd0f97b77784fb8a46ad0e2dcd1f4fc4dee9e6fe6"
+    }
+  }
+}

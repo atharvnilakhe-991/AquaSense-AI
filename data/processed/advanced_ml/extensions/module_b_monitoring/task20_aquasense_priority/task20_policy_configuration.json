@@ -1,0 +1,34 @@
+{
+  "policy_name": "AquaSense_Priority_v1.0",
+  "formula": "0.5 * R_stale + 0.5 * R_hist_deficit",
+  "weights": {
+    "R_stale": 0.5,
+    "R_hist_deficit": 0.5
+  },
+  "percentile_normalization": "(average_rank - 1) / (n - 1) in [0.0, 1.0]",
+  "tie_break": [
+    "AquaSense_Priority_Score DESC",
+    "Staleness_At_td DESC",
+    "Prior_Obs_Count_At_td ASC",
+    "CSD_ID ASC"
+  ],
+  "decision_dates": [
+    "2018-01-01",
+    "2019-01-01",
+    "2020-01-01",
+    "2021-01-01",
+    "2022-01-01",
+    "2023-01-01"
+  ],
+  "budgets": [
+    16,
+    32,
+    48
+  ],
+  "regimes": [
+    "Temporal_Holdout",
+    "Repeated_Grouped_Well",
+    "Spatial_Cluster"
+  ],
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20"
+}

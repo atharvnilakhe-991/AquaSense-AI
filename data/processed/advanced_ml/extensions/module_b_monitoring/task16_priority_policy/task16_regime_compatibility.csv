@@ -1,0 +1,4 @@
+Regime,Compatible,Notes
+Temporal_Holdout,True,Strict < t_d cutoff
+Repeated_Grouped_Well,True,Well-level dependence preserved
+Spatial_Cluster,True,No held-out cluster leakage

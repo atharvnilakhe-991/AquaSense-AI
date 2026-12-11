@@ -1,0 +1,12 @@
+Component,Frontend Function,API Endpoint,Backend Router,Backend Service,Actual Data Source
+Dashboard,loadBackendData / initDashboardChart,/api/v1/groundwater & /api/v1/amdfe,dashboard_api,data_adapter,groundwater_irregular_observation_features.csv
+Groundwater Map,loadBackendData / initFullMap,/api/v1/wells,dashboard_api,data_adapter,groundwater_irregular_observation_features.csv
+Prediction Analysis,updatePredictionAnalysis,/api/v1/predictions,dashboard_api,data_adapter,CSV/JSON prediction artifacts
+Recharge Analysis,loadBackendData,/api/v1/recharge,dashboard_api,data_adapter,CSV/JSON recharge artifacts
+Risk Assessment,renderRiskTable,/api/v1/wells & /api/v1/risk,dashboard_api,data_adapter,groundwater_irregular_observation_features.csv
+AMDFE,loadBackendData,/api/v1/amdfe,dashboard_api,data_adapter,AMDFE JSON/CSV artifacts
+XAI,updatePredictionAnalysis,/api/v1/xai & /api/v1/predictions,dashboard_api,data_adapter,XAI TreeSHAP JSON artifacts
+Data Explorer,openExplorerModal / renderExplorerTable,/api/v1/wells (explorerObservations),dashboard_api,data_adapter,groundwater_irregular_observation_features.csv
+Reliability Dashboard,loadReliabilityDashboard,/api/v1/reliability,dashboard_api,data_adapter.get_reliability_data,Task 12 & Task 13 CSVs
+Monitoring Priority Dashboard,loadMonitoringPriorityDashboard,/api/v1/monitoring-priority,dashboard_api,data_adapter.get_monitoring_priority_data,Task 19/20/22 CSVs
+GIS Priority Overlay,refreshGisPriorityOverlay,/api/v1/monitoring-priority & /api/v1/wells,dashboard_api,data_adapter,Task 20 CSV + 170 well coordinates

@@ -1,0 +1,4 @@
+Issue_ID,Severity,Scope,Description,Resolution_Requirement
+B1,BLOCKER,Repeated_Grouped_Well & Spatial_Cluster (all 6 decision dates),Models trained and calibrated over full 2000-04-04..2024-05-01 span; zero leak-free pre-t_d persisted intervals exist.,Time-indexed rolling model retraining & calibration strictly before each t_d (outside Task 19 no-retrain scope).
+B2,BLOCKER,Temporal_Holdout (2018-2022 decision dates),Temporal_Holdout evaluation intervals exist only in 2023-04-06..2024-05-01 and D_cal covers 2020-04-13..2022-10-31.,Historical rolling temporal backtest prior to 2018..2022 cutoffs (prohibited without retraining).
+B3,BLOCKER,Temporal_Holdout (2023-01-01 decision date),Persisted 2023-2024 intervals carry future observation timestamps (> 2023-01-01) and cover only 109/162 eligible wells (53 missing).,Generate decision-time predictions/intervals at t_d=2023-01-01 for all 162 eligible wells rather than only future-observed test rows.

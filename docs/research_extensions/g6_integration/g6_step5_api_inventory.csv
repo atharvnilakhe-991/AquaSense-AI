@@ -1,0 +1,15 @@
+Endpoint,Method,Router,Service,Data source,Parameters,Response,Error handling,Verification
+/api/v1/health,GET,dashboard_api,static,In-memory dict,None,JSON status dict,200 OK,PASS
+/api/v1/wells,GET,dashboard_api,data_adapter.get_wells,CSV/JSON cache,risk; search,List[dict] (170),200 OK,PASS
+/api/v1/groundwater,GET,dashboard_api,data_adapter.get_groundwater_data,CSV cache,None,JSON summary dict,200 OK,PASS
+/api/v1/predictions,GET,dashboard_api,data_adapter.get_predictions_data,CSV/JSON cache,timeframe; well_id,JSON hydrograph dict,200 OK,PASS
+/api/v1/recharge,GET,dashboard_api,data_adapter.get_recharge_data,CSV cache,None,JSON recharge dict,200 OK,PASS
+/api/v1/risk,GET,dashboard_api,data_adapter.get_risk_data,CSV cache,None,JSON risk dict,200 OK,PASS
+/api/v1/amdfe,GET,dashboard_api,data_adapter.get_amdfe_data,JSON/CSV cache,None,JSON AMDFE dict,200 OK,PASS
+/api/v1/xai,GET,dashboard_api,data_adapter.get_xai_data,JSON/CSV cache,None,JSON XAI dict,200 OK,PASS
+/api/v1/reliability,GET,dashboard_api,data_adapter.get_reliability_data,Task 12/13 CSVs,regime; approach; method; level,JSON reliability dict,400/503 HTTPException,PASS
+/api/v1/monitoring-priority,GET,dashboard_api,data_adapter.get_monitoring_priority_data,Task 19/20/22 CSVs,decision_date; regime; budget_k; well_id; limit; offset,JSON rankings dict,400/404/422/503 HTTPException,PASS
+/wells/,GET,wells,SQLAlchemy Session,aquasense_dev.db (0 rows),None,List[WellResponse],401 Unauthorized,PASS
+/groundwater/,GET,groundwater,SQLAlchemy Session,aquasense_dev.db (0 rows),None,List[GroundwaterDataResponse] ([]),200 OK,PASS
+/predictions/,GET,predictions,SQLAlchemy Session,aquasense_dev.db (0 rows),None,List[PredictionResponse] ([]),200 OK,PASS
+/alerts/,GET,alerts,SQLAlchemy Session,aquasense_dev.db (0 rows),None,List[AlertResponse] ([]),200 OK,PASS

@@ -1,0 +1,19 @@
+Branch,HEAD_SHA,Commit_Date,Commit_Message,Behind_Main,Ahead_Main,Is_Ancestor_Of_Main,Unique_Commits_Not_In_Main
+application-integration,2905230b9274233ef6cc312d2878795a877ba239,2026-10-02 10:24:36 +0530,feat: integrate backend data services with dashboard,5,0,True,0
+backup-member4-before-final-integration,cd94dbb61ef9355c622f53a1a3eea81adbaeb6f1,2026-09-30 23:34:14 +0530,chore: finalize Member 4 work before project integration,35,0,True,0
+deployment-prep,34e0d542a6da29c19ebd9b467c91195cfe4b634e,2026-10-02 12:27:53 +0530,fix: prepare application for public deployment,1,0,True,0
+final-integration,883b2a5839ebaf3a3dd5610955ead2fa6f854d7a,2026-10-01 00:01:50 +0530,merge: integrate Member 1 frontend and GIS dashboard work,7,0,True,0
+fix/prediction-functional-audit,fe536178ea856f0f247ae83a875aa8c5430cb613,2026-10-02 11:50:50 +0530,fix: complete prediction and application functional integration,3,0,True,0
+main,a8bbf6dce68f85be7eb7c1e8ba32d3db64942e20,2026-10-02 12:31:49 +0530,Merge pull request #5 from atharvnilakhe-991/deployment-prep,0,0,True,0
+ml-training,cd94dbb61ef9355c622f53a1a3eea81adbaeb6f1,2026-09-30 23:34:14 +0530,chore: finalize Member 4 work before project integration,35,0,True,0
+origin,a8bbf6dce68f85be7eb7c1e8ba32d3db64942e20,2026-10-02 12:31:49 +0530,Merge pull request #5 from atharvnilakhe-991/deployment-prep,0,0,True,0
+origin/amdfe,1f662661058f108cf8c71c38f9ae04733e2e7910,2026-09-29 22:21:49 +0530,Finalize AMDFE v2.2 methodology and scientific claim audit,32,0,True,0
+origin/application-integration,2905230b9274233ef6cc312d2878795a877ba239,2026-10-02 10:24:36 +0530,feat: integrate backend data services with dashboard,5,0,True,0
+origin/backend,3d7e3bf99ca3b4caa161ca15bd7f39814d3f554e,2026-09-29 22:14:24 +0530,Add backend APIs and authentication,36,0,True,0
+origin/backup-member4-before-final-integration,cd94dbb61ef9355c622f53a1a3eea81adbaeb6f1,2026-09-30 23:34:14 +0530,chore: finalize Member 4 work before project integration,35,0,True,0
+origin/deployment-prep,34e0d542a6da29c19ebd9b467c91195cfe4b634e,2026-10-02 12:27:53 +0530,fix: prepare application for public deployment,1,0,True,0
+origin/final-integration,883b2a5839ebaf3a3dd5610955ead2fa6f854d7a,2026-10-01 00:01:50 +0530,merge: integrate Member 1 frontend and GIS dashboard work,7,0,True,0
+origin/fix/prediction-functional-audit,fe536178ea856f0f247ae83a875aa8c5430cb613,2026-10-02 11:50:50 +0530,fix: complete prediction and application functional integration,3,0,True,0
+origin/frontend,fb0efedb03a069701b4a3b0ddad3a617a29bfde7,2026-09-30 22:42:14 +0530,Update complete frontend,33,0,True,0
+origin/main,a8bbf6dce68f85be7eb7c1e8ba32d3db64942e20,2026-10-02 12:31:49 +0530,Merge pull request #5 from atharvnilakhe-991/deployment-prep,0,0,True,0
+origin/ml-training,cd94dbb61ef9355c622f53a1a3eea81adbaeb6f1,2026-09-30 23:34:14 +0530,chore: finalize Member 4 work before project integration,35,0,True,0

@@ -1,0 +1,5 @@
+Decision_ID,Topic,Target_Task
+D1,Exact decision dates t_d and outcome window W,Task 15
+D2,Well eligibility rules and Cold_Start inclusion,Task 15
+D3,Monitoring visit budgets K_d and random seeds,Task 15
+D4,AquaSense priority scoring formula and weights,Task 16

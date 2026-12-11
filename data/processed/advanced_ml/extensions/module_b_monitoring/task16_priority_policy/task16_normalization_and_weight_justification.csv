@@ -1,0 +1,3 @@
+Component,Normalization,Weight,Justification
+"R_stale(w, t_d)","Percentile rank in [0, 1] within eligible pool at t_d (stalest=1.0)",0.5,Equal-weight un-tuned baseline combining staleness and history deficit
+"R_hist_deficit(w, t_d)","Percentile rank in [0, 1] within eligible pool at t_d (fewest obs=1.0)",0.5,Equal-weight un-tuned baseline; no future outcome tuning

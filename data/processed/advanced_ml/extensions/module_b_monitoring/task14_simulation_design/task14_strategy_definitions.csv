@@ -1,0 +1,5 @@
+Strategy,Ranking_Signal,Cold_Start_Handling,Tie_Breaking
+1. Random Selection,Uniform random (multiple reproducible seeds),Eligible if in pool,Seeded PRNG
+2. Stalest-First,Days_Since_Previous at t_d (descending),Explicitly prioritized or flagged (Task 15),Deterministic CSD_ID
+3. Widest-Interval,Valid pre-t_d conformal interval width (descending),Infinite/+inf or fallback width,Deterministic CSD_ID
+4. AquaSense Priority,Reliability-aware composite (finalized in Task 16),Explicitly handled in Task 16,Deterministic CSD_ID

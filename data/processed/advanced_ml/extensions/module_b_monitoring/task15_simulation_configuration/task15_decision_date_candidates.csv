@@ -1,0 +1,7 @@
+Decision_Date,Eligible_Wells,Post_Obs_Wells_365d,Evaluability_Pct,Post_Rows_365d,Selected
+2018-01-01,161,128,79.5,129,True
+2019-01-01,161,122,75.78,122,True
+2020-01-01,161,95,59.01,96,True
+2021-01-01,162,109,67.28,169,True
+2022-01-01,162,85,52.47,144,True
+2023-01-01,162,104,64.2,113,True

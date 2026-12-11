@@ -1,0 +1,15 @@
+Test,Passed
+T01_Same_Seed_Determinism,True
+T02_Different_Trial_Seeds_Differ,True
+T03_Without_Replacement,True
+T04_Selected_Count_Equals_K,True
+T05_All_Selected_Eligible,True
+T06_No_Duplicate_Well_In_Trial,True
+T07_Six_Decision_Dates,True
+T08_Three_Budgets,True
+T09_Three_Regimes_Separate,True
+T10_No_Future_Feature_In_Selection,True
+T11_Duplicate_Events_Counted_Once,True
+T12_Unevaluable_In_Denominator,True
+T13_Repeated_Execution_Reproducible,True
+T14_Source_Data_Unchanged,True

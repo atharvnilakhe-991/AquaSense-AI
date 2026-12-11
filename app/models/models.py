@@ -1,4 +1,5 @@
-from sqlalchemy import Column, Integer, String, Float, Date, Numeric, DateTime
+from sqlalchemy import Column, Integer, String, Float, Date, Numeric, DateTime, ForeignKey
+from sqlalchemy.orm import relationship
 from app.database.database import Base
 
 
@@ -20,18 +21,25 @@ class Well(Base):
     well_name = Column(
         "well_id",
         String(50),
+        unique=True,
+        index=True,
         nullable=True
     )
 
     latitude = Column(Float, nullable=True)
     longitude = Column(Float, nullable=True)
 
+    groundwater_records = relationship("GroundwaterData", back_populates="well")
+    predictions = relationship("Prediction", back_populates="well")
+    alerts = relationship("Alert", back_populates="well")
+
 class GroundwaterData(Base):
     __tablename__ = "groundwater_data"
 
     id = Column(Integer, primary_key=True, index=True)
 
-    well_id = Column(Integer, nullable=False)
+    well_id = Column(Integer, ForeignKey("wells.id", ondelete="RESTRICT"), nullable=False, index=True)
+    well = relationship("Well", back_populates="groundwater_records")
 
     observation_date = Column(Date, nullable=False)
 
@@ -65,7 +73,8 @@ class Prediction(Base):
 
     id = Column(Integer, primary_key=True, index=True)
 
-    well_id = Column(Integer, nullable=False)
+    well_id = Column(Integer, ForeignKey("wells.id", ondelete="RESTRICT"), nullable=False, index=True)
+    well = relationship("Well", back_populates="predictions")
 
     prediction_date = Column(Date, nullable=False)
 
@@ -113,7 +122,8 @@ class Alert(Base):
 
     id = Column(Integer, primary_key=True, index=True)
 
-    well_id = Column(Integer, nullable=False)
+    well_id = Column(Integer, ForeignKey("wells.id", ondelete="RESTRICT"), nullable=False, index=True)
+    well = relationship("Well", back_populates="alerts")
 
     alert_type = Column(String, nullable=True)
 

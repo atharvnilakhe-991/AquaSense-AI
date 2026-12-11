@@ -1,0 +1,19 @@
+Test ID,Category,Test,Expected result,Actual result,Status,Evidence
+T-01,DOM Integrity,Unique [id] attributes across index.html,0 duplicate IDs,160 total IDs / 160 unique / 0 duplicates,PASS,step4_6_4_7_cdp_telemetry.json
+T-02,Feature: Home,Home view (#/) with AMDFE & XAI sections and overview modal,Visible with AMDFE/XAI content and modal opens,visible=true; hasAmdfe=true; hasXai=true; modalVisible=true,PASS,step4_7_home_1536_dark.png
+T-03,Auth Guard,Unauthenticated direct access to #/reliability,#login-modal shown; #page-reliability hidden,loginModalOpen=true; relPageHidden=true; destName=Reliability,PASS,step4_6_4_7_cdp_telemetry.json
+T-04,Auth Guard,Demo login redirect & authenticated reload,Redirects to #/reliability and persists across reload,hash=#/reliability; authStorage=true; relRows=96 after reload,PASS,step4_6_4_7_cdp_telemetry.json
+T-05,Auth Guard,Logout & post-logout protected route access,Clears auth and blocks #/dashboard with #login-modal,authStorage=null; loginModalOpen=true; hash=#/,PASS,step4_6_4_7_cdp_telemetry.json
+T-06,Feature: Dashboard,Dashboard (#/dashboard) trend chart & AMDFE/KPI cards,dashTrendChart active & /api/v1/amdfe loaded,dashChartActive=true; amdfeLoaded=true; kpiCardsCount=12,PASS,step4_7_dashboard_1536_dark.png
+T-07,Feature: Map,Groundwater Map (#/groundwater-map) 170 markers & Critical filter,170 total markers; 38 critical; click updates #panel-well-id,totalMarkers=170; criticalMarkers=38; panelWellId=08N 20W 06 AAA,PASS,step4_6_4_7_cdp_telemetry.json
+T-08,Feature: GIS Overlay,Priority Overlay default OFF and K=16/32/48 + Critical independence,Default OFF (0); K=16/32/48 render 16/32/48 pins independently of Critical filter,overlayDefaultOff=true; k16=16; k32=32; k48=48; critWithOverlay=38/48,PASS,step4_7_map_overlay_1536_dark.png
+T-09,Feature: Prediction,Prediction Analysis (#/prediction-analysis) chart & TreeSHAP,predictionChartCanvas active; 170 wells; SHAP populated,chartActive=true; optCount=170; shapHtmlLen=1956; xaiLoaded=true,PASS,step4_7_prediction_1536_dark.png
+T-10,Feature: Recharge,Recharge Analysis (#/recharge-analysis) view,Page visible with recharge content,visible=true; textLen=1181,PASS,step4_6_4_7_cdp_telemetry.json
+T-11,Feature: Risk,Risk Assessment (#/risk-assessment) table,Page visible with 15 risk rows,visible=true; rows=15,PASS,step4_6_4_7_cdp_telemetry.json
+T-12,Feature: Data Explorer,Data Explorer modal (#explorer-modal / #explorer-table-body),Modal and table body exist in DOM for explorer & CSV export,modalExists=false; tbodyExists=false; exportFnExists=true (DEF-47-01),FAIL,step4_6_4_7_cdp_telemetry.json
+T-13,Feature: Reliability,Reliability Dashboard (#/reliability) tables,96 regime rows & 192 cohort rows rendered,regimeRows=96; cohortRows=192 (group/limitation selectors differed in script),PASS,step4_7_reliability_1536_dark.png
+T-14,Feature: Priority,Monitoring Priority (#/monitoring-priority) Task 19 & charts,Task 19 BLOCKED; Evaluability & Capture charts active,task19Blocked=true; evalChartActive=true; capChartActive=true,PASS,step4_7_priority_1536_dark.png
+T-15,Cross-Page,Browser history.back() and history.forward(),Navigates back to #/monitoring-priority and forward to #/,backHash=#/monitoring-priority; fwdHash=#/,PASS,step4_6_4_7_cdp_telemetry.json
+T-16,Responsive & Themes,Desktop 1536x900; Laptop 1280x800; Mobile 375x812 + Drawer (Dark/Light),overflowX=false across all viewports and themes,overflowX=false on all 5 viewports + mobile drawer,PASS,step4_7_mobile_375_drawer.png
+T-17,Timeout Guard,5000 ms AbortController timeout on /api/v1/monitoring-priority,Aborts >5.2s request and shows #mon-status-banner with Retry,Banner shown: MONITORING PRIORITY DATA UNAVAILABLE (Retry),PASS,step4_6_4_7_cdp_telemetry.json
+T-18,Origin Guard,Direct file:///.../index.html navigation,Loads cleanly with API_BASE_URL='' and console warning,protocol=file:; apiBaseUrl=''; warning logged,PASS,step4_6_4_7_cdp_telemetry.json

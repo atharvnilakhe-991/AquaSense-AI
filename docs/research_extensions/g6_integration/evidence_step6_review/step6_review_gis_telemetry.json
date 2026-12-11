@@ -1,0 +1,508 @@
+{
+  "direct_8000_probe": {
+    "get_root_status": 200,
+    "get_root_body": "{\"message\":\"AquaSense AI Backend is running\"}",
+    "get_wells_status": 200,
+    "get_wells_count": 170,
+    "note": "FastAPI on :8000 serves REST API JSON at /; index.html SPA is served separately on :5173 and points API_BASE_URL to http://localhost:8000"
+  },
+  "auth_flow": {
+    "before_login": {
+      "isAuthenticated": false,
+      "loginModalVisible": true,
+      "loginDestName": "Groundwater Map",
+      "mapPageHidden": true,
+      "apiBaseUrl": "http://localhost:8000",
+      "allWellsCountBeforeLogin": 170
+    },
+    "after_demo_login": {
+      "isAuthenticated": true,
+      "localStorageAuth": "true",
+      "loginModalVisible": false,
+      "mapPageVisible": true,
+      "hash": "#/groundwater-map"
+    }
+  },
+  "checks": {
+    "a_original_risk_markers": {
+      "allWellsLength": 170,
+      "markersLayerCount": 170,
+      "svgPathCount": 171,
+      "countsByRisk": {
+        "Moderate": 17,
+        "High": 88,
+        "Stable": 27,
+        "Critical": 38
+      },
+      "sampleWellId": "08N 20W 06 AAA",
+      "sampleWellTownship": "Cluster 3 Township",
+      "sampleWellUnit": "ft",
+      "priorityOverlayInitialCount": 0,
+      "toggleCheckedInitial": false,
+      "badgeInitial": "Overlay OFF",
+      "legendInitial": "Priority Selected Marker (Overlay OFF)",
+      "btnTexts": {
+        "all": "All (170)",
+        "critical": "Critical\n              (24)",
+        "high": "High\n              (19)",
+        "moderate": "Moderate\n              (42)",
+        "stable": "Stable\n              (85)"
+      }
+    },
+    "b_k16_priority_pins": {
+      "toggleChecked": true,
+      "priorityOverlayLayerCount": 16,
+      "domPinCount": 16,
+      "markersLayerCount": 170,
+      "selectedItemsLength": 16,
+      "skippedUnmatchedIds": [],
+      "matchedWellIdsCount": 16,
+      "unmatchedWellIdsCount": 0,
+      "overlappingCoordGroups": [],
+      "lastMeta": {
+        "decisionDate": "2023-01-01",
+        "regime": "Temporal_Holdout",
+        "eligibleWellsCount": 162,
+        "budgetK": 16,
+        "expectedCount": 16
+      },
+      "badgeText": "16 of 162 selected (K=16)",
+      "legendText": "Priority Selected Marker (K=16: 16 shown \u2022 2023-01-01)",
+      "statusBannerHidden": true,
+      "statusBannerText": "",
+      "first3Pins": [
+        {
+          "well": "402756099270601",
+          "rank": "1",
+          "text": "#1"
+        },
+        {
+          "well": "403518099235901",
+          "rank": "2",
+          "text": "#2"
+        },
+        {
+          "well": "404007099250701",
+          "rank": "3",
+          "text": "#3"
+        }
+      ],
+      "last3Pins": [
+        {
+          "well": "402900099150901",
+          "rank": "14",
+          "text": "#14"
+        },
+        {
+          "well": "402843099192001",
+          "rank": "15",
+          "text": "#15"
+        },
+        {
+          "well": "403810099281401",
+          "rank": "16",
+          "text": "#16"
+        }
+      ]
+    },
+    "f_popup_contents": {
+      "priority_rank1_popup": {
+        "popupVisible": true,
+        "popupText": "Rank #1\nBudget K=16\n402756099270601\nDecision Date: 2023-01-01\nRegime: Temporal_Holdout\nPriority Score: 0.9969\nStaleness: 8286 days | Prior Obs: 1\nR_stale: 1.0000 | R_hist_deficit: 0.9938\nSelection: Selected at K=16 (K16: Yes, K32: Yes, K48: Yes)\nWGS84: 40.4663\u00b0 N, 99.4548\u00b0 W\nRetrospective monitoring-priority baseline (pre-decision inputs); not a prediction of future groundwater depletion.",
+        "popupHtml": "\n          <div style=\"font-family: 'Inter', sans-serif; font-size: 11px; padding: 4px; min-width: 215px; max-width: 260px; color: #f1f5f9;\">\n            <div style=\"display:flex; justify-content:space-between; align-items:center; gap:6px; border-bottom:1px solid rgba(148,163,184,0.25); padding-bottom:4px;\">\n              <span style=\"font-weight:800; color:#fde68a; font-family:'JetBrains Mono',monospace;\">Rank #1</span>\n              <span style=\"font-size:10px; padding:1px 6px; border-radius:4px; background:rgba(245,158,11,0.2); border:1px solid rgba(245,158,11,0.5); color:#fcd34d; font-family:'JetBrains Mono',monospace;\">Budget K=16</span>\n            </div>\n            <div style=\"margin-top:5px; font-family:'JetBrains Mono',monospace; font-weight:700; color:#38bdf8;\">402756099270601</div>\n            <div style=\"margin-top:4px; font-size:10px; color:#cbd5e1;\">\n              <div><strong>Decision Date:</strong> 2023-01-01</div>\n              <div><strong>Regime:</strong> Temporal_Holdout</div>\n              <div><strong>Priority Score:</strong> 0.9969</div>\n              <div><strong>Staleness:</strong> 8286 days | <strong>Prior Obs:</strong> 1</div>\n              <div><strong>R_stale:</strong> 1.0000 | <strong>R_hist_deficit:</strong> 0.9938</div>\n              <div><strong>Selection:</strong> Selected at K=16 (K16: Yes, K32: Yes, K48: Yes)</div>\n              <div><strong>WGS84:</strong> 40.4663\u00b0 N, 99.4548\u00b0 W</div>\n            </div>\n            <div style=\"margin-top:6px; padding-top:4px; border-top:1px solid rgba(148,163,184,0.2); font-size:9.5px; color:#94a3b8; line-height:1.3;\">\n              Retrospective monitoring-priority baseline (pre-decision inputs); not a prediction of future groundwater depletion.\n            </div>\n          </div>\n        "
+      },
+      "original_risk_marker_popup": {
+        "popupVisible": true,
+        "popupText": "08N 20W 06 AAA\nCluster 3 Township Township\nDepth: 5.68 ft\nStatus: Moderate",
+        "panelWellId": "08N 20W 06 AAA",
+        "panelLocation": "Cluster 3 Township, Phelps Co., NE",
+        "panelCoords": "40.6814\u00b0 N, 99.6265\u00b0 W",
+        "panelDepth": "5.68 ft depth",
+        "panelRiskBadge": "Moderate"
+      }
+    },
+    "c_k32_priority_pins": {
+      "toggleChecked": true,
+      "priorityOverlayLayerCount": 32,
+      "domPinCount": 32,
+      "markersLayerCount": 170,
+      "selectedItemsLength": 32,
+      "skippedUnmatchedIds": [],
+      "matchedWellIdsCount": 32,
+      "unmatchedWellIdsCount": 0,
+      "overlappingCoordGroups": [
+        [
+          "40.554300,-99.430300",
+          2
+        ]
+      ],
+      "lastMeta": {
+        "decisionDate": "2023-01-01",
+        "regime": "Temporal_Holdout",
+        "eligibleWellsCount": 162,
+        "budgetK": 32,
+        "expectedCount": 32
+      },
+      "badgeText": "32 of 162 selected (K=32)",
+      "legendText": "Priority Selected Marker (K=32: 32 shown \u2022 2023-01-01)",
+      "statusBannerHidden": true,
+      "statusBannerText": "",
+      "first3Pins": [
+        {
+          "well": "402756099270601",
+          "rank": "1",
+          "text": "#1"
+        },
+        {
+          "well": "403518099235901",
+          "rank": "2",
+          "text": "#2"
+        },
+        {
+          "well": "404007099250701",
+          "rank": "3",
+          "text": "#3"
+        }
+      ],
+      "last3Pins": [
+        {
+          "well": "402945099151900",
+          "rank": "30",
+          "text": "#30"
+        },
+        {
+          "well": "403322099254101",
+          "rank": "31",
+          "text": "#31"
+        },
+        {
+          "well": "403954099335301",
+          "rank": "32",
+          "text": "#32"
+        }
+      ]
+    },
+    "d_k48_priority_pins": {
+      "toggleChecked": true,
+      "priorityOverlayLayerCount": 48,
+      "domPinCount": 48,
+      "markersLayerCount": 170,
+      "selectedItemsLength": 48,
+      "skippedUnmatchedIds": [],
+      "matchedWellIdsCount": 48,
+      "unmatchedWellIdsCount": 0,
+      "overlappingCoordGroups": [
+        [
+          "40.627700,-99.474300",
+          2
+        ],
+        [
+          "40.554300,-99.430300",
+          2
+        ]
+      ],
+      "lastMeta": {
+        "decisionDate": "2023-01-01",
+        "regime": "Temporal_Holdout",
+        "eligibleWellsCount": 162,
+        "budgetK": 48,
+        "expectedCount": 48
+      },
+      "badgeText": "48 of 162 selected (K=48)",
+      "legendText": "Priority Selected Marker (K=48: 48 shown \u2022 2023-01-01)",
+      "statusBannerHidden": true,
+      "statusBannerText": "",
+      "first3Pins": [
+        {
+          "well": "402756099270601",
+          "rank": "1",
+          "text": "#1"
+        },
+        {
+          "well": "403518099235901",
+          "rank": "2",
+          "text": "#2"
+        },
+        {
+          "well": "404007099250701",
+          "rank": "3",
+          "text": "#3"
+        }
+      ],
+      "last3Pins": [
+        {
+          "well": "403037099135301",
+          "rank": "46",
+          "text": "#46"
+        },
+        {
+          "well": "403348099114401",
+          "rank": "47",
+          "text": "#47"
+        },
+        {
+          "well": "402802099285801",
+          "rank": "48",
+          "text": "#48"
+        }
+      ]
+    },
+    "g_budget_and_filter_switching": {
+      "k16_to_k32_count": 32,
+      "k32_to_k48_count": 48,
+      "k48_back_to_k16_count": 16,
+      "k48_back_to_k16_badge": "16 of 162 selected (K=16)",
+      "spatial_cluster_k16": {
+        "count": 16,
+        "rank1_well": "402756099270601",
+        "badge": "16 of 162 selected (K=16)"
+      },
+      "date_2022_spatial_k16": {
+        "count": 16,
+        "rank1_well": "402756099270601",
+        "badge": "16 of 162 selected (K=16)"
+      }
+    },
+    "e_priority_to_map_well_joins": {
+      "k16_matched": 16,
+      "k16_unmatched": 0,
+      "k16_skippedIds": [],
+      "k16_overlappingCoords": [],
+      "k32_matched": 32,
+      "k32_unmatched": 0,
+      "k32_skippedIds": [],
+      "k32_overlappingCoords": [
+        [
+          "40.554300,-99.430300",
+          2
+        ]
+      ],
+      "k48_matched": 48,
+      "k48_unmatched": 0,
+      "k48_skippedIds": [],
+      "k48_overlappingCoords": [
+        [
+          "40.627700,-99.474300",
+          2
+        ],
+        [
+          "40.554300,-99.430300",
+          2
+        ]
+      ]
+    },
+    "h_overlay_visibility_toggle": {
+      "off_state": {
+        "toggleChecked": false,
+        "priorityOverlayLayerCount": 0,
+        "domPinCount": 0,
+        "markersLayerCount": 170,
+        "badgeText": "Overlay OFF",
+        "legendText": "Priority Selected Marker (Overlay OFF)"
+      },
+      "restored_on_state": {
+        "toggleChecked": true,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "markersLayerCount": 170,
+        "badgeText": "16 of 162 selected (K=16)"
+      }
+    },
+    "i_layer_independence": {
+      "risk_filter_critical_with_overlay_on": {
+        "currentMapFilter": "critical",
+        "markersLayerCount": 38,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      },
+      "risk_filter_high_with_overlay_on": {
+        "currentMapFilter": "high",
+        "markersLayerCount": 88,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      },
+      "risk_filter_moderate_with_overlay_on": {
+        "currentMapFilter": "moderate",
+        "markersLayerCount": 17,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      },
+      "risk_filter_stable_with_overlay_on": {
+        "currentMapFilter": "stable",
+        "markersLayerCount": 27,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      },
+      "risk_filter_all_with_overlay_on": {
+        "currentMapFilter": "all",
+        "markersLayerCount": 170,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      },
+      "toggle_off_while_critical": {
+        "currentMapFilter": "critical",
+        "markersLayerCount": 38,
+        "priorityOverlayLayerCount": 0,
+        "domPinCount": 0,
+        "overlayEnabled": false,
+        "badgeText": "Overlay OFF",
+        "legendText": "Priority Selected Marker (Overlay OFF)"
+      },
+      "toggle_on_while_critical": {
+        "currentMapFilter": "critical",
+        "markersLayerCount": 38,
+        "priorityOverlayLayerCount": 16,
+        "domPinCount": 16,
+        "overlayEnabled": true
+      }
+    }
+  },
+  "network_summary": {
+    "total_requests": 46,
+    "api_requests_count": 17,
+    "api_requests": [
+      {
+        "url": "http://localhost:8000/api/v1/wells",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/predictions?well_id=08N%2020W%2006%20AAA&timeframe=all",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/groundwater",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/predictions",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/recharge",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/risk",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/amdfe",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/xai",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=32&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=48&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Spatial_Cluster&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2022-01-01&regime=Spatial_Cluster&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      },
+      {
+        "url": "http://localhost:8000/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=200&offset=0",
+        "method": "GET",
+        "status": 200,
+        "failed": false,
+        "errorText": null
+      }
+    ],
+    "carto_tiles_count": 16,
+    "carto_tiles_200": 16,
+    "carto_tiles_failed": [],
+    "failed_requests": []
+  },
+  "runtime_exceptions": [],
+  "console_errors": [],
+  "console_warnings": [
+    "cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation"
+  ],
+  "screenshots": [
+    "gis_01_login_guard_1536_dark.png",
+    "gis_02_overlay_off_1536_dark.png",
+    "gis_03_k16_overlay_1536_dark.png",
+    "gis_04_k16_rank1_popup_1536_dark.png",
+    "gis_05_k32_overlay_1536_dark.png",
+    "gis_06_k48_overlay_1536_dark.png",
+    "gis_07_independence_critical_plus_k16_1536_dark.png"
+  ]
+}

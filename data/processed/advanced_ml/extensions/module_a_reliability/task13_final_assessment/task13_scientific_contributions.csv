@@ -1,0 +1,6 @@
+ID,Contribution
+C1,"Structured comparison of Temporal (188), Repeated (7,788), and Spatial (3,844) groundwater prediction regimes."
+C2,Empirical analysis of staleness and observation-history relationships with prediction error (Tasks 5-6).
+C3,Operational reliability-group thresholds (>=50 rows & >=25 wells Preferred; >=30 & >=15 Acceptable) (Task 7).
+C4,Comparative evaluation of A0-A3 across Historical/Standard Split Conformal and CQR (Tasks 8-12).
+C5,Empirical evidence of persistent spatial undercoverage (PICP90 <= 0.7927) despite conditional calibration.

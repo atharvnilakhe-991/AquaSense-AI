@@ -1,0 +1,20 @@
+Test_ID,Description,Execution_Method,Expected,Actual,Status
+T01_Policy_Formula_Exact,Check max(|Score - (0.5*R_stale + 0.5*R_hist_deficit)|) <= 1e-12,numpy abs diff,diff<=1e-12,0.000e+00,PASS
+T02_Weights_Equal_0_5,Check config weights both 0.5,config dict check,0.5/0.5,"{'R_stale': 0.5, 'R_hist_deficit': 0.5}",PASS
+T03_Six_Decision_Dates_Present,Check nunique(Decision_Date)==6,nunique,6,6,PASS
+T04_Three_Regime_Labels_Present,Check nunique(Regime)==3,nunique,3,3,PASS
+T05_Strict_Pre_Decision_Eligibility,All Last_Observation_Date < Decision_Date,date compare,True,True,PASS
+T06_Staleness_Positive_No_NaN,Staleness_At_td > 0 and 0 NaNs,min & isna,True,"min=62, nan=0",PASS
+T07_Prior_Obs_Unique_Well_Date,Check unique DateMsr count on 402159099301600,exact lookup,41,41,PASS
+T08_Duplicates_Not_Collapsed_In_Source,18 duplicate pairs remain untouched in source,duplicated.sum(),True,True,PASS
+T09_One_Row_Per_Well_Date_Regime,"Check 0 duplicates on (Regime,Decision_Date,CSD_ID) & count=2907",duplicated & len,"2907,0dup","2907,0",PASS
+T10_Component_Scores_In_0_1,"R_stale & R_hist_deficit in [0,1]",min/max check,"[0,1]","[0.000,1.000]",PASS
+T11_Final_Score_In_0_1,"AquaSense_Priority_Score in [0,1]",min/max check,"[0,1]","[0.009,0.997]",PASS
+T12_Sorting_4_TieBreak_Keys,Verify exact tuple sort across 18 regime-dates,list tuple compare,True,True,PASS
+T13_Nested_Selections,Verify K16 ⊂ K32 ⊂ K48,set issubset,True,True,PASS
+T14_Identical_Rankings_Across_Budgets,Verify s16 == s32[:16] and s32 == s48[:32],prefix list eq,True,True,PASS
+T15_No_Ineligible_Wells_Selected,Selections match Task 17 eligible population,exact DataFrame eq,True,True,PASS
+T16_No_Future_Leakage,Max Last_Obs_Date strictly < Decision_Date,date check,True,True,PASS
+T17_Repeated_Execution_Identical,Two calls produce identical rank & selection frames,DataFrame.equals,True,True,PASS
+T18_Source_Dataset_Unchanged,Verify source SHA-256,sha256,28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20,28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20,PASS
+T19_Tasks_14_To_19_And_ModA_Preserved,Verify all prior manifests and Module A report,manifest verify,True,"MA=True,T14_19=True",PASS

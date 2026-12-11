@@ -1,0 +1,158 @@
+Regime,Split_ID,S_Grp,H_Grp,A3_Combined_Group,Cal_Rows,Cal_Wells,Reliability
+Repeated_Grouped_Well,Seed_101,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",92,27,Preferred
+Repeated_Grouped_Well,Seed_101,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",276,26,Preferred
+Repeated_Grouped_Well,Seed_101,"(180,730.5]d",>20,"(180,730.5]d x >20",96,18,Acceptable
+Repeated_Grouped_Well,Seed_101,<=180d,1-5,<=180d x 1-5,34,20,Acceptable
+Repeated_Grouped_Well,Seed_101,<=180d,6-20,<=180d x 6-20,78,23,Acceptable
+Repeated_Grouped_Well,Seed_101,<=180d,>20,<=180d x >20,23,7,Below_Minimum
+Repeated_Grouped_Well,Seed_101,>730.5d,1-5,>730.5d x 1-5,9,8,Below_Minimum
+Repeated_Grouped_Well,Seed_101,>730.5d,6-20,>730.5d x 6-20,10,7,Below_Minimum
+Repeated_Grouped_Well,Seed_101,>730.5d,>20,>730.5d x >20,10,8,Below_Minimum
+Repeated_Grouped_Well,Seed_101,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_202,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",94,27,Preferred
+Repeated_Grouped_Well,Seed_202,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",220,24,Acceptable
+Repeated_Grouped_Well,Seed_202,"(180,730.5]d",>20,"(180,730.5]d x >20",135,18,Acceptable
+Repeated_Grouped_Well,Seed_202,<=180d,1-5,<=180d x 1-5,31,18,Acceptable
+Repeated_Grouped_Well,Seed_202,<=180d,6-20,<=180d x 6-20,97,22,Acceptable
+Repeated_Grouped_Well,Seed_202,<=180d,>20,<=180d x >20,29,13,Below_Minimum
+Repeated_Grouped_Well,Seed_202,>730.5d,6-20,>730.5d x 6-20,1,1,Below_Minimum
+Repeated_Grouped_Well,Seed_202,>730.5d,>20,>730.5d x >20,11,9,Below_Minimum
+Repeated_Grouped_Well,Seed_202,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_303,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",95,28,Preferred
+Repeated_Grouped_Well,Seed_303,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",254,25,Preferred
+Repeated_Grouped_Well,Seed_303,"(180,730.5]d",>20,"(180,730.5]d x >20",115,17,Acceptable
+Repeated_Grouped_Well,Seed_303,<=180d,1-5,<=180d x 1-5,30,19,Acceptable
+Repeated_Grouped_Well,Seed_303,<=180d,6-20,<=180d x 6-20,80,21,Acceptable
+Repeated_Grouped_Well,Seed_303,<=180d,>20,<=180d x >20,24,11,Below_Minimum
+Repeated_Grouped_Well,Seed_303,>730.5d,1-5,>730.5d x 1-5,3,3,Below_Minimum
+Repeated_Grouped_Well,Seed_303,>730.5d,6-20,>730.5d x 6-20,7,5,Below_Minimum
+Repeated_Grouped_Well,Seed_303,>730.5d,>20,>730.5d x >20,7,6,Below_Minimum
+Repeated_Grouped_Well,Seed_303,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_404,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",97,28,Preferred
+Repeated_Grouped_Well,Seed_404,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",258,27,Preferred
+Repeated_Grouped_Well,Seed_404,"(180,730.5]d",>20,"(180,730.5]d x >20",111,17,Acceptable
+Repeated_Grouped_Well,Seed_404,<=180d,1-5,<=180d x 1-5,39,20,Acceptable
+Repeated_Grouped_Well,Seed_404,<=180d,6-20,<=180d x 6-20,85,22,Acceptable
+Repeated_Grouped_Well,Seed_404,<=180d,>20,<=180d x >20,33,11,Below_Minimum
+Repeated_Grouped_Well,Seed_404,>730.5d,1-5,>730.5d x 1-5,2,2,Below_Minimum
+Repeated_Grouped_Well,Seed_404,>730.5d,6-20,>730.5d x 6-20,5,5,Below_Minimum
+Repeated_Grouped_Well,Seed_404,>730.5d,>20,>730.5d x >20,4,3,Below_Minimum
+Repeated_Grouped_Well,Seed_404,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_42,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",92,28,Preferred
+Repeated_Grouped_Well,Seed_42,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",246,25,Preferred
+Repeated_Grouped_Well,Seed_42,"(180,730.5]d",>20,"(180,730.5]d x >20",115,16,Acceptable
+Repeated_Grouped_Well,Seed_42,<=180d,1-5,<=180d x 1-5,35,19,Acceptable
+Repeated_Grouped_Well,Seed_42,<=180d,6-20,<=180d x 6-20,82,22,Acceptable
+Repeated_Grouped_Well,Seed_42,<=180d,>20,<=180d x >20,21,9,Below_Minimum
+Repeated_Grouped_Well,Seed_42,>730.5d,1-5,>730.5d x 1-5,4,3,Below_Minimum
+Repeated_Grouped_Well,Seed_42,>730.5d,6-20,>730.5d x 6-20,8,5,Below_Minimum
+Repeated_Grouped_Well,Seed_42,>730.5d,>20,>730.5d x >20,4,4,Below_Minimum
+Repeated_Grouped_Well,Seed_42,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_505,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",92,27,Preferred
+Repeated_Grouped_Well,Seed_505,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",301,26,Preferred
+Repeated_Grouped_Well,Seed_505,"(180,730.5]d",>20,"(180,730.5]d x >20",62,18,Acceptable
+Repeated_Grouped_Well,Seed_505,<=180d,1-5,<=180d x 1-5,36,20,Acceptable
+Repeated_Grouped_Well,Seed_505,<=180d,6-20,<=180d x 6-20,56,19,Acceptable
+Repeated_Grouped_Well,Seed_505,<=180d,>20,<=180d x >20,11,8,Below_Minimum
+Repeated_Grouped_Well,Seed_505,>730.5d,1-5,>730.5d x 1-5,3,3,Below_Minimum
+Repeated_Grouped_Well,Seed_505,>730.5d,6-20,>730.5d x 6-20,5,4,Below_Minimum
+Repeated_Grouped_Well,Seed_505,>730.5d,>20,>730.5d x >20,3,3,Below_Minimum
+Repeated_Grouped_Well,Seed_505,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_606,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",86,27,Preferred
+Repeated_Grouped_Well,Seed_606,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",233,22,Acceptable
+Repeated_Grouped_Well,Seed_606,"(180,730.5]d",>20,"(180,730.5]d x >20",113,14,Below_Minimum
+Repeated_Grouped_Well,Seed_606,<=180d,1-5,<=180d x 1-5,32,18,Acceptable
+Repeated_Grouped_Well,Seed_606,<=180d,6-20,<=180d x 6-20,73,18,Acceptable
+Repeated_Grouped_Well,Seed_606,<=180d,>20,<=180d x >20,24,9,Below_Minimum
+Repeated_Grouped_Well,Seed_606,>730.5d,1-5,>730.5d x 1-5,5,5,Below_Minimum
+Repeated_Grouped_Well,Seed_606,>730.5d,6-20,>730.5d x 6-20,9,7,Below_Minimum
+Repeated_Grouped_Well,Seed_606,>730.5d,>20,>730.5d x >20,7,7,Below_Minimum
+Repeated_Grouped_Well,Seed_606,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_707,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",89,27,Preferred
+Repeated_Grouped_Well,Seed_707,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",224,22,Acceptable
+Repeated_Grouped_Well,Seed_707,"(180,730.5]d",>20,"(180,730.5]d x >20",72,12,Below_Minimum
+Repeated_Grouped_Well,Seed_707,<=180d,1-5,<=180d x 1-5,23,17,Below_Minimum
+Repeated_Grouped_Well,Seed_707,<=180d,6-20,<=180d x 6-20,63,20,Acceptable
+Repeated_Grouped_Well,Seed_707,<=180d,>20,<=180d x >20,12,8,Below_Minimum
+Repeated_Grouped_Well,Seed_707,>730.5d,1-5,>730.5d x 1-5,4,4,Below_Minimum
+Repeated_Grouped_Well,Seed_707,>730.5d,6-20,>730.5d x 6-20,8,7,Below_Minimum
+Repeated_Grouped_Well,Seed_707,>730.5d,>20,>730.5d x >20,5,5,Below_Minimum
+Repeated_Grouped_Well,Seed_707,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_808,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",86,27,Preferred
+Repeated_Grouped_Well,Seed_808,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",265,25,Preferred
+Repeated_Grouped_Well,Seed_808,"(180,730.5]d",>20,"(180,730.5]d x >20",133,18,Acceptable
+Repeated_Grouped_Well,Seed_808,<=180d,1-5,<=180d x 1-5,40,20,Acceptable
+Repeated_Grouped_Well,Seed_808,<=180d,6-20,<=180d x 6-20,84,20,Acceptable
+Repeated_Grouped_Well,Seed_808,<=180d,>20,<=180d x >20,22,9,Below_Minimum
+Repeated_Grouped_Well,Seed_808,>730.5d,1-5,>730.5d x 1-5,1,1,Below_Minimum
+Repeated_Grouped_Well,Seed_808,>730.5d,6-20,>730.5d x 6-20,4,3,Below_Minimum
+Repeated_Grouped_Well,Seed_808,>730.5d,>20,>730.5d x >20,6,6,Below_Minimum
+Repeated_Grouped_Well,Seed_808,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Repeated_Grouped_Well,Seed_909,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",96,27,Preferred
+Repeated_Grouped_Well,Seed_909,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",297,25,Preferred
+Repeated_Grouped_Well,Seed_909,"(180,730.5]d",>20,"(180,730.5]d x >20",72,18,Acceptable
+Repeated_Grouped_Well,Seed_909,<=180d,1-5,<=180d x 1-5,30,17,Acceptable
+Repeated_Grouped_Well,Seed_909,<=180d,6-20,<=180d x 6-20,50,19,Acceptable
+Repeated_Grouped_Well,Seed_909,<=180d,>20,<=180d x >20,8,6,Below_Minimum
+Repeated_Grouped_Well,Seed_909,>730.5d,1-5,>730.5d x 1-5,4,4,Below_Minimum
+Repeated_Grouped_Well,Seed_909,>730.5d,6-20,>730.5d x 6-20,7,5,Below_Minimum
+Repeated_Grouped_Well,Seed_909,>730.5d,>20,>730.5d x >20,9,7,Below_Minimum
+Repeated_Grouped_Well,Seed_909,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Spatial_Cluster,Cluster_0,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",90,28,Preferred
+Spatial_Cluster,Cluster_0,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",265,26,Preferred
+Spatial_Cluster,Cluster_0,"(180,730.5]d",>20,"(180,730.5]d x >20",141,19,Acceptable
+Spatial_Cluster,Cluster_0,<=180d,1-5,<=180d x 1-5,41,19,Acceptable
+Spatial_Cluster,Cluster_0,<=180d,6-20,<=180d x 6-20,90,22,Acceptable
+Spatial_Cluster,Cluster_0,<=180d,>20,<=180d x >20,28,10,Below_Minimum
+Spatial_Cluster,Cluster_0,>730.5d,1-5,>730.5d x 1-5,1,1,Below_Minimum
+Spatial_Cluster,Cluster_0,>730.5d,6-20,>730.5d x 6-20,4,4,Below_Minimum
+Spatial_Cluster,Cluster_0,>730.5d,>20,>730.5d x >20,5,4,Below_Minimum
+Spatial_Cluster,Cluster_0,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),28,28,Below_Minimum
+Spatial_Cluster,Cluster_1,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",98,28,Preferred
+Spatial_Cluster,Cluster_1,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",271,26,Preferred
+Spatial_Cluster,Cluster_1,"(180,730.5]d",>20,"(180,730.5]d x >20",81,15,Acceptable
+Spatial_Cluster,Cluster_1,<=180d,1-5,<=180d x 1-5,28,18,Below_Minimum
+Spatial_Cluster,Cluster_1,<=180d,6-20,<=180d x 6-20,71,22,Acceptable
+Spatial_Cluster,Cluster_1,<=180d,>20,<=180d x >20,12,6,Below_Minimum
+Spatial_Cluster,Cluster_1,>730.5d,1-5,>730.5d x 1-5,7,7,Below_Minimum
+Spatial_Cluster,Cluster_1,>730.5d,6-20,>730.5d x 6-20,10,9,Below_Minimum
+Spatial_Cluster,Cluster_1,>730.5d,>20,>730.5d x >20,7,6,Below_Minimum
+Spatial_Cluster,Cluster_1,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),29,29,Below_Minimum
+Spatial_Cluster,Cluster_2,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",84,26,Preferred
+Spatial_Cluster,Cluster_2,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",254,24,Acceptable
+Spatial_Cluster,Cluster_2,"(180,730.5]d",>20,"(180,730.5]d x >20",98,17,Acceptable
+Spatial_Cluster,Cluster_2,<=180d,1-5,<=180d x 1-5,34,17,Acceptable
+Spatial_Cluster,Cluster_2,<=180d,6-20,<=180d x 6-20,80,22,Acceptable
+Spatial_Cluster,Cluster_2,<=180d,>20,<=180d x >20,21,8,Below_Minimum
+Spatial_Cluster,Cluster_2,>730.5d,1-5,>730.5d x 1-5,4,3,Below_Minimum
+Spatial_Cluster,Cluster_2,>730.5d,6-20,>730.5d x 6-20,4,3,Below_Minimum
+Spatial_Cluster,Cluster_2,>730.5d,>20,>730.5d x >20,3,3,Below_Minimum
+Spatial_Cluster,Cluster_2,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),27,27,Below_Minimum
+Spatial_Cluster,Cluster_3,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",83,27,Preferred
+Spatial_Cluster,Cluster_3,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",255,26,Preferred
+Spatial_Cluster,Cluster_3,"(180,730.5]d",>20,"(180,730.5]d x >20",156,19,Acceptable
+Spatial_Cluster,Cluster_3,<=180d,1-5,<=180d x 1-5,46,20,Acceptable
+Spatial_Cluster,Cluster_3,<=180d,6-20,<=180d x 6-20,99,18,Acceptable
+Spatial_Cluster,Cluster_3,<=180d,>20,<=180d x >20,31,8,Below_Minimum
+Spatial_Cluster,Cluster_3,>730.5d,1-5,>730.5d x 1-5,2,1,Below_Minimum
+Spatial_Cluster,Cluster_3,>730.5d,6-20,>730.5d x 6-20,5,4,Below_Minimum
+Spatial_Cluster,Cluster_3,>730.5d,>20,>730.5d x >20,6,5,Below_Minimum
+Spatial_Cluster,Cluster_3,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),27,27,Below_Minimum
+Spatial_Cluster,Cluster_4,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",85,26,Preferred
+Spatial_Cluster,Cluster_4,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",233,24,Acceptable
+Spatial_Cluster,Cluster_4,"(180,730.5]d",>20,"(180,730.5]d x >20",131,17,Acceptable
+Spatial_Cluster,Cluster_4,<=180d,1-5,<=180d x 1-5,40,18,Acceptable
+Spatial_Cluster,Cluster_4,<=180d,6-20,<=180d x 6-20,85,18,Acceptable
+Spatial_Cluster,Cluster_4,<=180d,>20,<=180d x >20,29,8,Below_Minimum
+Spatial_Cluster,Cluster_4,>730.5d,1-5,>730.5d x 1-5,4,3,Below_Minimum
+Spatial_Cluster,Cluster_4,>730.5d,6-20,>730.5d x 6-20,5,4,Below_Minimum
+Spatial_Cluster,Cluster_4,>730.5d,>20,>730.5d x >20,7,6,Below_Minimum
+Spatial_Cluster,Cluster_4,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),27,27,Below_Minimum
+Temporal_Holdout,Temporal_2023_2024,"(180,730.5]d",1-5,"(180,730.5]d x 1-5",3,2,Below_Minimum
+Temporal_Holdout,Temporal_2023_2024,"(180,730.5]d",6-20,"(180,730.5]d x 6-20",187,52,Preferred
+Temporal_Holdout,Temporal_2023_2024,"(180,730.5]d",>20,"(180,730.5]d x >20",148,68,Preferred
+Temporal_Holdout,Temporal_2023_2024,<=180d,6-20,<=180d x 6-20,13,13,Below_Minimum
+Temporal_Holdout,Temporal_2023_2024,<=180d,>20,<=180d x >20,38,29,Acceptable
+Temporal_Holdout,Temporal_2023_2024,>730.5d,6-20,>730.5d x 6-20,9,9,Below_Minimum
+Temporal_Holdout,Temporal_2023_2024,>730.5d,>20,>730.5d x >20,10,10,Below_Minimum
+Temporal_Holdout,Temporal_2023_2024,Cold_Start,0 (Cold_Start),Cold_Start x 0 (Cold_Start),1,1,Below_Minimum

@@ -1,0 +1,529 @@
+Regime,Split_ID,Scheme_ID,Group_Label,n_rows,n_unique_wells,Policy_Status,Fallback_Action
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,<=180d,19,19,Below_Minimum,Merge_Adjacent_Into_(<=365.25d)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,"(180,365.25]d",90,65,Preferred,None
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,"(365.25,730.5]d",39,38,Acceptable,None
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,"(730.5,1095.75]d",30,30,Acceptable,None
+Temporal,Temporal_2023_2024,A1_Staleness_Fine,>1095.75d,2,2,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A1_Staleness_Coarse,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A1_Staleness_Coarse,<=180d,19,19,Below_Minimum,Merge_Adjacent_Into_(<=730.5d)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A1_Staleness_Coarse,"(180,730.5]d",129,83,Preferred,None
+Temporal,Temporal_2023_2024,A1_Staleness_Coarse,>730.5d,32,32,Acceptable,None
+Temporal,Temporal_2023_2024,A2_Count_Fine,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A2_Count_Fine,1 (Single_Prior),7,6,Below_Minimum,Merge_Adjacent_Into_(1-15)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Fine,2-5,2,1,Below_Minimum,Merge_Adjacent_Into_(1-15)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Fine,6-10,1,1,Below_Minimum,Merge_Adjacent_Into_(1-15)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Fine,11-15,1,1,Below_Minimum,Merge_Adjacent_Into_(1-15)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Fine,16-20,24,21,Below_Minimum,Merge_Adjacent_Into_(16-30)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Fine,21-30,92,62,Preferred,None
+Temporal,Temporal_2023_2024,A2_Count_Fine,>30,53,36,Preferred,None
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v1,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v1,1-15,11,9,Below_Minimum,Merge_Adjacent_Into_(1-30)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v1,16-30,116,70,Preferred,None
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v1,>30,53,36,Preferred,None
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v2,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v2,1-5,9,7,Below_Minimum,Merge_Adjacent_Into_(1-20)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v2,6-20,26,23,Below_Minimum,Merge_Adjacent_Into_(1-20)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A2_Count_Coarse_v2,>20,145,98,Preferred,None
+Temporal,Temporal_2023_2024,A3_Combined_Compact,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A3_Combined_Compact,Warm_Standard (<=20),35,30,Acceptable,None
+Temporal,Temporal_2023_2024,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),16,16,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Temporal,Temporal_2023_2024,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),129,98,Preferred,None
+Temporal,Temporal_2023_2024,A3_Combined_2Tier_Warm,Cold_Start (0),8,8,Cold_Pooled_Fallback,Global_Pooled_Fallback_If_Below_15
+Temporal,Temporal_2023_2024,A3_Combined_2Tier_Warm,Warm_Standard (1-20),35,30,Acceptable,None
+Temporal,Temporal_2023_2024,A3_Combined_2Tier_Warm,Warm_HighCount (>20),145,98,Preferred,None
+Repeated,Seed_101,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A1_Staleness_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A1_Staleness_Fine,<=180d,137,27,Preferred,None
+Repeated,Seed_202,A1_Staleness_Fine,<=180d,155,27,Preferred,None
+Repeated,Seed_303,A1_Staleness_Fine,<=180d,204,29,Preferred,None
+Repeated,Seed_404,A1_Staleness_Fine,<=180d,142,25,Preferred,None
+Repeated,Seed_42,A1_Staleness_Fine,<=180d,175,29,Preferred,None
+Repeated,Seed_505,A1_Staleness_Fine,<=180d,243,28,Preferred,None
+Repeated,Seed_606,A1_Staleness_Fine,<=180d,185,26,Preferred,None
+Repeated,Seed_707,A1_Staleness_Fine,<=180d,242,29,Preferred,None
+Repeated,Seed_808,A1_Staleness_Fine,<=180d,183,25,Preferred,None
+Repeated,Seed_909,A1_Staleness_Fine,<=180d,141,25,Preferred,None
+Repeated,Seed_101,A1_Staleness_Fine,"(180,365.25]d",365,29,Preferred,None
+Repeated,Seed_202,A1_Staleness_Fine,"(180,365.25]d",397,31,Preferred,None
+Repeated,Seed_303,A1_Staleness_Fine,"(180,365.25]d",429,33,Preferred,None
+Repeated,Seed_404,A1_Staleness_Fine,"(180,365.25]d",413,32,Preferred,None
+Repeated,Seed_42,A1_Staleness_Fine,"(180,365.25]d",402,32,Preferred,None
+Repeated,Seed_505,A1_Staleness_Fine,"(180,365.25]d",438,33,Preferred,None
+Repeated,Seed_606,A1_Staleness_Fine,"(180,365.25]d",405,32,Preferred,None
+Repeated,Seed_707,A1_Staleness_Fine,"(180,365.25]d",437,32,Preferred,None
+Repeated,Seed_808,A1_Staleness_Fine,"(180,365.25]d",414,31,Preferred,None
+Repeated,Seed_909,A1_Staleness_Fine,"(180,365.25]d",383,33,Preferred,None
+Repeated,Seed_101,A1_Staleness_Fine,"(365.25,730.5]d",132,31,Preferred,None
+Repeated,Seed_202,A1_Staleness_Fine,"(365.25,730.5]d",142,33,Preferred,None
+Repeated,Seed_303,A1_Staleness_Fine,"(365.25,730.5]d",136,32,Preferred,None
+Repeated,Seed_404,A1_Staleness_Fine,"(365.25,730.5]d",133,30,Preferred,None
+Repeated,Seed_42,A1_Staleness_Fine,"(365.25,730.5]d",152,33,Preferred,None
+Repeated,Seed_505,A1_Staleness_Fine,"(365.25,730.5]d",126,31,Preferred,None
+Repeated,Seed_606,A1_Staleness_Fine,"(365.25,730.5]d",148,32,Preferred,None
+Repeated,Seed_707,A1_Staleness_Fine,"(365.25,730.5]d",137,30,Preferred,None
+Repeated,Seed_808,A1_Staleness_Fine,"(365.25,730.5]d",130,30,Preferred,None
+Repeated,Seed_909,A1_Staleness_Fine,"(365.25,730.5]d",138,31,Preferred,None
+Repeated,Seed_101,A1_Staleness_Fine,"(730.5,1095.75]d",11,10,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_202,A1_Staleness_Fine,"(730.5,1095.75]d",18,13,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_303,A1_Staleness_Fine,"(730.5,1095.75]d",19,16,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_404,A1_Staleness_Fine,"(730.5,1095.75]d",14,9,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_42,A1_Staleness_Fine,"(730.5,1095.75]d",18,12,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_505,A1_Staleness_Fine,"(730.5,1095.75]d",10,8,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_606,A1_Staleness_Fine,"(730.5,1095.75]d",11,8,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_707,A1_Staleness_Fine,"(730.5,1095.75]d",15,11,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_808,A1_Staleness_Fine,"(730.5,1095.75]d",16,10,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_909,A1_Staleness_Fine,"(730.5,1095.75]d",13,10,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_101,A1_Staleness_Fine,>1095.75d,6,5,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_202,A1_Staleness_Fine,>1095.75d,5,5,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_303,A1_Staleness_Fine,>1095.75d,8,8,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_404,A1_Staleness_Fine,>1095.75d,5,5,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_42,A1_Staleness_Fine,>1095.75d,2,2,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_505,A1_Staleness_Fine,>1095.75d,3,3,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_606,A1_Staleness_Fine,>1095.75d,3,3,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_707,A1_Staleness_Fine,>1095.75d,2,2,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_808,A1_Staleness_Fine,>1095.75d,2,2,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_909,A1_Staleness_Fine,>1095.75d,3,3,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Repeated,Seed_101,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A1_Staleness_Coarse,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A1_Staleness_Coarse,<=180d,137,27,Preferred,None
+Repeated,Seed_202,A1_Staleness_Coarse,<=180d,155,27,Preferred,None
+Repeated,Seed_303,A1_Staleness_Coarse,<=180d,204,29,Preferred,None
+Repeated,Seed_404,A1_Staleness_Coarse,<=180d,142,25,Preferred,None
+Repeated,Seed_42,A1_Staleness_Coarse,<=180d,175,29,Preferred,None
+Repeated,Seed_505,A1_Staleness_Coarse,<=180d,243,28,Preferred,None
+Repeated,Seed_606,A1_Staleness_Coarse,<=180d,185,26,Preferred,None
+Repeated,Seed_707,A1_Staleness_Coarse,<=180d,242,29,Preferred,None
+Repeated,Seed_808,A1_Staleness_Coarse,<=180d,183,25,Preferred,None
+Repeated,Seed_909,A1_Staleness_Coarse,<=180d,141,25,Preferred,None
+Repeated,Seed_101,A1_Staleness_Coarse,"(180,730.5]d",497,32,Preferred,None
+Repeated,Seed_202,A1_Staleness_Coarse,"(180,730.5]d",539,33,Preferred,None
+Repeated,Seed_303,A1_Staleness_Coarse,"(180,730.5]d",565,34,Preferred,None
+Repeated,Seed_404,A1_Staleness_Coarse,"(180,730.5]d",546,32,Preferred,None
+Repeated,Seed_42,A1_Staleness_Coarse,"(180,730.5]d",554,34,Preferred,None
+Repeated,Seed_505,A1_Staleness_Coarse,"(180,730.5]d",564,34,Preferred,None
+Repeated,Seed_606,A1_Staleness_Coarse,"(180,730.5]d",553,34,Preferred,None
+Repeated,Seed_707,A1_Staleness_Coarse,"(180,730.5]d",574,32,Preferred,None
+Repeated,Seed_808,A1_Staleness_Coarse,"(180,730.5]d",544,32,Preferred,None
+Repeated,Seed_909,A1_Staleness_Coarse,"(180,730.5]d",521,34,Preferred,None
+Repeated,Seed_101,A1_Staleness_Coarse,>730.5d,17,13,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_202,A1_Staleness_Coarse,>730.5d,23,16,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_303,A1_Staleness_Coarse,>730.5d,27,21,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_404,A1_Staleness_Coarse,>730.5d,19,14,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_42,A1_Staleness_Coarse,>730.5d,20,14,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_505,A1_Staleness_Coarse,>730.5d,13,10,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_606,A1_Staleness_Coarse,>730.5d,14,11,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_707,A1_Staleness_Coarse,>730.5d,17,12,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_808,A1_Staleness_Coarse,>730.5d,18,11,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_909,A1_Staleness_Coarse,>730.5d,16,13,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Repeated,Seed_101,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A2_Count_Fine,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A2_Count_Fine,1 (Single_Prior),32,32,Acceptable,None
+Repeated,Seed_202,A2_Count_Fine,1 (Single_Prior),33,33,Acceptable,None
+Repeated,Seed_303,A2_Count_Fine,1 (Single_Prior),34,34,Acceptable,None
+Repeated,Seed_404,A2_Count_Fine,1 (Single_Prior),32,32,Acceptable,None
+Repeated,Seed_42,A2_Count_Fine,1 (Single_Prior),34,34,Acceptable,None
+Repeated,Seed_505,A2_Count_Fine,1 (Single_Prior),34,34,Acceptable,None
+Repeated,Seed_606,A2_Count_Fine,1 (Single_Prior),34,34,Acceptable,None
+Repeated,Seed_707,A2_Count_Fine,1 (Single_Prior),32,32,Acceptable,None
+Repeated,Seed_808,A2_Count_Fine,1 (Single_Prior),32,32,Acceptable,None
+Repeated,Seed_909,A2_Count_Fine,1 (Single_Prior),34,34,Acceptable,None
+Repeated,Seed_101,A2_Count_Fine,2-5,116,29,Preferred,None
+Repeated,Seed_202,A2_Count_Fine,2-5,124,31,Preferred,None
+Repeated,Seed_303,A2_Count_Fine,2-5,129,33,Preferred,None
+Repeated,Seed_404,A2_Count_Fine,2-5,123,31,Preferred,None
+Repeated,Seed_42,A2_Count_Fine,2-5,123,32,Preferred,None
+Repeated,Seed_505,A2_Count_Fine,2-5,127,32,Preferred,None
+Repeated,Seed_606,A2_Count_Fine,2-5,123,31,Preferred,None
+Repeated,Seed_707,A2_Count_Fine,2-5,126,32,Preferred,None
+Repeated,Seed_808,A2_Count_Fine,2-5,115,29,Preferred,None
+Repeated,Seed_909,A2_Count_Fine,2-5,123,32,Preferred,None
+Repeated,Seed_101,A2_Count_Fine,6-10,142,29,Preferred,None
+Repeated,Seed_202,A2_Count_Fine,6-10,151,31,Preferred,None
+Repeated,Seed_303,A2_Count_Fine,6-10,153,32,Preferred,None
+Repeated,Seed_404,A2_Count_Fine,6-10,148,30,Preferred,None
+Repeated,Seed_42,A2_Count_Fine,6-10,150,30,Preferred,None
+Repeated,Seed_505,A2_Count_Fine,6-10,143,31,Preferred,None
+Repeated,Seed_606,A2_Count_Fine,6-10,142,30,Preferred,None
+Repeated,Seed_707,A2_Count_Fine,6-10,149,31,Preferred,None
+Repeated,Seed_808,A2_Count_Fine,6-10,140,28,Preferred,None
+Repeated,Seed_909,A2_Count_Fine,6-10,140,29,Preferred,None
+Repeated,Seed_101,A2_Count_Fine,11-15,124,27,Preferred,None
+Repeated,Seed_202,A2_Count_Fine,11-15,141,29,Preferred,None
+Repeated,Seed_303,A2_Count_Fine,11-15,144,29,Preferred,None
+Repeated,Seed_404,A2_Count_Fine,11-15,143,29,Preferred,None
+Repeated,Seed_42,A2_Count_Fine,11-15,149,30,Preferred,None
+Repeated,Seed_505,A2_Count_Fine,11-15,132,27,Preferred,None
+Repeated,Seed_606,A2_Count_Fine,11-15,135,27,Preferred,None
+Repeated,Seed_707,A2_Count_Fine,11-15,137,28,Preferred,None
+Repeated,Seed_808,A2_Count_Fine,11-15,140,28,Preferred,None
+Repeated,Seed_909,A2_Count_Fine,11-15,131,27,Preferred,None
+Repeated,Seed_101,A2_Count_Fine,16-20,105,22,Acceptable,None
+Repeated,Seed_202,A2_Count_Fine,16-20,117,28,Preferred,None
+Repeated,Seed_303,A2_Count_Fine,16-20,121,27,Preferred,None
+Repeated,Seed_404,A2_Count_Fine,16-20,122,27,Preferred,None
+Repeated,Seed_42,A2_Count_Fine,16-20,127,29,Preferred,None
+Repeated,Seed_505,A2_Count_Fine,16-20,120,25,Preferred,None
+Repeated,Seed_606,A2_Count_Fine,16-20,123,27,Preferred,None
+Repeated,Seed_707,A2_Count_Fine,16-20,133,27,Preferred,None
+Repeated,Seed_808,A2_Count_Fine,16-20,129,28,Preferred,None
+Repeated,Seed_909,A2_Count_Fine,16-20,111,24,Acceptable,None
+Repeated,Seed_101,A2_Count_Fine,21-30,99,17,Acceptable,None
+Repeated,Seed_202,A2_Count_Fine,21-30,105,17,Acceptable,None
+Repeated,Seed_303,A2_Count_Fine,21-30,135,19,Acceptable,None
+Repeated,Seed_404,A2_Count_Fine,21-30,99,21,Acceptable,None
+Repeated,Seed_42,A2_Count_Fine,21-30,116,22,Acceptable,None
+Repeated,Seed_505,A2_Count_Fine,21-30,155,23,Acceptable,None
+Repeated,Seed_606,A2_Count_Fine,21-30,133,23,Acceptable,None
+Repeated,Seed_707,A2_Count_Fine,21-30,152,25,Preferred,None
+Repeated,Seed_808,A2_Count_Fine,21-30,115,21,Acceptable,None
+Repeated,Seed_909,A2_Count_Fine,21-30,107,21,Acceptable,None
+Repeated,Seed_101,A2_Count_Fine,>30,33,7,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_202,A2_Count_Fine,>30,46,8,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_303,A2_Count_Fine,>30,80,8,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_404,A2_Count_Fine,>30,40,5,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_42,A2_Count_Fine,>30,50,8,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_505,A2_Count_Fine,>30,109,11,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_606,A2_Count_Fine,>30,62,8,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_707,A2_Count_Fine,>30,104,10,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_808,A2_Count_Fine,>30,74,7,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_909,A2_Count_Fine,>30,32,7,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Repeated,Seed_101,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A2_Count_Coarse_v1,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A2_Count_Coarse_v1,1-15,414,32,Preferred,None
+Repeated,Seed_202,A2_Count_Coarse_v1,1-15,449,33,Preferred,None
+Repeated,Seed_303,A2_Count_Coarse_v1,1-15,460,34,Preferred,None
+Repeated,Seed_404,A2_Count_Coarse_v1,1-15,446,32,Preferred,None
+Repeated,Seed_42,A2_Count_Coarse_v1,1-15,456,34,Preferred,None
+Repeated,Seed_505,A2_Count_Coarse_v1,1-15,436,34,Preferred,None
+Repeated,Seed_606,A2_Count_Coarse_v1,1-15,434,34,Preferred,None
+Repeated,Seed_707,A2_Count_Coarse_v1,1-15,444,32,Preferred,None
+Repeated,Seed_808,A2_Count_Coarse_v1,1-15,427,32,Preferred,None
+Repeated,Seed_909,A2_Count_Coarse_v1,1-15,428,34,Preferred,None
+Repeated,Seed_101,A2_Count_Coarse_v1,16-30,204,22,Acceptable,None
+Repeated,Seed_202,A2_Count_Coarse_v1,16-30,222,28,Preferred,None
+Repeated,Seed_303,A2_Count_Coarse_v1,16-30,256,27,Preferred,None
+Repeated,Seed_404,A2_Count_Coarse_v1,16-30,221,27,Preferred,None
+Repeated,Seed_42,A2_Count_Coarse_v1,16-30,243,29,Preferred,None
+Repeated,Seed_505,A2_Count_Coarse_v1,16-30,275,25,Preferred,None
+Repeated,Seed_606,A2_Count_Coarse_v1,16-30,256,27,Preferred,None
+Repeated,Seed_707,A2_Count_Coarse_v1,16-30,285,27,Preferred,None
+Repeated,Seed_808,A2_Count_Coarse_v1,16-30,244,28,Preferred,None
+Repeated,Seed_909,A2_Count_Coarse_v1,16-30,218,24,Acceptable,None
+Repeated,Seed_101,A2_Count_Coarse_v1,>30,33,7,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_202,A2_Count_Coarse_v1,>30,46,8,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_303,A2_Count_Coarse_v1,>30,80,8,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_404,A2_Count_Coarse_v1,>30,40,5,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_42,A2_Count_Coarse_v1,>30,50,8,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_505,A2_Count_Coarse_v1,>30,109,11,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_606,A2_Count_Coarse_v1,>30,62,8,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_707,A2_Count_Coarse_v1,>30,104,10,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_808,A2_Count_Coarse_v1,>30,74,7,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_909,A2_Count_Coarse_v1,>30,32,7,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Repeated,Seed_101,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A2_Count_Coarse_v2,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A2_Count_Coarse_v2,1-5,148,32,Preferred,None
+Repeated,Seed_202,A2_Count_Coarse_v2,1-5,157,33,Preferred,None
+Repeated,Seed_303,A2_Count_Coarse_v2,1-5,163,34,Preferred,None
+Repeated,Seed_404,A2_Count_Coarse_v2,1-5,155,32,Preferred,None
+Repeated,Seed_42,A2_Count_Coarse_v2,1-5,157,34,Preferred,None
+Repeated,Seed_505,A2_Count_Coarse_v2,1-5,161,34,Preferred,None
+Repeated,Seed_606,A2_Count_Coarse_v2,1-5,157,34,Preferred,None
+Repeated,Seed_707,A2_Count_Coarse_v2,1-5,158,32,Preferred,None
+Repeated,Seed_808,A2_Count_Coarse_v2,1-5,147,32,Preferred,None
+Repeated,Seed_909,A2_Count_Coarse_v2,1-5,157,34,Preferred,None
+Repeated,Seed_101,A2_Count_Coarse_v2,6-20,371,29,Preferred,None
+Repeated,Seed_202,A2_Count_Coarse_v2,6-20,409,31,Preferred,None
+Repeated,Seed_303,A2_Count_Coarse_v2,6-20,418,32,Preferred,None
+Repeated,Seed_404,A2_Count_Coarse_v2,6-20,413,30,Preferred,None
+Repeated,Seed_42,A2_Count_Coarse_v2,6-20,426,30,Preferred,None
+Repeated,Seed_505,A2_Count_Coarse_v2,6-20,395,31,Preferred,None
+Repeated,Seed_606,A2_Count_Coarse_v2,6-20,400,30,Preferred,None
+Repeated,Seed_707,A2_Count_Coarse_v2,6-20,419,31,Preferred,None
+Repeated,Seed_808,A2_Count_Coarse_v2,6-20,409,28,Preferred,None
+Repeated,Seed_909,A2_Count_Coarse_v2,6-20,382,29,Preferred,None
+Repeated,Seed_101,A2_Count_Coarse_v2,>20,132,17,Acceptable,None
+Repeated,Seed_202,A2_Count_Coarse_v2,>20,151,17,Acceptable,None
+Repeated,Seed_303,A2_Count_Coarse_v2,>20,215,19,Acceptable,None
+Repeated,Seed_404,A2_Count_Coarse_v2,>20,139,21,Acceptable,None
+Repeated,Seed_42,A2_Count_Coarse_v2,>20,166,22,Acceptable,None
+Repeated,Seed_505,A2_Count_Coarse_v2,>20,264,23,Acceptable,None
+Repeated,Seed_606,A2_Count_Coarse_v2,>20,195,23,Acceptable,None
+Repeated,Seed_707,A2_Count_Coarse_v2,>20,256,25,Preferred,None
+Repeated,Seed_808,A2_Count_Coarse_v2,>20,189,21,Acceptable,None
+Repeated,Seed_909,A2_Count_Coarse_v2,>20,139,21,Acceptable,None
+Repeated,Seed_101,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A3_Combined_Compact,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A3_Combined_Compact,Warm_Standard (<=20),519,32,Preferred,None
+Repeated,Seed_202,A3_Combined_Compact,Warm_Standard (<=20),566,33,Preferred,None
+Repeated,Seed_303,A3_Combined_Compact,Warm_Standard (<=20),581,34,Preferred,None
+Repeated,Seed_404,A3_Combined_Compact,Warm_Standard (<=20),568,32,Preferred,None
+Repeated,Seed_42,A3_Combined_Compact,Warm_Standard (<=20),583,34,Preferred,None
+Repeated,Seed_505,A3_Combined_Compact,Warm_Standard (<=20),556,34,Preferred,None
+Repeated,Seed_606,A3_Combined_Compact,Warm_Standard (<=20),557,34,Preferred,None
+Repeated,Seed_707,A3_Combined_Compact,Warm_Standard (<=20),577,32,Preferred,None
+Repeated,Seed_808,A3_Combined_Compact,Warm_Standard (<=20),556,32,Preferred,None
+Repeated,Seed_909,A3_Combined_Compact,Warm_Standard (<=20),539,34,Preferred,None
+Repeated,Seed_101,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),20,11,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_202,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),21,10,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_303,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),40,14,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_404,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),25,10,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_42,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),34,13,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_505,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),50,15,Acceptable,None
+Repeated,Seed_606,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),36,11,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_707,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),50,14,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_808,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),38,12,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_909,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),20,11,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Repeated,Seed_101,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),112,17,Acceptable,None
+Repeated,Seed_202,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),130,17,Acceptable,None
+Repeated,Seed_303,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),175,19,Acceptable,None
+Repeated,Seed_404,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),114,21,Acceptable,None
+Repeated,Seed_42,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),132,21,Acceptable,None
+Repeated,Seed_505,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),214,23,Acceptable,None
+Repeated,Seed_606,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),159,23,Acceptable,None
+Repeated,Seed_707,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),206,25,Preferred,None
+Repeated,Seed_808,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),151,21,Acceptable,None
+Repeated,Seed_909,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),119,21,Acceptable,None
+Repeated,Seed_101,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_202,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_303,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_404,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_42,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_505,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_606,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_707,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_808,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_909,A3_Combined_2Tier_Warm,Cold_Start (0),34,34,Cold_Dedicated_Eligible,None
+Repeated,Seed_101,A3_Combined_2Tier_Warm,Warm_Standard (1-20),519,32,Preferred,None
+Repeated,Seed_202,A3_Combined_2Tier_Warm,Warm_Standard (1-20),566,33,Preferred,None
+Repeated,Seed_303,A3_Combined_2Tier_Warm,Warm_Standard (1-20),581,34,Preferred,None
+Repeated,Seed_404,A3_Combined_2Tier_Warm,Warm_Standard (1-20),568,32,Preferred,None
+Repeated,Seed_42,A3_Combined_2Tier_Warm,Warm_Standard (1-20),583,34,Preferred,None
+Repeated,Seed_505,A3_Combined_2Tier_Warm,Warm_Standard (1-20),556,34,Preferred,None
+Repeated,Seed_606,A3_Combined_2Tier_Warm,Warm_Standard (1-20),557,34,Preferred,None
+Repeated,Seed_707,A3_Combined_2Tier_Warm,Warm_Standard (1-20),577,32,Preferred,None
+Repeated,Seed_808,A3_Combined_2Tier_Warm,Warm_Standard (1-20),556,32,Preferred,None
+Repeated,Seed_909,A3_Combined_2Tier_Warm,Warm_Standard (1-20),539,34,Preferred,None
+Repeated,Seed_101,A3_Combined_2Tier_Warm,Warm_HighCount (>20),132,17,Acceptable,None
+Repeated,Seed_202,A3_Combined_2Tier_Warm,Warm_HighCount (>20),151,17,Acceptable,None
+Repeated,Seed_303,A3_Combined_2Tier_Warm,Warm_HighCount (>20),215,19,Acceptable,None
+Repeated,Seed_404,A3_Combined_2Tier_Warm,Warm_HighCount (>20),139,21,Acceptable,None
+Repeated,Seed_42,A3_Combined_2Tier_Warm,Warm_HighCount (>20),166,22,Acceptable,None
+Repeated,Seed_505,A3_Combined_2Tier_Warm,Warm_HighCount (>20),264,23,Acceptable,None
+Repeated,Seed_606,A3_Combined_2Tier_Warm,Warm_HighCount (>20),195,23,Acceptable,None
+Repeated,Seed_707,A3_Combined_2Tier_Warm,Warm_HighCount (>20),256,25,Preferred,None
+Repeated,Seed_808,A3_Combined_2Tier_Warm,Warm_HighCount (>20),189,21,Acceptable,None
+Repeated,Seed_909,A3_Combined_2Tier_Warm,Warm_HighCount (>20),139,21,Acceptable,None
+Spatial,Cluster_0,A1_Staleness_Fine,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A1_Staleness_Fine,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A1_Staleness_Fine,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A1_Staleness_Fine,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A1_Staleness_Fine,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A1_Staleness_Fine,<=180d,105,25,Preferred,None
+Spatial,Cluster_1,A1_Staleness_Fine,<=180d,237,21,Acceptable,None
+Spatial,Cluster_2,A1_Staleness_Fine,<=180d,189,31,Preferred,None
+Spatial,Cluster_3,A1_Staleness_Fine,<=180d,152,29,Preferred,None
+Spatial,Cluster_4,A1_Staleness_Fine,<=180d,153,29,Preferred,None
+Spatial,Cluster_0,A1_Staleness_Fine,"(180,365.25]d",368,31,Preferred,None
+Spatial,Cluster_1,A1_Staleness_Fine,"(180,365.25]d",391,26,Preferred,None
+Spatial,Cluster_2,A1_Staleness_Fine,"(180,365.25]d",479,36,Preferred,None
+Spatial,Cluster_3,A1_Staleness_Fine,"(180,365.25]d",405,35,Preferred,None
+Spatial,Cluster_4,A1_Staleness_Fine,"(180,365.25]d",382,31,Preferred,None
+Spatial,Cluster_0,A1_Staleness_Fine,"(365.25,730.5]d",121,28,Preferred,None
+Spatial,Cluster_1,A1_Staleness_Fine,"(365.25,730.5]d",93,24,Acceptable,None
+Spatial,Cluster_2,A1_Staleness_Fine,"(365.25,730.5]d",130,34,Preferred,None
+Spatial,Cluster_3,A1_Staleness_Fine,"(365.25,730.5]d",196,35,Preferred,None
+Spatial,Cluster_4,A1_Staleness_Fine,"(365.25,730.5]d",175,35,Preferred,None
+Spatial,Cluster_0,A1_Staleness_Fine,"(730.5,1095.75]d",18,15,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_1,A1_Staleness_Fine,"(730.5,1095.75]d",7,6,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_2,A1_Staleness_Fine,"(730.5,1095.75]d",25,15,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_3,A1_Staleness_Fine,"(730.5,1095.75]d",10,8,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_4,A1_Staleness_Fine,"(730.5,1095.75]d",18,13,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_0,A1_Staleness_Fine,>1095.75d,3,3,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_1,A1_Staleness_Fine,>1095.75d,4,3,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_2,A1_Staleness_Fine,>1095.75d,1,1,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_3,A1_Staleness_Fine,>1095.75d,6,6,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_4,A1_Staleness_Fine,>1095.75d,6,6,Below_Minimum,Merge_Adjacent_Into_(>730.5d)_Or_Global_Warm
+Spatial,Cluster_0,A1_Staleness_Coarse,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A1_Staleness_Coarse,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A1_Staleness_Coarse,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A1_Staleness_Coarse,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A1_Staleness_Coarse,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A1_Staleness_Coarse,<=180d,105,25,Preferred,None
+Spatial,Cluster_1,A1_Staleness_Coarse,<=180d,237,21,Acceptable,None
+Spatial,Cluster_2,A1_Staleness_Coarse,<=180d,189,31,Preferred,None
+Spatial,Cluster_3,A1_Staleness_Coarse,<=180d,152,29,Preferred,None
+Spatial,Cluster_4,A1_Staleness_Coarse,<=180d,153,29,Preferred,None
+Spatial,Cluster_0,A1_Staleness_Coarse,"(180,730.5]d",489,31,Preferred,None
+Spatial,Cluster_1,A1_Staleness_Coarse,"(180,730.5]d",484,26,Preferred,None
+Spatial,Cluster_2,A1_Staleness_Coarse,"(180,730.5]d",609,36,Preferred,None
+Spatial,Cluster_3,A1_Staleness_Coarse,"(180,730.5]d",601,37,Preferred,None
+Spatial,Cluster_4,A1_Staleness_Coarse,"(180,730.5]d",557,35,Preferred,None
+Spatial,Cluster_0,A1_Staleness_Coarse,>730.5d,21,17,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Spatial,Cluster_1,A1_Staleness_Coarse,>730.5d,11,7,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Spatial,Cluster_2,A1_Staleness_Coarse,>730.5d,26,16,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Spatial,Cluster_3,A1_Staleness_Coarse,>730.5d,16,13,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Spatial,Cluster_4,A1_Staleness_Coarse,>730.5d,24,17,Below_Minimum,Merge_Adjacent_Into_(>180d)_Or_Global_Warm
+Spatial,Cluster_0,A2_Count_Fine,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A2_Count_Fine,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A2_Count_Fine,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A2_Count_Fine,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A2_Count_Fine,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A2_Count_Fine,1 (Single_Prior),31,31,Acceptable,None
+Spatial,Cluster_1,A2_Count_Fine,1 (Single_Prior),26,26,Below_Minimum,Merge_Adjacent_Into_(1-15)_Or_Global_Warm
+Spatial,Cluster_2,A2_Count_Fine,1 (Single_Prior),36,36,Acceptable,None
+Spatial,Cluster_3,A2_Count_Fine,1 (Single_Prior),37,37,Acceptable,None
+Spatial,Cluster_4,A2_Count_Fine,1 (Single_Prior),36,35,Acceptable,None
+Spatial,Cluster_0,A2_Count_Fine,2-5,111,28,Preferred,None
+Spatial,Cluster_1,A2_Count_Fine,2-5,100,25,Preferred,None
+Spatial,Cluster_2,A2_Count_Fine,2-5,138,35,Preferred,None
+Spatial,Cluster_3,A2_Count_Fine,2-5,138,36,Preferred,None
+Spatial,Cluster_4,A2_Count_Fine,2-5,124,31,Preferred,None
+Spatial,Cluster_0,A2_Count_Fine,6-10,131,27,Preferred,None
+Spatial,Cluster_1,A2_Count_Fine,6-10,124,25,Preferred,None
+Spatial,Cluster_2,A2_Count_Fine,6-10,162,33,Preferred,None
+Spatial,Cluster_3,A2_Count_Fine,6-10,156,33,Preferred,None
+Spatial,Cluster_4,A2_Count_Fine,6-10,153,31,Preferred,None
+Spatial,Cluster_0,A2_Count_Fine,11-15,129,26,Preferred,None
+Spatial,Cluster_1,A2_Count_Fine,11-15,117,24,Acceptable,None
+Spatial,Cluster_2,A2_Count_Fine,11-15,153,32,Preferred,None
+Spatial,Cluster_3,A2_Count_Fine,11-15,146,30,Preferred,None
+Spatial,Cluster_4,A2_Count_Fine,11-15,140,28,Preferred,None
+Spatial,Cluster_0,A2_Count_Fine,16-20,117,25,Preferred,None
+Spatial,Cluster_1,A2_Count_Fine,16-20,102,21,Acceptable,None
+Spatial,Cluster_2,A2_Count_Fine,16-20,130,29,Preferred,None
+Spatial,Cluster_3,A2_Count_Fine,16-20,136,29,Preferred,None
+Spatial,Cluster_4,A2_Count_Fine,16-20,130,28,Preferred,None
+Spatial,Cluster_0,A2_Count_Fine,21-30,92,21,Acceptable,None
+Spatial,Cluster_1,A2_Count_Fine,21-30,126,19,Acceptable,None
+Spatial,Cluster_2,A2_Count_Fine,21-30,126,22,Acceptable,None
+Spatial,Cluster_3,A2_Count_Fine,21-30,145,25,Preferred,None
+Spatial,Cluster_4,A2_Count_Fine,21-30,121,20,Acceptable,None
+Spatial,Cluster_0,A2_Count_Fine,>30,4,4,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Spatial,Cluster_1,A2_Count_Fine,>30,137,11,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Spatial,Cluster_2,A2_Count_Fine,>30,79,7,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Spatial,Cluster_3,A2_Count_Fine,>30,11,8,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Spatial,Cluster_4,A2_Count_Fine,>30,30,7,Below_Minimum,Merge_Adjacent_Into_(>20)_Or_Global_Warm
+Spatial,Cluster_0,A2_Count_Coarse_v1,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A2_Count_Coarse_v1,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A2_Count_Coarse_v1,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A2_Count_Coarse_v1,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A2_Count_Coarse_v1,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A2_Count_Coarse_v1,1-15,402,31,Preferred,None
+Spatial,Cluster_1,A2_Count_Coarse_v1,1-15,367,26,Preferred,None
+Spatial,Cluster_2,A2_Count_Coarse_v1,1-15,489,36,Preferred,None
+Spatial,Cluster_3,A2_Count_Coarse_v1,1-15,477,37,Preferred,None
+Spatial,Cluster_4,A2_Count_Coarse_v1,1-15,453,35,Preferred,None
+Spatial,Cluster_0,A2_Count_Coarse_v1,16-30,209,25,Preferred,None
+Spatial,Cluster_1,A2_Count_Coarse_v1,16-30,228,21,Acceptable,None
+Spatial,Cluster_2,A2_Count_Coarse_v1,16-30,256,29,Preferred,None
+Spatial,Cluster_3,A2_Count_Coarse_v1,16-30,281,29,Preferred,None
+Spatial,Cluster_4,A2_Count_Coarse_v1,16-30,251,28,Preferred,None
+Spatial,Cluster_0,A2_Count_Coarse_v1,>30,4,4,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Spatial,Cluster_1,A2_Count_Coarse_v1,>30,137,11,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Spatial,Cluster_2,A2_Count_Coarse_v1,>30,79,7,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Spatial,Cluster_3,A2_Count_Coarse_v1,>30,11,8,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Spatial,Cluster_4,A2_Count_Coarse_v1,>30,30,7,Below_Minimum,Merge_Adjacent_Into_(>15)_Or_Global_Warm
+Spatial,Cluster_0,A2_Count_Coarse_v2,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A2_Count_Coarse_v2,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A2_Count_Coarse_v2,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A2_Count_Coarse_v2,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A2_Count_Coarse_v2,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A2_Count_Coarse_v2,1-5,142,31,Preferred,None
+Spatial,Cluster_1,A2_Count_Coarse_v2,1-5,126,26,Preferred,None
+Spatial,Cluster_2,A2_Count_Coarse_v2,1-5,174,36,Preferred,None
+Spatial,Cluster_3,A2_Count_Coarse_v2,1-5,175,37,Preferred,None
+Spatial,Cluster_4,A2_Count_Coarse_v2,1-5,160,35,Preferred,None
+Spatial,Cluster_0,A2_Count_Coarse_v2,6-20,377,27,Preferred,None
+Spatial,Cluster_1,A2_Count_Coarse_v2,6-20,343,25,Preferred,None
+Spatial,Cluster_2,A2_Count_Coarse_v2,6-20,445,33,Preferred,None
+Spatial,Cluster_3,A2_Count_Coarse_v2,6-20,438,33,Preferred,None
+Spatial,Cluster_4,A2_Count_Coarse_v2,6-20,423,31,Preferred,None
+Spatial,Cluster_0,A2_Count_Coarse_v2,>20,96,21,Acceptable,None
+Spatial,Cluster_1,A2_Count_Coarse_v2,>20,263,19,Acceptable,None
+Spatial,Cluster_2,A2_Count_Coarse_v2,>20,205,22,Acceptable,None
+Spatial,Cluster_3,A2_Count_Coarse_v2,>20,156,25,Preferred,None
+Spatial,Cluster_4,A2_Count_Coarse_v2,>20,151,20,Acceptable,None
+Spatial,Cluster_0,A3_Combined_Compact,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A3_Combined_Compact,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A3_Combined_Compact,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A3_Combined_Compact,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A3_Combined_Compact,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A3_Combined_Compact,Warm_Standard (<=20),519,31,Preferred,None
+Spatial,Cluster_1,A3_Combined_Compact,Warm_Standard (<=20),469,26,Preferred,None
+Spatial,Cluster_2,A3_Combined_Compact,Warm_Standard (<=20),619,36,Preferred,None
+Spatial,Cluster_3,A3_Combined_Compact,Warm_Standard (<=20),613,37,Preferred,None
+Spatial,Cluster_4,A3_Combined_Compact,Warm_Standard (<=20),583,35,Preferred,None
+Spatial,Cluster_0,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),9,8,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Spatial,Cluster_1,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),56,12,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Spatial,Cluster_2,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),26,8,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Spatial,Cluster_3,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),30,20,Acceptable,None
+Spatial,Cluster_4,A3_Combined_Compact,Warm_HighFreq_HighCount (<=180d & >20),23,10,Below_Minimum,Merge_Into_Warm_HighCount_(>20)_Or_Global_Warm
+Spatial,Cluster_0,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),87,21,Acceptable,None
+Spatial,Cluster_1,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),207,19,Acceptable,None
+Spatial,Cluster_2,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),179,22,Acceptable,None
+Spatial,Cluster_3,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),126,25,Preferred,None
+Spatial,Cluster_4,A3_Combined_Compact,Warm_HighCount_Other (>180d & >20),128,19,Acceptable,None
+Spatial,Cluster_0,A3_Combined_2Tier_Warm,Cold_Start (0),33,33,Cold_Dedicated_Eligible,None
+Spatial,Cluster_1,A3_Combined_2Tier_Warm,Cold_Start (0),27,27,Cold_Constrained_95_Tie,Global_Pooled_Fallback_If_Below_15
+Spatial,Cluster_2,A3_Combined_2Tier_Warm,Cold_Start (0),36,36,Cold_Dedicated_Eligible,None
+Spatial,Cluster_3,A3_Combined_2Tier_Warm,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_4,A3_Combined_2Tier_Warm,Cold_Start (0),37,37,Cold_Dedicated_Eligible,None
+Spatial,Cluster_0,A3_Combined_2Tier_Warm,Warm_Standard (1-20),519,31,Preferred,None
+Spatial,Cluster_1,A3_Combined_2Tier_Warm,Warm_Standard (1-20),469,26,Preferred,None
+Spatial,Cluster_2,A3_Combined_2Tier_Warm,Warm_Standard (1-20),619,36,Preferred,None
+Spatial,Cluster_3,A3_Combined_2Tier_Warm,Warm_Standard (1-20),613,37,Preferred,None
+Spatial,Cluster_4,A3_Combined_2Tier_Warm,Warm_Standard (1-20),583,35,Preferred,None
+Spatial,Cluster_0,A3_Combined_2Tier_Warm,Warm_HighCount (>20),96,21,Acceptable,None
+Spatial,Cluster_1,A3_Combined_2Tier_Warm,Warm_HighCount (>20),263,19,Acceptable,None
+Spatial,Cluster_2,A3_Combined_2Tier_Warm,Warm_HighCount (>20),205,22,Acceptable,None
+Spatial,Cluster_3,A3_Combined_2Tier_Warm,Warm_HighCount (>20),156,25,Preferred,None
+Spatial,Cluster_4,A3_Combined_2Tier_Warm,Warm_HighCount (>20),151,20,Acceptable,None

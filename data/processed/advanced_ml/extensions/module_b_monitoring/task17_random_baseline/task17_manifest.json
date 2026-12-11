@@ -1,0 +1,41 @@
+{
+  "source_dataset_sha256": "28bc536231feb385a9921cf074981d1909542d612a961757e55807261d8d7e20",
+  "files": {
+    "task17_eligible_population.csv": {
+      "bytes": 27148,
+      "sha256": "e254a737aabd0a887dbddefdc49df658019d18732114c40d83bb2d7982e72b89"
+    },
+    "task17_open_issues.csv": {
+      "bytes": 73,
+      "sha256": "bb8f145ea041c4e0ae927a700e39b97100f1552b4a48d14d9dbeefb990a6711f"
+    },
+    "task17_outcome_evaluation.csv": {
+      "bytes": 5426,
+      "sha256": "a9de06c27811bc4331f00376e417e499acb17f3e73420aeea8e84fadc6131893"
+    },
+    "task17_random_selection_config.json": {
+      "bytes": 506,
+      "sha256": "dbbb56b92b27dc9f053229d628c941b0e5c672f28bc366f37e900610f580aebc"
+    },
+    "task17_random_selections.csv": {
+      "bytes": 2836382,
+      "sha256": "54cb13461c2285f32f3236f4e47fcd510f0ab217e26e02db34f225bcb5482034"
+    },
+    "task17_reproducibility_tests.csv": {
+      "bytes": 495,
+      "sha256": "69ba4639a5b0cdc893640f8256aab98d5ac638f7d02655c47c6d337721971991"
+    },
+    "task17_seed_registry.csv": {
+      "bytes": 75780,
+      "sha256": "99a8ea716c85b52f020c02dd718deb335b645fed7bd66cbec94a5b29531b9465"
+    },
+    "task17_trial_summary.csv": {
+      "bytes": 97364,
+      "sha256": "b0439006c48354e8ca0be523248ad652d0179a5d4db5a361c74ec3f6dde1c63f"
+    },
+    "task17_validation_results.csv": {
+      "bytes": 495,
+      "sha256": "69ba4639a5b0cdc893640f8256aab98d5ac638f7d02655c47c6d337721971991"
+    }
+  }
+}

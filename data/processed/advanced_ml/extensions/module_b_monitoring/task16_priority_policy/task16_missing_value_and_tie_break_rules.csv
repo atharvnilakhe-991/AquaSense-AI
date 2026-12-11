@@ -1,0 +1,5 @@
+Rule_Type,Specification
+Missing_Values,0 missing values possible for eligible wells (>=1 obs < t_d); no future imputation.
+Tie_Breaking_1,Higher Staleness_At_td (days) descending.
+Tie_Breaking_2,Lower Prior_Obs_Count_At_td ascending.
+Tie_Breaking_3,Deterministic CSD_ID ascending.

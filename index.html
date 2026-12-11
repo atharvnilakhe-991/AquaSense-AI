@@ -685,11 +685,22 @@
 
     html.light #login-modal > div,
     html.light #overview-modal > div,
-    html.light #notif-modal > div {
+    html.light #notif-modal > div,
+    html.light #explorer-modal > div {
       background-color: #ffffff !important;
       border: 1px solid #e2e8f0 !important;
       color: #0f172a !important;
       box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+    }
+    html.light #explorer-modal th {
+      background-color: #f1f5f9 !important;
+      color: #475569 !important;
+    }
+    html.light #explorer-modal input,
+    html.light #explorer-modal select {
+      background-color: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
     }
 
     html.light #overview-modal .bg-slate-800\/80 {
@@ -739,6 +750,130 @@
     html.light #login-modal .text-slate-400 {
       color: #475569 !important;
     }
+
+    /* Module A Reliability View: Light Theme Parity Overrides */
+    html.light #page-reliability h1,
+    html.light #page-reliability h2,
+    html.light #page-reliability h3,
+    html.light #page-reliability .rel-heading {
+      color: #0f172a !important;
+    }
+
+    html.light #page-reliability .rel-subtext {
+      color: #475569 !important;
+    }
+
+    html.light #page-reliability .rel-panel-box {
+      background-color: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+      color: #334155 !important;
+    }
+
+    html.light #page-reliability th {
+      color: #475569 !important;
+      background-color: #f1f5f9 !important;
+    }
+
+    html.light #page-reliability td {
+      color: #1e293b !important;
+    }
+
+    html.light #page-reliability tr.border-b {
+      border-color: #e2e8f0 !important;
+    }
+
+    html.light #page-reliability tr:hover {
+      background-color: #f8fafc !important;
+    }
+
+    /* Module B Monitoring Priority View: Light Theme Parity Overrides */
+    html.light #page-monitoring-priority h1,
+    html.light #page-monitoring-priority h2,
+    html.light #page-monitoring-priority h3,
+    html.light #page-monitoring-priority .mon-heading {
+      color: #0f172a !important;
+    }
+
+    html.light #page-monitoring-priority .mon-subtext {
+      color: #475569 !important;
+    }
+
+    html.light #page-monitoring-priority .mon-panel-box {
+      background-color: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+      color: #334155 !important;
+    }
+
+    html.light #page-monitoring-priority th {
+      color: #475569 !important;
+      background-color: #f1f5f9 !important;
+    }
+
+    html.light #page-monitoring-priority td {
+      color: #1e293b !important;
+    }
+
+    html.light #page-monitoring-priority tr.border-b {
+      border-color: #e2e8f0 !important;
+    }
+
+    html.light #page-monitoring-priority tr:hover {
+      background-color: #f8fafc !important;
+    }
+
+    html.light #page-monitoring-priority tr.mon-selected-row {
+      background-color: #f0f9ff !important;
+    }
+
+    /* Module B GIS Priority Overlay Styling */
+    .gis-priority-icon-wrap {
+      background: transparent !important;
+      border: none !important;
+    }
+    .gis-priority-pin {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 24px;
+      padding: 0 5px;
+      border-radius: 6px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 2px solid #f59e0b;
+      color: #fde68a;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35), 0 3px 8px rgba(0, 0, 0, 0.45);
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .gis-priority-pin:hover {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+    input#gis-priority-toggle {
+      accent-color: #f59e0b;
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+    html.light #gis-priority-overlay-bar,
+    html.light #gis-priority-legend {
+      background-color: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+      color: #1e293b !important;
+    }
+    html.light #gis-priority-overlay-bar select {
+      background-color: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    html.light #gis-priority-overlay-bar .gis-ov-subtext,
+    html.light #gis-priority-legend .gis-ov-subtext {
+      color: #475569 !important;
+    }
   </style>
 </head>
 
@@ -748,40 +883,40 @@
   <!-- SINGLE MASTER NAVBAR (ADAPTIVE THEME: DARK ON HOME, WHITE ON DASHBOARD) -->
   <!-- ======================================================== -->
   <header id="master-navbar" class="sticky top-0 z-50 w-full transition-all duration-200 navbar-theme-dark">
-    <div class="w-full max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20 gap-3 xl:gap-6">
+    <div class="w-full max-w-[1536px] mx-auto px-3 sm:px-5 lg:px-6">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-2 xl:gap-3 min-w-0">
 
         <!-- Left: Brand / Logo Group -->
-        <div id="master-nav-brand" class="flex items-center space-x-3 cursor-pointer select-none shrink-0" onclick="navigate('/')"
+        <div id="master-nav-brand" class="flex items-center space-x-2 sm:space-x-2.5 cursor-pointer select-none shrink-0 min-w-0" onclick="navigate('/')"
           title="AquaSense AI Homepage">
           <!-- Circular Emblem with Water Droplet Motif -->
           <div id="master-brand-emblem"
-            class="w-10 h-10 rounded-full bg-slate-950/80 border border-cyan-400/60 shadow-[0_0_15px_rgba(0,229,255,0.45)] flex items-center justify-center p-2 shrink-0 transition-all">
-            <svg id="master-brand-icon" class="w-6 h-6 text-[#00e5ff] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-950/80 border border-cyan-400/60 shadow-[0_0_15px_rgba(0,229,255,0.45)] flex items-center justify-center p-1.5 shrink-0 transition-all">
+            <svg id="master-brand-icon" class="w-5 h-5 sm:w-6 sm:h-6 text-[#00e5ff] transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                 d="M12 2.5C8.5 7.5 6 11 6 15a6 6 0 0012 0c0-4-2.5-7.5-6-12.5z" fill="currentColor" fill-opacity="0.15" />
               <circle cx="12" cy="14" r="2.5" fill="currentColor" />
             </svg>
           </div>
-          <div>
+          <div class="min-w-0">
             <div class="flex items-baseline space-x-0.5 leading-none">
-              <span id="master-brand-title" class="text-xl sm:text-2xl font-black tracking-tight text-white transition-colors">AquaSense</span>
-              <span id="master-brand-ai" class="text-xl sm:text-2xl font-black tracking-tight text-[#00e5ff] transition-colors">AI</span>
+              <span id="master-brand-title" class="text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-white transition-colors">AquaSense</span>
+              <span id="master-brand-ai" class="text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-[#00e5ff] transition-colors">AI</span>
             </div>
-            <p id="master-brand-sub" class="text-[11px] font-sans font-medium text-slate-400 tracking-wider mt-1 leading-none transition-colors">Groundwater Intelligence</p>
+            <p id="master-brand-sub" class="hidden sm:block text-[10px] 2xl:text-[11px] font-sans font-medium text-slate-400 tracking-wider mt-0.5 leading-none transition-colors">Groundwater Intelligence</p>
           </div>
         </div>
 
         <!-- Center: Dynamic Desktop Navigation Links (Single-Line) -->
-        <nav id="master-nav-links" class="hidden xl:flex items-center justify-start flex-1 ml-4 2xl:ml-6 space-x-3 2xl:space-x-5 text-[13px] 2xl:text-sm font-medium whitespace-nowrap">
+        <nav id="master-nav-links" class="hidden xl:flex items-center justify-start flex-1 min-w-0 ml-2 space-x-0.5 xl:space-x-1 2xl:space-x-1.5 text-[11px] 2xl:text-[12px] font-medium whitespace-nowrap">
           <!-- Populated by updateNavbarUI() -->
         </nav>
 
         <!-- Right: Status Beacon, Auth Actions, Mobile Menu Toggle -->
-        <div class="flex items-center space-x-3 sm:space-x-4 shrink-0">
+        <div class="flex items-center space-x-1.5 sm:space-x-2.5 shrink-0">
 
           <!-- LIVE MONITORING Indicator -->
-          <div id="master-live-monitoring" class="hidden sm:flex items-center space-x-2">
+          <div id="master-live-monitoring" class="hidden 2xl:flex items-center space-x-2 shrink-0">
             <div id="master-live-beacon" class="w-3 h-3 rounded-full border-2 border-[#10b981] flex items-center justify-center"
               style="box-shadow: 0 0 8px rgba(16,185,129,0.7); flex-shrink: 0;">
               <span class="w-1.5 h-1.5 rounded-full bg-[#10b981]"></span>
@@ -810,7 +945,7 @@
           </button>
 
           <!-- Auth CTA Container (Analyst badge + Logout or Login) -->
-          <div id="master-nav-auth" class="flex items-center space-x-2 sm:space-x-3 shrink-0">
+          <div id="master-nav-auth" class="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
             <!-- Populated by updateNavbarUI() -->
           </div>
 
@@ -1711,9 +1846,11 @@
         <p class="text-xs sm:text-sm text-slate-500 mt-1">Hyperlocal groundwater monitoring, prediction and decision
           support across Phelps County, Nebraska</p>
       </div>
-      <div class="flex items-center space-x-2">
+      <div class="flex flex-wrap items-center gap-2">
         <span class="px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 text-xs font-mono rounded-lg">DEMO
           DATASET</span>
+        <button id="open-explorer-btn" type="button" onclick="openExplorerModal()"
+          class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 text-xs font-bold cursor-pointer">Data Explorer</button>
         <button onclick="navigate('/groundwater-map')"
           class="px-4 py-2 rounded-lg glow-primary-btn text-xs font-bold">Open GIS Map →</button>
       </div>
@@ -1947,9 +2084,84 @@
           <span class="text-xs text-slate-400 font-mono">CartoDB Voyager Spatial</span>
         </div>
 
+        <!-- AquaSense Priority GIS Overlay Controls (Independent from Risk Filters) -->
+        <div id="gis-priority-overlay-bar"
+          class="p-3 rounded-xl bg-slate-900/60 border border-amber-500/35 space-y-2.5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label for="gis-priority-toggle" class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+              <input id="gis-priority-toggle" type="checkbox" role="switch" switch
+                onchange="toggleGisPriorityOverlay(this.checked)" />
+              <span class="font-mono font-bold text-amber-400">AQUASENSE PRIORITY OVERLAY</span>
+              <span id="gis-priority-count-badge"
+                class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">
+                Overlay OFF
+              </span>
+            </label>
+            <span class="text-[10px] font-mono text-slate-400 gis-ov-subtext">
+              Task 19 (Widest_Interval): BLOCKED (0/18) • Excluded
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 font-mono">
+            <div class="space-y-1">
+              <label for="gis-priority-date" class="block text-[10px] text-slate-400 gis-ov-subtext">Decision Date</label>
+              <select id="gis-priority-date" onchange="onGisPriorityFilterChange()"
+                class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-xs focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <option value="2023-01-01" selected>2023-01-01</option>
+                <option value="2022-01-01">2022-01-01</option>
+                <option value="2021-01-01">2021-01-01</option>
+                <option value="2020-01-01">2020-01-01</option>
+                <option value="2019-01-01">2019-01-01</option>
+                <option value="2018-01-01">2018-01-01</option>
+              </select>
+            </div>
+            <div class="space-y-1">
+              <label for="gis-priority-regime" class="block text-[10px] text-slate-400 gis-ov-subtext">Regime</label>
+              <select id="gis-priority-regime" onchange="onGisPriorityFilterChange()"
+                class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-xs focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <option value="Temporal_Holdout" selected>Temporal_Holdout</option>
+                <option value="Repeated_Grouped_Well">Repeated_Grouped_Well</option>
+                <option value="Spatial_Cluster">Spatial_Cluster</option>
+              </select>
+            </div>
+            <div class="space-y-1">
+              <label for="gis-priority-budget" class="block text-[10px] text-slate-400 gis-ov-subtext">Selected Budget (K)</label>
+              <select id="gis-priority-budget" onchange="onGisPriorityFilterChange()"
+                class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-xs focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <option value="16" selected>K = 16 Selected</option>
+                <option value="32">K = 32 Selected</option>
+                <option value="48">K = 48 Selected</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="gis-priority-status" class="hidden" role="status" aria-live="polite"></div>
+        </div>
+
         <!-- Leaflet Map Container -->
         <div class="rounded-xl overflow-hidden border border-slate-200 relative">
           <div id="full-leaflet-gis-map" class="w-full h-[540px] bg-slate-100"></div>
+        </div>
+
+        <!-- Priority Overlay Legend & Scientific Scope Note -->
+        <div id="gis-priority-legend"
+          class="p-3 rounded-xl bg-slate-900/50 border border-slate-800/80 text-xs space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-3 font-mono text-[11px]">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="inline-block w-3 h-3 rounded-full bg-rose-500 border border-white"></span>
+                <span>Risk Markers (170 Stations)</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="inline-flex items-center justify-center px-1.5 h-4 rounded bg-slate-900 border-2 border-amber-400 text-amber-200 text-[9px] font-bold">#k</span>
+                <span id="gis-legend-budget-text">Priority Selected Marker (Overlay OFF)</span>
+              </span>
+            </div>
+            <span class="text-[10px] font-mono text-slate-400 gis-ov-subtext">Score = 0.5×R_stale + 0.5×R_hist_deficit</span>
+          </div>
+          <p id="gis-priority-disclaimer" class="text-[11px] text-slate-400 gis-ov-subtext leading-relaxed">
+            AquaSense Priority represents a retrospective open-loop monitoring triage baseline using strictly pre-decision information. It does not establish causal impact or prospective superiority.
+          </p>
         </div>
 
         <div class="flex items-center justify-between text-xs text-slate-500 pt-1 font-mono">
@@ -2460,7 +2672,650 @@
 
   </main>
 
+  <!-- ======================================================== -->
+  <!-- 7. MODULE A: RELIABILITY & UNCERTAINTY VIEW (#/reliability) -->
+  <!-- ======================================================== -->
+  <main id="page-reliability"
+    class="page-view hidden max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 flex-1 w-full min-w-0 overflow-x-hidden">
 
+    <!-- A. Header & Scientific Disclaimer -->
+    <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-4 border-b border-slate-800/80 pb-5 min-w-0">
+      <div class="space-y-1.5 min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-cyan-500/15 text-cyan-400 border border-cyan-500/30 uppercase tracking-wider">MODULE A • CONFORMAL UQ</span>
+          <span class="text-xs text-slate-400 font-mono rel-subtext">GET /api/v1/reliability</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight rel-heading break-words">Model Reliability & Conformal Uncertainty Assessment</h1>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-3xl rel-subtext">
+          Retrospective empirical evaluation of split-conformal and Conformalized Quantile Regression (CQR) prediction intervals (A0–A3) across temporal, repeated-well, and spatial-cluster evaluation regimes.
+        </p>
+      </div>
+      <div class="flex flex-col sm:items-end gap-2 min-w-0 max-w-full">
+        <div id="rel-active-filters-summary" class="text-[11px] font-mono px-3 py-1.5 rounded-lg bg-slate-900/80 border border-slate-700/80 text-cyan-300 rel-panel-box max-w-full break-words">
+          Filters: All Regimes • All Approaches • All Methods • All Levels
+        </div>
+      </div>
+    </div>
+
+    <!-- Empirical Scientific Disclaimer Banner -->
+    <div class="aqua-card p-4 border-l-4 border-l-cyan-500 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="space-y-1">
+        <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-cyan-400">Empirical Scientific Scope</span>
+        <p id="rel-disclaimer-text" class="text-xs text-slate-300 rel-subtext leading-relaxed">
+          Empirical historical conformal metrics across dependent splits; not guaranteed future or conditional coverage.
+        </p>
+      </div>
+      <span class="text-[10px] font-mono text-slate-400 shrink-0 rel-subtext">Descriptive audit • No causal claims</span>
+    </div>
+
+    <!-- Loading / Error / Offline Status Banner -->
+    <div id="rel-status-banner" class="hidden" role="status" aria-live="polite"></div>
+
+    <!-- B. Synchronized Filter Panel -->
+    <section aria-label="Reliability Filter Controls" class="aqua-card p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-bold text-white rel-heading">Evaluation Filters</h2>
+          <p class="text-[11px] text-slate-400 rel-subtext">Filter all summary panels simultaneously; selecting "All" omits that query parameter.</p>
+        </div>
+        <button id="rel-reset-filters-btn" onclick="resetReliabilityFilters()"
+          class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors cursor-pointer rel-panel-box">
+          Reset Filters
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+        <div class="space-y-1.5">
+          <label for="rel-filter-regime" class="block font-mono font-semibold text-slate-300 rel-subtext">Evaluation Regime</label>
+          <select id="rel-filter-regime" onchange="onReliabilityFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="">All Regimes</option>
+            <option value="Temporal_Holdout">Temporal_Holdout</option>
+            <option value="Repeated_Grouped_Well">Repeated_Grouped_Well</option>
+            <option value="Spatial_Cluster">Spatial_Cluster</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="rel-filter-approach" class="block font-mono font-semibold text-slate-300 rel-subtext">Calibration Approach</label>
+          <select id="rel-filter-approach" onchange="onReliabilityFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="">All Approaches</option>
+            <option value="A0">A0 (Global Conformal)</option>
+            <option value="A1">A1 (Staleness-Conditioned)</option>
+            <option value="A2">A2 (History-Conditioned)</option>
+            <option value="A3">A3 (Combined Conditioning)</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="rel-filter-method" class="block font-mono font-semibold text-slate-300 rel-subtext">Conformal Method</label>
+          <select id="rel-filter-method" onchange="onReliabilityFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="">All Methods</option>
+            <option value="SplitConf_Hist">SplitConf_Hist</option>
+            <option value="SplitConf_Std">SplitConf_Std</option>
+            <option value="CQR_Hist">CQR_Hist</option>
+            <option value="CQR_Std">CQR_Std</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5">
+          <label for="rel-filter-level" class="block font-mono font-semibold text-slate-300 rel-subtext">Nominal Coverage Level</label>
+          <select id="rel-filter-level" onchange="onReliabilityFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="">All Levels</option>
+            <option value="90">90% Nominal</option>
+            <option value="95">95% Nominal</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Data Sections Container (Hidden when fatal API error clears stale view) -->
+    <div id="rel-content-container" class="space-y-6">
+
+      <!-- C. Regime Reliability Panel (regimeSummary) -->
+      <section aria-label="Regime Reliability Summary" class="aqua-card p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+          <div>
+            <h2 class="text-base font-bold text-white rel-heading">Regime Reliability Summary</h2>
+            <p class="text-xs text-slate-400 rel-subtext">Empirical coverage (PICP) vs. nominal target and mean prediction interval width (MPIW, ft) kept distinct by regime.</p>
+          </div>
+          <span id="rel-regime-count-badge" class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800 text-cyan-300 rel-panel-box">0 configurations</span>
+        </div>
+
+        <div id="rel-regime-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 rel-panel-box">
+          No regime reliability records available for the selected filters.
+        </div>
+
+        <div id="rel-regime-charts-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6 min-w-0">
+          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 rel-panel-box min-w-0">
+            <h3 class="text-xs font-bold font-mono text-slate-200 rel-heading">Empirical PICP (%) vs. Nominal Reference</h3>
+            <div class="w-full overflow-x-auto pb-2">
+              <div id="relPicpChartInner" class="h-72 relative w-full min-w-0">
+                <canvas id="relPicpChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 rel-panel-box min-w-0">
+            <h3 class="text-xs font-bold font-mono text-slate-200 rel-heading">Mean Prediction Interval Width (MPIW, ft)</h3>
+            <div class="w-full overflow-x-auto pb-2">
+              <div id="relMpiwChartInner" class="h-72 relative w-full min-w-0">
+                <canvas id="relMpiwChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full max-w-full overflow-x-auto rounded-xl border border-slate-800/80">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <thead>
+              <tr class="bg-slate-900/80 text-slate-400 border-b border-slate-800">
+                <th class="py-2.5 px-3">Regime</th>
+                <th class="py-2.5 px-3">Approach</th>
+                <th class="py-2.5 px-3">Method</th>
+                <th class="py-2.5 px-3">Level</th>
+                <th class="py-2.5 px-3">Wells</th>
+                <th class="py-2.5 px-3">N</th>
+                <th class="py-2.5 px-3">nFinite</th>
+                <th class="py-2.5 px-3">nInf</th>
+                <th class="py-2.5 px-3">Nominal</th>
+                <th class="py-2.5 px-3">PICP</th>
+                <th class="py-2.5 px-3">Cov Diff (pp)</th>
+                <th class="py-2.5 px-3">MPIW (ft)</th>
+                <th class="py-2.5 px-3">Splits</th>
+                <th class="py-2.5 px-3">Min–Max PICP</th>
+                <th class="py-2.5 px-3">Std PICP</th>
+              </tr>
+            </thead>
+            <tbody id="rel-regime-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- D. Warm-Start vs Cold-Start Comparison Panel (warmColdSummary) -->
+      <section aria-label="Warm Start versus Cold Start Reliability" class="aqua-card p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+          <div>
+            <h2 class="text-base font-bold text-white rel-heading">Warm-Start vs. Cold-Start Cohort Comparison</h2>
+            <p class="text-xs text-slate-400 rel-subtext">Descriptive stratification comparing wells with prior observations (Warm_Start) against zero-history wells (Cold_Start); differences are descriptive, not causal.</p>
+          </div>
+          <span id="rel-cohort-count-badge" class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800 text-cyan-300 rel-panel-box">0 cohort rows</span>
+        </div>
+
+        <div id="rel-cohort-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 rel-panel-box">
+          No warm-start / cold-start cohort records available for the selected filters.
+        </div>
+
+        <div id="rel-cohort-chart-wrap" class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 rel-panel-box min-w-0">
+          <h3 class="text-xs font-bold font-mono text-slate-200 rel-heading">Empirical Cohort PICP (%): Cold_Start vs. Warm_Start</h3>
+          <div class="w-full overflow-x-auto pb-2">
+            <div id="relCohortChartInner" class="h-64 relative w-full min-w-0">
+              <canvas id="relCohortChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full max-w-full overflow-x-auto rounded-xl border border-slate-800/80">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <thead>
+              <tr class="bg-slate-900/80 text-slate-400 border-b border-slate-800">
+                <th class="py-2.5 px-3">Cohort</th>
+                <th class="py-2.5 px-3">Regime</th>
+                <th class="py-2.5 px-3">Approach</th>
+                <th class="py-2.5 px-3">Method</th>
+                <th class="py-2.5 px-3">Level</th>
+                <th class="py-2.5 px-3">Wells</th>
+                <th class="py-2.5 px-3">N</th>
+                <th class="py-2.5 px-3">nFinite</th>
+                <th class="py-2.5 px-3">nInf</th>
+                <th class="py-2.5 px-3">PICP</th>
+                <th class="py-2.5 px-3">MPIW (ft)</th>
+                <th class="py-2.5 px-3">Mean Interval Score</th>
+              </tr>
+            </thead>
+            <tbody id="rel-cohort-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- E. Conditioning Groups Panel (conditioningGroups) -->
+      <section aria-label="Conditioning Groups Analysis" class="aqua-card p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+          <div>
+            <h2 class="text-base font-bold text-white rel-heading">Conditioning-Group Reliability Breakdown</h2>
+            <p id="rel-thresholds-note" class="text-xs text-slate-400 rel-subtext">Staleness & observation-history bins with sample-size reliability thresholds.</p>
+          </div>
+          <span id="rel-groups-count-badge" class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800 text-cyan-300 rel-panel-box">0 group rows</span>
+        </div>
+
+        <!-- Special A0 / Empty Notice -->
+        <div id="rel-groups-a0-notice" class="hidden p-4 rounded-xl bg-sky-500/10 border border-sky-500/30 text-xs text-sky-200 rel-panel-box">
+          A0 has no conditioning-group evaluation in this analysis.
+        </div>
+
+        <div id="rel-groups-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 rel-panel-box">
+          No conditioning-group records match the active filter combination.
+        </div>
+
+        <div id="rel-groups-table-wrap" class="overflow-x-auto max-h-[420px] overflow-y-auto rounded-xl border border-slate-800/80">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <thead class="sticky top-0 z-10">
+              <tr class="bg-slate-900 text-slate-400 border-b border-slate-800">
+                <th class="py-2.5 px-3">Group</th>
+                <th class="py-2.5 px-3">Approach</th>
+                <th class="py-2.5 px-3">Method</th>
+                <th class="py-2.5 px-3">Level</th>
+                <th class="py-2.5 px-3">Regime</th>
+                <th class="py-2.5 px-3">Wells</th>
+                <th class="py-2.5 px-3">N</th>
+                <th class="py-2.5 px-3">nFinite</th>
+                <th class="py-2.5 px-3">nInf</th>
+                <th class="py-2.5 px-3">PICP</th>
+                <th class="py-2.5 px-3">MPIW (ft)</th>
+                <th class="py-2.5 px-3">Cov Diff (pp)</th>
+                <th class="py-2.5 px-3">Sample Status</th>
+              </tr>
+            </thead>
+            <tbody id="rel-groups-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- F. Limitations Panel (limitations + disclaimer) -->
+      <section aria-label="Scientific Limitations Register" class="aqua-card p-6 space-y-4">
+        <div class="border-b border-slate-800/80 pb-3">
+          <h2 class="text-base font-bold text-white rel-heading">Methodological Limitations & Caveats</h2>
+          <p class="text-xs text-slate-400 rel-subtext">Persisted Module A limitations register returned directly from the backend audit artifacts.</p>
+        </div>
+        <div id="rel-limitations-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- 8. MODULE B: MONITORING PRIORITY DASHBOARD (#/monitoring-priority) -->
+  <!-- ======================================================== -->
+  <main id="page-monitoring-priority"
+    class="page-view hidden max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 flex-1 w-full min-w-0 overflow-x-hidden">
+
+    <!-- A. Heading & Policy Description -->
+    <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-4 border-b border-slate-800/80 pb-5 min-w-0">
+      <div class="space-y-1.5 min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-cyan-500/15 text-cyan-400 border border-cyan-500/30 uppercase tracking-wider">MODULE B • MONITORING TRIAGE</span>
+          <span class="text-xs text-slate-400 font-mono mon-subtext">GET /api/v1/monitoring-priority</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mon-heading break-words">AquaSense Monitoring Priority Triage</h1>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-3xl mon-subtext">
+          Precomputed retrospective open-loop monitoring-priority rankings (<code class="font-mono text-cyan-400">AquaSense_Priority_v1.0</code>) served verbatim in persisted <code class="font-mono">Rank ASC</code> order across six annual decision cutoffs (<code class="font-mono">2018-01-01</code> to <code class="font-mono">2023-01-01</code>).
+        </p>
+      </div>
+      <div class="flex flex-col sm:items-end gap-2 min-w-0 max-w-full">
+        <div id="mon-active-filters-summary" class="text-[11px] font-mono px-3 py-1.5 rounded-lg bg-slate-900/80 border border-slate-700/80 text-cyan-300 mon-panel-box max-w-full break-words">
+          Date: 2023-01-01 • Regime: Temporal_Holdout • Budget: K=16
+        </div>
+      </div>
+    </div>
+
+    <!-- B. Approved Policy Formula & Scientific Scope Disclaimer -->
+    <section aria-label="Approved Monitoring Priority Policy and Disclaimer" class="grid grid-cols-1 lg:grid-cols-2 gap-4 min-w-0">
+      <div class="aqua-card p-4 border-l-4 border-l-cyan-500 space-y-2 min-w-0">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-cyan-400">Approved Deterministic Policy</span>
+          <span id="mon-policy-name-badge" class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-800 text-cyan-300 mon-panel-box">AquaSense_Priority_v1.0</span>
+        </div>
+        <div id="mon-policy-formula" class="text-xs sm:text-sm font-mono font-bold text-white px-3 py-2 rounded-lg bg-slate-900/70 border border-slate-800/80 mon-panel-box mon-heading break-words">
+          Score(w, t_d) = 0.5 × R_stale(w, t_d) + 0.5 × R_hist_deficit(w, t_d)
+        </div>
+        <p class="text-[11px] text-slate-400 mon-subtext leading-relaxed">
+          <strong class="text-slate-200 mon-heading">Pre-decision inputs only:</strong> <code class="font-mono">R_stale</code> is the descending percentile rank of days since the latest prior observation (stalest well = 1); <code class="font-mono">R_hist_deficit</code> is the ascending percentile rank of prior observation count (fewest observations = 1). Transparent equal-weight baseline, not a tuned or optimal policy.
+        </p>
+        <p class="text-[11px] font-mono text-slate-400 mon-subtext">
+          Tie-break: 1. Priority Score DESC → 2. Staleness DESC → 3. Prior Obs ASC → 4. CSD_ID ASC.
+        </p>
+      </div>
+
+      <div class="aqua-card p-4 border-l-4 border-l-amber-500 space-y-2.5 min-w-0">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-400">Retrospective Scientific Scope</span>
+          <span class="text-[10px] font-mono text-slate-400 mon-subtext">Preserved Rank ASC • No Causal Claims</span>
+        </div>
+        <p id="mon-scope-disclaimer" class="text-xs text-slate-300 mon-subtext leading-relaxed">
+          Retrospective open-loop monitoring triage analysis; does not prove prospective operational error reduction.
+        </p>
+        <!-- Persistent Task 19 Blocked Strategy Notice -->
+        <div id="mon-blocked-notice" class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/35 text-xs space-y-1">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-mono font-bold text-amber-400">Widest_Interval (Task 19) — BLOCKED &amp; EXCLUDED</span>
+            <span id="mon-blocked-feasible" class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40">0/18 feasible</span>
+          </div>
+          <p id="mon-blocked-status-text" class="text-[11px] text-amber-200/90 mon-subtext">
+            BLOCKED — INSUFFICIENT DECISION-TIME INTERVAL DATA. Excluded from strategy rankings and budget comparisons.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Loading / Error / Offline Status Banner -->
+    <div id="mon-status-banner" class="hidden" role="status" aria-live="polite"></div>
+
+    <!-- D. Filter, Budget & Well Lookup Controls -->
+    <section aria-label="Monitoring Priority Controls" class="aqua-card p-5 space-y-4 min-w-0">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-bold text-white mon-heading">Decision Cutoff, Regime &amp; Budget Selection</h2>
+          <p class="text-[11px] text-slate-400 mon-subtext">Queries precomputed rankings and persisted K16/K32/K48 selection flags without frontend re-sorting.</p>
+        </div>
+        <button id="mon-reset-filters-btn" type="button" onclick="resetMonitoringFilters()"
+          class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors cursor-pointer mon-panel-box">
+          Reset Defaults
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs min-w-0">
+        <div class="space-y-1.5 min-w-0">
+          <label for="mon-filter-date" class="block font-mono font-semibold text-slate-300 mon-subtext">Decision Date</label>
+          <select id="mon-filter-date" onchange="onMonitoringFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="2023-01-01" selected>2023-01-01</option>
+            <option value="2022-01-01">2022-01-01</option>
+            <option value="2021-01-01">2021-01-01</option>
+            <option value="2020-01-01">2020-01-01</option>
+            <option value="2019-01-01">2019-01-01</option>
+            <option value="2018-01-01">2018-01-01</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5 min-w-0">
+          <label for="mon-filter-regime" class="block font-mono font-semibold text-slate-300 mon-subtext">Evaluation Regime</label>
+          <select id="mon-filter-regime" onchange="onMonitoringFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="Temporal_Holdout" selected>Temporal_Holdout</option>
+            <option value="Repeated_Grouped_Well">Repeated_Grouped_Well</option>
+            <option value="Spatial_Cluster">Spatial_Cluster</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5 min-w-0">
+          <label for="mon-filter-budget" class="block font-mono font-semibold text-slate-300 mon-subtext">Visit Budget (K)</label>
+          <select id="mon-filter-budget" onchange="onMonitoringFilterChange()"
+            class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+            <option value="16" selected>K = 16 wells</option>
+            <option value="32">K = 32 wells</option>
+            <option value="48">K = 48 wells</option>
+          </select>
+        </div>
+
+        <div class="space-y-1.5 min-w-0">
+          <label for="mon-filter-well" class="block font-mono font-semibold text-slate-300 mon-subtext">Well Lookup (CSD_ID)</label>
+          <div class="flex items-center gap-1.5">
+            <input id="mon-filter-well" type="text" placeholder="e.g. 402756099270601"
+              onkeydown="if(event.key==='Enter'){event.preventDefault(); onMonitoringFilterChange();}"
+              class="w-full min-w-0 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+            <button id="mon-well-search-btn" type="button" onclick="onMonitoringFilterChange()"
+              class="px-3 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 font-mono font-bold shrink-0 cursor-pointer">
+              Go
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Main Dashboard Content (Hidden cleanly during fatal API errors) -->
+    <div id="mon-content-container" class="space-y-6 min-w-0">
+
+      <!-- 1. Summary KPI Cards -->
+      <section aria-label="Monitoring Priority Summary KPIs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 min-w-0">
+        <div class="aqua-card p-4 space-y-1 min-w-0">
+          <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 mon-subtext">Active Policy</span>
+          <div id="mon-kpi-policy" class="text-base font-extrabold text-white font-mono mon-heading truncate">AquaSense_Priority_v1.0</div>
+          <p id="mon-kpi-meta" class="text-[11px] font-mono text-cyan-400">2023-01-01 • Temporal_Holdout</p>
+        </div>
+        <div class="aqua-card p-4 space-y-1 min-w-0">
+          <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 mon-subtext">Eligible Well Pool</span>
+          <div id="mon-kpi-eligible" class="text-xl font-extrabold text-white font-mono mon-heading">—</div>
+          <p id="mon-kpi-returned" class="text-[11px] font-mono text-slate-400 mon-subtext">Loaded 0 rows</p>
+        </div>
+        <div class="aqua-card p-4 space-y-1 min-w-0">
+          <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 mon-subtext">Selected at Active Budget</span>
+          <div id="mon-kpi-budget" class="text-xl font-extrabold text-cyan-400 font-mono">K = 16</div>
+          <p id="mon-kpi-selected-count" class="text-[11px] font-mono text-slate-400 mon-subtext">0 selected in loaded slice</p>
+        </div>
+        <div class="aqua-card p-4 space-y-1 min-w-0">
+          <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 mon-subtext">Task 19 (Widest-Interval)</span>
+          <div id="mon-kpi-task19" class="text-base font-extrabold text-amber-400 font-mono">BLOCKED (0/18)</div>
+          <p class="text-[11px] font-mono text-slate-400 mon-subtext">Excluded from rankings &amp; budgets</p>
+        </div>
+      </section>
+
+      <!-- 2. Priority Score Component Breakdown Visualization -->
+      <section aria-label="Priority Score Component Decomposition" class="aqua-card p-5 sm:p-6 space-y-4 min-w-0">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800/80 pb-3 min-w-0">
+          <div class="min-w-0">
+            <h2 class="text-base font-bold text-white mon-heading">Priority Score Component Contributions (Top Visible Wells)</h2>
+            <p class="text-xs text-slate-400 mon-subtext">Stacked weighted components <code class="font-mono">0.5 × R_stale</code> + <code class="font-mono">0.5 × R_hist_deficit</code> rendered directly from backend scores; persisted final score shown in tooltips and table.</p>
+          </div>
+          <span id="mon-chart-count-badge" class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800 text-cyan-300 mon-panel-box shrink-0">0 wells plotted</span>
+        </div>
+
+        <div id="mon-component-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 mon-panel-box">
+          No ranking records available to plot priority score components.
+        </div>
+
+        <div id="mon-component-chart-wrap" class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 mon-panel-box min-w-0">
+          <div class="w-full overflow-x-auto pb-2">
+            <div id="monComponentChartInner" class="h-80 relative w-full min-w-[520px]">
+              <canvas id="monComponentChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Priority Ranking Table (Exact Persisted Rank ASC Order + Incremental Pagination) -->
+      <section aria-label="Priority Ranking Table" class="aqua-card p-5 sm:p-6 space-y-4 min-w-0">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3 min-w-0">
+          <div class="min-w-0">
+            <h2 class="text-base font-bold text-white mon-heading">Persisted Well Priority Rankings (Rank ASC)</h2>
+            <p class="text-xs text-slate-400 mon-subtext">Displayed in exact persisted backend <code class="font-mono">Rank ASC</code> order. Client-side re-sorting and score recalculation are disabled.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <label for="mon-page-limit" class="text-[11px] font-mono text-slate-400 mon-subtext">Page size:</label>
+            <select id="mon-page-limit" onchange="onMonitoringFilterChange()"
+              class="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-white text-xs font-mono focus:outline-none focus:ring-2 focus:ring-cyan-500">
+              <option value="25" selected>25</option>
+              <option value="50">50</option>
+              <option value="200">All (200)</option>
+            </select>
+            <span id="mon-pagination-status" class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800 text-cyan-300 mon-panel-box">0 of 0 wells</span>
+          </div>
+        </div>
+
+        <div id="mon-rankings-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 mon-panel-box">
+          No eligible monitoring rankings returned for this query.
+        </div>
+
+        <div id="mon-rankings-table-wrap" tabindex="0" role="region" aria-labelledby="mon-rankings-caption"
+          class="w-full max-w-full overflow-x-auto max-h-[460px] overflow-y-auto rounded-xl border border-slate-800/80 focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <caption id="mon-rankings-caption" class="sr-only">AquaSense Priority well rankings in persisted backend Rank ASC order</caption>
+            <thead class="sticky top-0 z-10">
+              <tr class="bg-slate-900 text-slate-400 border-b border-slate-800">
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Rank</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Well ID (CSD_ID)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Staleness (d)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Prior Obs</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">R_stale</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">R_hist_deficit</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Priority Score</th>
+                <th scope="col" id="mon-th-selected-budget" class="py-2.5 px-3 whitespace-nowrap">Selected (K=16)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">K16 / K32 / K48</th>
+              </tr>
+            </thead>
+            <tbody id="mon-rankings-table-body"></tbody>
+          </table>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <span id="mon-pagination-detail" class="text-[11px] font-mono text-slate-400 mon-subtext">Showing 0–0 of 0 eligible wells</span>
+          <button id="mon-load-more-btn" type="button" onclick="loadMoreMonitoringRankings()"
+            class="px-4 py-2 rounded-xl text-xs font-mono font-bold bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
+            Load Next Page
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. Budget Reference Summary & Separate Evaluability vs Network Capture Comparison -->
+      <section aria-label="Budget Reference Summary and Outcome Metrics Comparison" class="aqua-card p-5 sm:p-6 space-y-5 min-w-0">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3 min-w-0">
+          <div class="min-w-0">
+            <h2 class="text-base font-bold text-white mon-heading">Retrospective Budget-Response Summary (Feasible Strategies Only)</h2>
+            <p class="text-xs text-slate-400 mon-subtext">Compares <code class="font-mono">AquaSense_Priority</code>, <code class="font-mono">Random_Selection</code>, and <code class="font-mono">Stalest_First</code> at K=16, 32, and 48 (Task 19 <code class="font-mono">Widest_Interval</code> excluded as blocked). Larger historical event capture does not establish prospective superiority.</p>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0" role="group" aria-label="Budget summary aggregation mode">
+            <button id="mon-budget-mode-regime" type="button" onclick="setMonitoringBudgetViewMode('byRegime')"
+              class="px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 cursor-pointer">
+              By Regime
+            </button>
+            <button id="mon-budget-mode-overall" type="button" onclick="setMonitoringBudgetViewMode('overall')"
+              class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-800 text-slate-300 border border-slate-700 cursor-pointer mon-panel-box">
+              Overall Pool
+            </button>
+          </div>
+        </div>
+
+        <!-- Distinct Metric Definition Reminder -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs min-w-0">
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/80 mon-panel-box">
+            <span class="font-mono font-bold text-sky-400">Evaluability Rate (%)</span>
+            <p class="text-[11px] text-slate-400 mon-subtext mt-1">
+              <code class="font-mono">Evaluable_Selected_Wells / K × 100</code> — fraction of the selected K wells that received at least one post-decision groundwater observation within the retrospective 365-day window.
+            </p>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/80 mon-panel-box">
+            <span class="font-mono font-bold text-emerald-400">Network Event Capture Fraction (%)</span>
+            <p class="text-[11px] text-slate-400 mon-subtext mt-1">
+              <code class="font-mono">Unique_Events_Captured / Total_Eligible_Events × 100</code> — share of total historical post-decision monitoring events captured; kept distinct from Evaluability Rate.
+            </p>
+          </div>
+        </div>
+
+        <div id="mon-budget-empty" class="hidden p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 mon-panel-box">
+          No budget-reference summary records available for the selected view.
+        </div>
+
+        <div id="mon-budget-charts-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6 min-w-0">
+          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 mon-panel-box min-w-0">
+            <h3 class="text-xs font-bold font-mono text-slate-200 mon-heading">Evaluability Rate (%) by Budget K</h3>
+            <div class="w-full overflow-x-auto pb-2">
+              <div id="monEvaluabilityChartInner" class="h-64 relative w-full min-w-0">
+                <canvas id="monEvaluabilityChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 space-y-2 mon-panel-box min-w-0">
+            <h3 class="text-xs font-bold font-mono text-slate-200 mon-heading">Network Event Capture Fraction (%) by Budget K</h3>
+            <div class="w-full overflow-x-auto pb-2">
+              <div id="monCaptureChartInner" class="h-64 relative w-full min-w-0">
+                <canvas id="monCaptureChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mon-budget-table-wrap" class="w-full max-w-full overflow-x-auto rounded-xl border border-slate-800/80">
+          <table class="w-full text-left border-collapse text-xs font-mono">
+            <thead>
+              <tr class="bg-slate-900/80 text-slate-400 border-b border-slate-800">
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Strategy</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Scope</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Budget (K)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Evaluable Wells</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Evaluability Rate (%)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Unevaluable (%)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Unique Events Captured</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Network Capture (%)</th>
+                <th scope="col" class="py-2.5 px-3 whitespace-nowrap">Events / Selected Well</th>
+              </tr>
+            </thead>
+            <tbody id="mon-budget-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+
+
+  <!-- ======================================================== -->
+  <!-- DATA EXPLORER MODAL (RESTORED DEF-47-01)                 -->
+  <!-- ======================================================== -->
+  <div id="explorer-modal"
+    class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6">
+    <div class="aqua-card max-w-6xl w-full max-h-[90vh] flex flex-col p-4 sm:p-6 space-y-4 shadow-2xl overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/70 pb-3">
+        <div>
+          <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-cyan-400">Observation Archive</span>
+          <h3 class="font-bold text-white text-base sm:text-lg">Groundwater Data Explorer</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="explorer-export-btn" type="button" onclick="handleExplorerExport()"
+            class="px-3 py-1.5 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 text-xs font-mono font-bold cursor-pointer">
+            Export CSV
+          </button>
+          <button id="explorer-close-btn" type="button" onclick="closeExplorerModal()"
+            class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-mono cursor-pointer"
+            aria-label="Close Data Explorer">✕</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono">
+        <input id="explorer-search" type="text" oninput="filterExplorerTable()"
+          placeholder="Search Well ID or Obs ID..."
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500" />
+        <select id="explorer-township" onchange="filterExplorerTable()"
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          <option value="all">All Townships</option>
+        </select>
+        <select id="explorer-source" onchange="filterExplorerTable()"
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          <option value="all">All Quality Sources</option>
+          <option value="SNR">SNR Validated</option>
+          <option value="USGS">USGS</option>
+          <option value="NRD">NRD</option>
+        </select>
+      </div>
+
+      <div class="flex-1 overflow-auto rounded-xl border border-slate-800/80">
+        <table class="w-full text-left border-collapse text-xs font-mono">
+          <thead class="sticky top-0 z-10">
+            <tr class="bg-slate-900 text-slate-400 border-b border-slate-800">
+              <th class="py-2.5 px-3 whitespace-nowrap">Obs ID</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Well ID</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Date</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Coordinates</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Level</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Temp</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Rain</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Soil</th>
+              <th class="py-2.5 px-3 whitespace-nowrap">Quality</th>
+            </tr>
+          </thead>
+          <tbody id="explorer-table-body"></tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400 pt-1">
+        <span id="explorer-row-count">Showing 0 of 3,844 Records (Page 1)</span>
+        <span>Client-side CSV export via handleExplorerExport()</span>
+      </div>
+    </div>
+  </div>
 
   <!-- ======================================================== -->
   <!-- NOTIFICATIONS / ALERTS MODAL                             -->
@@ -2843,7 +3698,7 @@
     // AUTHENTICATION & ACCESS CONTROL STATE
     // ========================================================
     let isAuthenticated = localStorage.getItem('aquasense_auth') === 'true';
-    const protectedRoutes = ['/dashboard', '/groundwater-map', '/prediction-analysis', '/recharge-analysis', '/risk-assessment'];
+    const protectedRoutes = ['/dashboard', '/groundwater-map', '/prediction-analysis', '/recharge-analysis', '/risk-assessment', '/reliability', '/monitoring-priority'];
 
     function showAuthToast(msg) {
       const toast = document.getElementById('auth-toast');
@@ -2869,7 +3724,9 @@
             '/groundwater-map': 'Groundwater Map',
             '/prediction-analysis': 'Prediction Analysis',
             '/recharge-analysis': 'Recharge Analysis',
-            '/risk-assessment': 'Risk Assessment'
+            '/risk-assessment': 'Risk Assessment',
+            '/reliability': 'Reliability',
+            '/monitoring-priority': 'Priority Triage'
           };
           destName.textContent = names[targetRoute] || targetRoute;
           banner.classList.remove('hidden');
@@ -2937,6 +3794,10 @@
         initDashboardChart();
       } else if (currentPage === '/prediction-analysis' && typeof initPredictionChart === 'function') {
         initPredictionChart();
+      } else if (currentPage === '/reliability' && reliabilityState && reliabilityState.lastData) {
+        renderReliabilityCharts(reliabilityState.lastData);
+      } else if (currentPage === '/monitoring-priority' && monitoringState && monitoringState.lastData) {
+        renderMonitoringCharts(monitoringState.lastData);
       }
 
       // If map is active, re-apply filter buttons styling
@@ -2999,17 +3860,17 @@
       // Brand Elements: Adaptive styling
       if (brandEmblem && brandTitle && brandAi && brandSub) {
         if (isLight) {
-          brandEmblem.className = 'w-10 h-10 rounded-full bg-slate-100 border border-sky-400/60 shadow-[0_0_15px_rgba(2,132,199,0.2)] flex items-center justify-center p-2 shrink-0 transition-all';
+          brandEmblem.className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-100 border border-sky-400/60 shadow-[0_0_15px_rgba(2,132,199,0.2)] flex items-center justify-center p-1.5 shrink-0 transition-all';
           if (brandIcon) brandIcon.setAttribute('stroke', '#0284c7');
-          brandTitle.className = 'text-xl sm:text-2xl font-black tracking-tight text-slate-900 transition-colors';
-          brandAi.className = 'text-xl sm:text-2xl font-black tracking-tight text-[#0284c7] transition-colors';
-          brandSub.className = 'text-[11px] font-sans font-medium text-slate-500 tracking-wider mt-1 leading-none transition-colors';
+          brandTitle.className = 'text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-slate-900 transition-colors';
+          brandAi.className = 'text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-[#0284c7] transition-colors';
+          brandSub.className = 'hidden sm:block text-[10px] 2xl:text-[11px] font-sans font-medium text-slate-500 tracking-wider mt-0.5 leading-none transition-colors';
         } else {
-          brandEmblem.className = 'w-10 h-10 rounded-full bg-slate-950/80 border border-cyan-400/60 shadow-[0_0_15px_rgba(0,229,255,0.45)] flex items-center justify-center p-2 shrink-0 transition-all';
+          brandEmblem.className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-950/80 border border-cyan-400/60 shadow-[0_0_15px_rgba(0,229,255,0.45)] flex items-center justify-center p-1.5 shrink-0 transition-all';
           if (brandIcon) brandIcon.setAttribute('stroke', '#00e5ff');
-          brandTitle.className = 'text-xl sm:text-2xl font-black tracking-tight text-white transition-colors';
-          brandAi.className = 'text-xl sm:text-2xl font-black tracking-tight text-[#00e5ff] transition-colors';
-          brandSub.className = 'text-[11px] font-sans font-medium text-slate-400 tracking-wider mt-1 leading-none transition-colors';
+          brandTitle.className = 'text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-white transition-colors';
+          brandAi.className = 'text-base sm:text-xl 2xl:text-2xl font-black tracking-tight text-[#00e5ff] transition-colors';
+          brandSub.className = 'hidden sm:block text-[10px] 2xl:text-[11px] font-sans font-medium text-slate-400 tracking-wider mt-0.5 leading-none transition-colors';
         }
       }
 
@@ -3034,31 +3895,33 @@
           : 'xl:hidden p-2 text-slate-300 hover:text-white rounded-lg hover:bg-slate-800/60 transition-colors';
       }
 
-      // Complete navigation: ALL 6 navigation links are ALWAYS visible (logged-in or logged-out)
+      // Complete navigation: ALL 7 navigation links are ALWAYS visible (logged-in or logged-out)
       const allNavItems = [
         { route: '/', label: 'Home' },
         { route: '/dashboard', label: 'Dashboard' },
         { route: '/groundwater-map', label: 'Groundwater Map' },
         { route: '/prediction-analysis', label: 'Prediction Analysis' },
         { route: '/recharge-analysis', label: 'Recharge Analysis' },
-        { route: '/risk-assessment', label: 'Risk Assessment' }
+        { route: '/risk-assessment', label: 'Risk Assessment' },
+        { route: '/reliability', label: 'Reliability' },
+        { route: '/monitoring-priority', label: 'Priority Triage' }
       ];
 
       // Desktop Nav Links
       if (navContainer) {
-        navContainer.className = 'hidden xl:flex items-center justify-start flex-1 ml-4 2xl:ml-6 space-x-3 2xl:space-x-5 text-[13px] 2xl:text-sm font-medium whitespace-nowrap';
+        navContainer.className = 'hidden xl:flex items-center justify-start flex-1 min-w-0 ml-2 space-x-0.5 xl:space-x-1 2xl:space-x-1.5 text-[11px] 2xl:text-[12px] font-medium whitespace-nowrap';
 
         navContainer.innerHTML = allNavItems.map(item => {
           const isActive = currentPage === item.route;
           let activeClass;
           if (isLight) {
             activeClass = isActive
-              ? 'hero-nav-active-light px-2.5 2xl:px-3 py-1 font-bold whitespace-nowrap flex-shrink-0 transition-all text-sky-600'
-              : 'text-slate-600 hover:text-sky-600 px-2.5 2xl:px-3 py-1 whitespace-nowrap flex-shrink-0 transition-colors cursor-pointer';
+              ? 'hero-nav-active-light px-1.5 py-1 font-bold whitespace-nowrap flex-shrink-0 transition-all text-sky-600'
+              : 'text-slate-600 hover:text-sky-600 px-1.5 py-1 whitespace-nowrap flex-shrink-0 transition-colors cursor-pointer';
           } else {
             activeClass = isActive
-              ? 'hero-nav-active px-2.5 2xl:px-3 py-1 font-bold whitespace-nowrap flex-shrink-0 transition-all'
-              : 'text-slate-300 hover:text-[#00e5ff] px-2.5 2xl:px-3 py-1 whitespace-nowrap flex-shrink-0 transition-colors cursor-pointer';
+              ? 'hero-nav-active px-1.5 py-1 font-bold whitespace-nowrap flex-shrink-0 transition-all'
+              : 'text-slate-300 hover:text-[#00e5ff] px-1.5 py-1 whitespace-nowrap flex-shrink-0 transition-colors cursor-pointer';
           }
           return `<button onclick="navigate('${item.route}')" class="${activeClass}">${item.label}</button>`;
         }).join('');
@@ -3068,14 +3931,14 @@
       if (authContainer) {
         if (isAuthenticated) {
           authContainer.innerHTML = `
-            <div class="hidden md:flex items-center space-x-2 px-3 py-1.5 rounded-full ${
+            <div class="hidden lg:flex items-center space-x-1.5 px-2.5 py-1 rounded-full ${
               isLight ? 'bg-slate-100 border border-slate-300 text-slate-700' : 'bg-slate-900/90 border border-slate-700/80 text-slate-300'
             } text-xs shrink-0">
               <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
               <span class="font-mono text-[11px] ${isLight ? 'text-sky-700' : 'text-cyan-300'} font-semibold">Analyst</span>
             </div>
             <button onclick="handleLogout()"
-              class="${isLight ? 'px-4 py-2 rounded-full font-bold text-xs tracking-wide flex items-center space-x-1.5 cursor-pointer shrink-0 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 transition-all' : 'hero-btn-secondary px-4 py-2 rounded-full font-bold text-xs tracking-wide flex items-center space-x-1.5 cursor-pointer shrink-0'}">
+              class="${isLight ? 'px-2.5 sm:px-3.5 py-1.5 rounded-full font-bold text-xs tracking-wide flex items-center space-x-1 cursor-pointer shrink-0 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 transition-all' : 'hero-btn-secondary px-2.5 sm:px-3.5 py-1.5 rounded-full font-bold text-xs tracking-wide flex items-center space-x-1 cursor-pointer shrink-0'}">
               <span>Logout</span>
               <span class="text-xs leading-none">⎋</span>
             </button>
@@ -3083,7 +3946,7 @@
         } else {
           authContainer.innerHTML = `
             <button onclick="openLoginModal()"
-              class="hero-btn-primary px-5 sm:px-6 py-2 rounded-full font-bold text-xs sm:text-sm tracking-wide flex items-center space-x-2 cursor-pointer shadow-lg shrink-0">
+              class="hero-btn-primary px-3 sm:px-5 py-1.5 sm:py-2 rounded-full font-bold text-xs sm:text-sm tracking-wide flex items-center space-x-1.5 cursor-pointer shadow-lg shrink-0">
               <span>Login</span>
               <span class="text-sm sm:text-base leading-none">→</span>
             </button>
@@ -3160,6 +4023,17 @@
         return;
       }
 
+      // Clean up active Reliability or Monitoring requests when navigating away
+      if (currentPage === '/reliability' && route !== '/reliability' && typeof abortReliabilityRequest === 'function') {
+        abortReliabilityRequest();
+      }
+      if (currentPage === '/monitoring-priority' && route !== '/monitoring-priority' && typeof abortMonitoringRequest === 'function') {
+        abortMonitoringRequest();
+      }
+      if (currentPage === '/groundwater-map' && route !== '/groundwater-map' && typeof abortGisPriorityRequest === 'function') {
+        abortGisPriorityRequest();
+      }
+
       currentPage = route;
       window.location.hash = route === '/' ? '#/' : `#${route}`;
 
@@ -3188,6 +4062,10 @@
         setTimeout(initFullMap, 50);
       } else if (currentPage === '/prediction-analysis') {
         setTimeout(initPredictionChart, 50);
+      } else if (currentPage === '/reliability') {
+        setTimeout(loadReliabilityDashboard, 30);
+      } else if (currentPage === '/monitoring-priority') {
+        setTimeout(loadMonitoringPriorityDashboard, 30);
       }
     }
 
@@ -3589,6 +4467,12 @@
 
       markersLayer = L.layerGroup().addTo(fullMap);
       renderMapMarkers(allWells);
+
+      // Dedicated independent layer for AquaSense Priority Selection GIS overlay (OFF by default)
+      priorityOverlayLayer = L.layerGroup().addTo(fullMap);
+      if (typeof gisPriorityState !== 'undefined' && gisPriorityState.enabled) {
+        refreshGisPriorityOverlay();
+      }
     }
 
     function renderMapMarkers(wells) {
@@ -3669,6 +4553,19 @@
     }
 
     // Data Explorer Rendering & CSV Export
+    function openExplorerModal() {
+      const modal = document.getElementById('explorer-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      renderExplorerTable(explorerObservations);
+    }
+
+    function closeExplorerModal() {
+      const modal = document.getElementById('explorer-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+    }
+
     function renderExplorerTable(records) {
       const tbody = document.getElementById('explorer-table-body');
       if (!tbody) return;
@@ -3788,6 +4685,9 @@
             if (markersLayer) {
               renderMapMarkers(allWells);
             }
+            if (typeof gisPriorityState !== 'undefined' && gisPriorityState.enabled && priorityOverlayLayer) {
+              renderPriorityOverlayMarkers();
+            }
 
             // Update well panel and initial prediction
             const initialWell = allWells.find(w => w.riskCategory === 'Critical') || allWells[0];
@@ -3851,6 +4751,1658 @@
     function toggleMobileMenu() {
       const menu = document.getElementById('master-mobile-menu');
       if (menu) menu.classList.toggle('hidden');
+    }
+
+    // ========================================================
+    // MODULE A: RELIABILITY DASHBOARD INTEGRATION (#/reliability)
+    // ========================================================
+    const relChartRegistry = { picp: null, mpiw: null, cohort: null };
+    const reliabilityState = {
+      controller: null,
+      timeoutId: null,
+      requestSeq: 0,
+      lastData: null
+    };
+
+    function escapeHtml(val) {
+      if (val === null || val === undefined) return '';
+      return String(val)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function abortReliabilityRequest() {
+      if (reliabilityState.timeoutId) {
+        clearTimeout(reliabilityState.timeoutId);
+        reliabilityState.timeoutId = null;
+      }
+      if (reliabilityState.controller) {
+        reliabilityState.controller.abort();
+        reliabilityState.controller = null;
+      }
+    }
+
+    function destroyReliabilityCharts() {
+      ['picp', 'mpiw', 'cohort'].forEach(key => {
+        if (relChartRegistry[key]) {
+          relChartRegistry[key].destroy();
+          relChartRegistry[key] = null;
+        }
+      });
+    }
+
+    function buildReliabilityQueryUrl(filters) {
+      if (window.location.protocol === 'file:') {
+        const err = new Error('Direct file:// origin is unsupported for API requests. Serve index.html over HTTP (e.g. Vite or FastAPI).');
+        err.code = 'UNSUPPORTED_ORIGIN';
+        throw err;
+      }
+      if (!API_BASE_URL) {
+        const err = new Error('No backend API URL is configured for this host. Set window.AQUASENSE_API_URL to connect to FastAPI.');
+        err.code = 'OFFLINE_CONFIG';
+        throw err;
+      }
+      const params = new URLSearchParams();
+      if (filters.regime) params.set('regime', filters.regime);
+      if (filters.approach) params.set('approach', filters.approach);
+      if (filters.method) params.set('method', filters.method);
+      if (filters.level) params.set('level', filters.level);
+      const qs = params.toString();
+      return qs ? `${API_BASE_URL}/api/v1/reliability?${qs}` : `${API_BASE_URL}/api/v1/reliability`;
+    }
+
+    function getReliabilityFilters() {
+      const rEl = document.getElementById('rel-filter-regime');
+      const aEl = document.getElementById('rel-filter-approach');
+      const mEl = document.getElementById('rel-filter-method');
+      const lEl = document.getElementById('rel-filter-level');
+      return {
+        regime: rEl ? rEl.value : '',
+        approach: aEl ? aEl.value : '',
+        method: mEl ? mEl.value : '',
+        level: lEl ? lEl.value : ''
+      };
+    }
+
+    function updateReliabilityFilterSummary(filters) {
+      const badge = document.getElementById('rel-active-filters-summary');
+      if (!badge) return;
+      const rTxt = filters.regime || 'All Regimes';
+      const aTxt = filters.approach || 'All Approaches';
+      const mTxt = filters.method || 'All Methods';
+      const lTxt = filters.level ? `${filters.level}% Level` : 'All Levels';
+      badge.textContent = `Filters: ${rTxt} • ${aTxt} • ${mTxt} • ${lTxt}`;
+    }
+
+    function formatFiniteNumber(val, decimals = 2) {
+      if (val === null || val === undefined || typeof val !== 'number' || !Number.isFinite(val)) {
+        return null;
+      }
+      return val.toFixed(decimals);
+    }
+
+    function formatPct(val) {
+      if (val === null || val === undefined || typeof val !== 'number' || !Number.isFinite(val)) {
+        return 'N/A — insufficient data';
+      }
+      return `${(val * 100).toFixed(2)}%`;
+    }
+
+    function formatStdPicp(row) {
+      if (row.stdPicp === null || row.stdPicp === undefined) {
+        if (Number.isFinite(row.splits) && row.splits === 1) {
+          return 'N/A (Single split)';
+        }
+        return 'N/A — insufficient data';
+      }
+      if (typeof row.stdPicp === 'number' && Number.isFinite(row.stdPicp)) {
+        return `${(row.stdPicp * 100).toFixed(2)} pp`;
+      }
+      return 'N/A — insufficient data';
+    }
+
+    function formatIntervalMetric(val, row, decimals = 2) {
+      if (val === null || val === undefined) {
+        if (row && Number.isFinite(row.nFinite) && row.nFinite === 0) {
+          return 'Unavailable (nFinite=0)';
+        }
+        return 'N/A — insufficient data';
+      }
+      if (typeof val === 'number' && Number.isFinite(val)) {
+        return val.toFixed(decimals);
+      }
+      return 'N/A — insufficient data';
+    }
+
+    function formatNInfCell(row) {
+      const nInf = Number.isFinite(row.nInf) ? row.nInf : 0;
+      if (nInf > 0) {
+        return `${nInf} <span class="text-amber-400 font-semibold" title="Infinite interval bounds present in source data">(∞ present)</span>`;
+      }
+      return `${nInf}`;
+    }
+
+    function setReliabilityBanner(mode, message) {
+      const banner = document.getElementById('rel-status-banner');
+      if (!banner) return;
+      if (mode === 'none') {
+        banner.className = 'hidden';
+        banner.innerHTML = '';
+        return;
+      }
+      if (mode === 'loading') {
+        banner.className = 'aqua-card p-4 border-l-4 border-l-sky-500 flex items-center space-x-3 text-xs text-sky-300 rel-panel-box';
+        banner.innerHTML = '';
+        const spin = document.createElement('span');
+        spin.className = 'w-4 h-4 rounded-full border-2 border-sky-400 border-t-transparent animate-spin shrink-0';
+        const txt = document.createElement('span');
+        txt.className = 'font-mono';
+        txt.textContent = message || 'Loading empirical reliability artifacts...';
+        banner.appendChild(spin);
+        banner.appendChild(txt);
+        return;
+      }
+      if (mode === 'error') {
+        banner.className = 'aqua-card p-4 border-l-4 border-l-rose-500 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs rel-panel-box';
+        banner.innerHTML = '';
+        const left = document.createElement('div');
+        left.className = 'space-y-1';
+        const title = document.createElement('div');
+        title.className = 'font-mono font-bold text-rose-400 uppercase';
+        title.textContent = 'Reliability Data Unavailable';
+        const msgEl = document.createElement('p');
+        msgEl.className = 'text-slate-300 rel-subtext';
+        msgEl.textContent = message || 'Failed to retrieve /api/v1/reliability.';
+        left.appendChild(title);
+        left.appendChild(msgEl);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'px-3 py-1.5 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 border border-rose-500/40 text-rose-300 font-mono font-bold shrink-0 cursor-pointer';
+        btn.textContent = 'Retry';
+        btn.onclick = function () { retryReliabilityFetch(); };
+        banner.appendChild(left);
+        banner.appendChild(btn);
+      }
+    }
+
+    function clearReliabilityContentOnError() {
+      reliabilityState.lastData = null;
+      destroyReliabilityCharts();
+      const wrap = document.getElementById('rel-content-container');
+      if (wrap) wrap.classList.add('hidden');
+    }
+
+    function resetReliabilityFilters() {
+      ['rel-filter-regime', 'rel-filter-approach', 'rel-filter-method', 'rel-filter-level'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      loadReliabilityDashboard();
+    }
+
+    function onReliabilityFilterChange() {
+      loadReliabilityDashboard();
+    }
+
+    function retryReliabilityFetch() {
+      loadReliabilityDashboard();
+    }
+
+    async function loadReliabilityDashboard() {
+      const filters = getReliabilityFilters();
+      updateReliabilityFilterSummary(filters);
+      abortReliabilityRequest();
+
+      const seq = ++reliabilityState.requestSeq;
+      let url = '';
+      try {
+        url = buildReliabilityQueryUrl(filters);
+      } catch (cfgErr) {
+        clearReliabilityContentOnError();
+        setReliabilityBanner('error', cfgErr.message);
+        return;
+      }
+
+      const controller = new AbortController();
+      reliabilityState.controller = controller;
+      reliabilityState.timeoutId = setTimeout(() => controller.abort(), 5000);
+
+      setReliabilityBanner('loading', 'Fetching Module A reliability summaries from backend...');
+
+      try {
+        const res = await fetch(url, { signal: controller.signal });
+        if (seq !== reliabilityState.requestSeq) return;
+
+        if (!res.ok) {
+          let detailText = `Backend returned HTTP ${res.status}.`;
+          try {
+            const errBody = await res.json();
+            if (errBody && typeof errBody.detail === 'string') {
+              detailText = `HTTP ${res.status}: ${errBody.detail}`;
+            } else if (errBody && Array.isArray(errBody.detail) && errBody.detail.length > 0) {
+              detailText = `HTTP ${res.status}: Invalid filter parameter.`;
+            }
+          } catch (_) {}
+          clearReliabilityContentOnError();
+          setReliabilityBanner('error', detailText);
+          return;
+        }
+
+        const data = await res.json();
+        if (seq !== reliabilityState.requestSeq) return;
+
+        if (!data || !Array.isArray(data.regimeSummary) || !Array.isArray(data.warmColdSummary) || !Array.isArray(data.conditioningGroups) || !Array.isArray(data.limitations)) {
+          clearReliabilityContentOnError();
+          setReliabilityBanner('error', 'Received malformed response schema from /api/v1/reliability.');
+          return;
+        }
+
+        reliabilityState.lastData = data;
+        setReliabilityBanner('none');
+        const wrap = document.getElementById('rel-content-container');
+        if (wrap) wrap.classList.remove('hidden');
+        renderReliabilityDashboard(data);
+      } catch (err) {
+        if (seq !== reliabilityState.requestSeq) return;
+        if (err && err.name === 'AbortError') {
+          clearReliabilityContentOnError();
+          setReliabilityBanner('error', 'Request timed out or was cancelled while querying /api/v1/reliability.');
+          return;
+        }
+        clearReliabilityContentOnError();
+        setReliabilityBanner('error', 'Unable to connect to the backend API for /api/v1/reliability. Verify FastAPI is running and retry.');
+      } finally {
+        if (seq === reliabilityState.requestSeq) {
+          if (reliabilityState.timeoutId) {
+            clearTimeout(reliabilityState.timeoutId);
+            reliabilityState.timeoutId = null;
+          }
+          reliabilityState.controller = null;
+        }
+      }
+    }
+
+    function renderReliabilityDashboard(data) {
+      const disclaimerEl = document.getElementById('rel-disclaimer-text');
+      if (disclaimerEl && data.disclaimer) {
+        disclaimerEl.textContent = data.disclaimer;
+      }
+
+      const thrEl = document.getElementById('rel-thresholds-note');
+      if (thrEl && data.thresholds) {
+        const pref = data.thresholds.preferred || '>=50 rows and >=25 wells';
+        const acc = data.thresholds.acceptable || '>=30 rows and >=15 wells';
+        thrEl.textContent = `Staleness & observation-history bins (Preferred: ${pref}; Acceptable: ${acc}).`;
+      }
+
+      renderRegimeSummaryTable(data.regimeSummary);
+      renderWarmColdTable(data.warmColdSummary);
+      renderConditioningGroupsPanel(data);
+      renderLimitationsPanel(data.limitations);
+      renderReliabilityCharts(data);
+    }
+
+    function renderRegimeSummaryTable(rows) {
+      const badge = document.getElementById('rel-regime-count-badge');
+      const emptyEl = document.getElementById('rel-regime-empty');
+      const chartsGrid = document.getElementById('rel-regime-charts-grid');
+      const tbody = document.getElementById('rel-regime-table-body');
+      if (badge) badge.textContent = `${rows.length} configuration${rows.length === 1 ? '' : 's'}`;
+      if (!tbody) return;
+
+      if (rows.length === 0) {
+        if (emptyEl) emptyEl.classList.remove('hidden');
+        if (chartsGrid) chartsGrid.classList.add('hidden');
+        tbody.innerHTML = '';
+        return;
+      }
+      if (emptyEl) emptyEl.classList.add('hidden');
+      if (chartsGrid) chartsGrid.classList.remove('hidden');
+
+      tbody.innerHTML = rows.map(row => {
+        const covDiff = formatFiniteNumber(row.coverageDiffPp, 2);
+        const covDiffStr = covDiff !== null ? `${Number(covDiff) > 0 ? '+' : ''}${covDiff}` : 'N/A — insufficient data';
+        const minP = formatFiniteNumber(row.minPicp !== null && row.minPicp !== undefined ? row.minPicp * 100 : null, 1);
+        const maxP = formatFiniteNumber(row.maxPicp !== null && row.maxPicp !== undefined ? row.maxPicp * 100 : null, 1);
+        const minMaxStr = (minP !== null && maxP !== null) ? `${minP}%–${maxP}%` : 'N/A — insufficient data';
+        const nomStr = formatPct(row.nominal);
+        const picpStr = formatPct(row.picp);
+        const mpiwStr = escapeHtml(formatIntervalMetric(row.mpiw, row, 2));
+        const stdStr = escapeHtml(formatStdPicp(row));
+        return `
+          <tr class="border-b border-slate-800/60 hover:bg-slate-800/40 transition-colors">
+            <td class="py-2.5 px-3 font-semibold text-white">${escapeHtml(row.regime)}</td>
+            <td class="py-2.5 px-3 text-cyan-400 font-bold">${escapeHtml(row.approach)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.method)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.level)}%</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.wells) ? row.wells : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.n) ? row.n : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.nFinite) ? row.nFinite : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${formatNInfCell(row)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(nomStr)}</td>
+            <td class="py-2.5 px-3 font-bold text-white">${escapeHtml(picpStr)}</td>
+            <td class="py-2.5 px-3 ${Number(covDiff) < 0 ? 'text-rose-400' : 'text-emerald-400'}">${escapeHtml(covDiffStr)}</td>
+            <td class="py-2.5 px-3 text-slate-200">${mpiwStr}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.splits) ? row.splits : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(minMaxStr)}</td>
+            <td class="py-2.5 px-3 text-slate-400">${stdStr}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderWarmColdTable(rows) {
+      const badge = document.getElementById('rel-cohort-count-badge');
+      const emptyEl = document.getElementById('rel-cohort-empty');
+      const chartWrap = document.getElementById('rel-cohort-chart-wrap');
+      const tbody = document.getElementById('rel-cohort-table-body');
+      if (badge) badge.textContent = `${rows.length} cohort row${rows.length === 1 ? '' : 's'}`;
+      if (!tbody) return;
+
+      if (rows.length === 0) {
+        if (emptyEl) emptyEl.classList.remove('hidden');
+        if (chartWrap) chartWrap.classList.add('hidden');
+        tbody.innerHTML = '';
+        return;
+      }
+      if (emptyEl) emptyEl.classList.add('hidden');
+      if (chartWrap) chartWrap.classList.remove('hidden');
+
+      tbody.innerHTML = rows.map(row => {
+        const isCold = row.cohort === 'Cold_Start';
+        const mpiwStr = escapeHtml(formatIntervalMetric(row.mpiw, row, 2));
+        const misStr = escapeHtml(formatIntervalMetric(row.meanIntervalScore, row, 2));
+        return `
+          <tr class="border-b border-slate-800/60 hover:bg-slate-800/40 transition-colors">
+            <td class="py-2.5 px-3">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold ${isCold ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30' : 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'}">${escapeHtml(row.cohort)}</span>
+            </td>
+            <td class="py-2.5 px-3 text-white font-semibold">${escapeHtml(row.regime)}</td>
+            <td class="py-2.5 px-3 text-cyan-400 font-bold">${escapeHtml(row.approach)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.method)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.level)}%</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.wells) ? row.wells : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.n) ? row.n : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.nFinite) ? row.nFinite : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${formatNInfCell(row)}</td>
+            <td class="py-2.5 px-3 font-bold text-white">${escapeHtml(formatPct(row.picp))}</td>
+            <td class="py-2.5 px-3 text-slate-200">${mpiwStr}</td>
+            <td class="py-2.5 px-3 text-slate-300">${misStr}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderConditioningGroupsPanel(data) {
+      const rows = data.conditioningGroups || [];
+      const badge = document.getElementById('rel-groups-count-badge');
+      const a0Notice = document.getElementById('rel-groups-a0-notice');
+      const emptyEl = document.getElementById('rel-groups-empty');
+      const tableWrap = document.getElementById('rel-groups-table-wrap');
+      const tbody = document.getElementById('rel-groups-table-body');
+      const approach = data.filtersApplied ? data.filtersApplied.approach : getReliabilityFilters().approach;
+
+      if (badge) badge.textContent = `${rows.length} group row${rows.length === 1 ? '' : 's'}`;
+      if (!tbody) return;
+
+      if (approach === 'A0' && rows.length === 0) {
+        if (a0Notice) a0Notice.classList.remove('hidden');
+        if (emptyEl) emptyEl.classList.add('hidden');
+        if (tableWrap) tableWrap.classList.add('hidden');
+        tbody.innerHTML = '';
+        return;
+      }
+      if (a0Notice) a0Notice.classList.add('hidden');
+
+      if (rows.length === 0) {
+        if (emptyEl) emptyEl.classList.remove('hidden');
+        if (tableWrap) tableWrap.classList.add('hidden');
+        tbody.innerHTML = '';
+        return;
+      }
+      if (emptyEl) emptyEl.classList.add('hidden');
+      if (tableWrap) tableWrap.classList.remove('hidden');
+
+      tbody.innerHTML = rows.map(row => {
+        const covDiff = formatFiniteNumber(row.coverageDiffPp, 2);
+        const covDiffStr = covDiff !== null ? `${Number(covDiff) > 0 ? '+' : ''}${covDiff}` : 'N/A — insufficient data';
+        const mpiwStr = escapeHtml(formatIntervalMetric(row.mpiw, row, 2));
+        const nVal = Number.isFinite(row.n) ? row.n : 0;
+        const wVal = Number.isFinite(row.wells) ? row.wells : 0;
+        let sampleBadge = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">Below Acceptable (&lt;30n or &lt;15w)</span>';
+        if (nVal >= 50 && wVal >= 25) {
+          sampleBadge = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Preferred (&ge;50n, &ge;25w)</span>';
+        } else if (nVal >= 30 && wVal >= 15) {
+          sampleBadge = '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-sky-500/20 text-sky-300 border border-sky-500/30">Acceptable (&ge;30n, &ge;15w)</span>';
+        }
+
+        return `
+          <tr class="border-b border-slate-800/60 hover:bg-slate-800/40 transition-colors">
+            <td class="py-2.5 px-3 font-semibold text-white">${escapeHtml(row.group)}</td>
+            <td class="py-2.5 px-3 text-cyan-400 font-bold">${escapeHtml(row.approach)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.method)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.level)}%</td>
+            <td class="py-2.5 px-3 text-slate-300">${escapeHtml(row.regime)}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.wells) ? row.wells : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.n) ? row.n : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${Number.isFinite(row.nFinite) ? row.nFinite : 'N/A'}</td>
+            <td class="py-2.5 px-3 text-slate-300">${formatNInfCell(row)}</td>
+            <td class="py-2.5 px-3 font-bold text-white">${escapeHtml(formatPct(row.picp))}</td>
+            <td class="py-2.5 px-3 text-slate-200">${mpiwStr}</td>
+            <td class="py-2.5 px-3 ${Number(covDiff) < 0 ? 'text-rose-400' : 'text-emerald-400'}">${escapeHtml(covDiffStr)}</td>
+            <td class="py-2.5 px-3">${sampleBadge}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderLimitationsPanel(limitations) {
+      const container = document.getElementById('rel-limitations-list');
+      if (!container) return;
+      if (!limitations || limitations.length === 0) {
+        container.innerHTML = '<div class="text-xs text-slate-400 rel-subtext">No limitations returned by API.</div>';
+        return;
+      }
+      container.innerHTML = limitations.map(item => `
+        <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-1.5 rel-panel-box">
+          <span class="inline-block px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30">${escapeHtml(item.category)}</span>
+          <p class="text-xs text-slate-300 rel-subtext leading-relaxed">${escapeHtml(item.limitation)}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderReliabilityCharts(data) {
+      destroyReliabilityCharts();
+      if (typeof Chart === 'undefined') return;
+
+      const isLight = document.documentElement.classList.contains('light');
+      const gridColor = isLight ? 'rgba(0, 0, 0, 0.06)' : 'rgba(255, 255, 255, 0.06)';
+      const tickColor = isLight ? '#64748b' : '#94a3b8';
+      const legendColor = isLight ? '#0f172a' : '#e2e8f0';
+      Chart.defaults.color = tickColor;
+
+      const regimeRows = data.regimeSummary || [];
+      if (regimeRows.length > 0) {
+        const labels = regimeRows.map(r => `${r.regime.replace('_Grouped_Well', '')} • ${r.approach} ${r.method} (${r.level}%)`);
+        const picpData = regimeRows.map(r => (typeof r.picp === 'number' && Number.isFinite(r.picp)) ? Number((r.picp * 100).toFixed(2)) : null);
+        const nominalData = regimeRows.map(r => (typeof r.nominal === 'number' && Number.isFinite(r.nominal)) ? Number((r.nominal * 100).toFixed(2)) : null);
+        const mpiwData = regimeRows.map(r => (typeof r.mpiw === 'number' && Number.isFinite(r.mpiw)) ? Number(r.mpiw.toFixed(2)) : null);
+        const regimeChartWidth = labels.length > 20 ? `${Math.max(600, labels.length * 26)}px` : '100%';
+        const xTicksLimit = labels.length > 20 ? Math.min(labels.length, 48) : labels.length;
+
+        const picpInner = document.getElementById('relPicpChartInner');
+        if (picpInner) picpInner.style.width = regimeChartWidth;
+        const mpiwInner = document.getElementById('relMpiwChartInner');
+        if (mpiwInner) mpiwInner.style.width = regimeChartWidth;
+
+        const picpCtx = document.getElementById('relPicpChart');
+        if (picpCtx) {
+          relChartRegistry.picp = new Chart(picpCtx, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [
+                {
+                  type: 'bar',
+                  label: 'Empirical PICP (%)',
+                  data: picpData,
+                  backgroundColor: isLight ? 'rgba(2, 132, 199, 0.72)' : 'rgba(0, 229, 255, 0.72)',
+                  borderColor: isLight ? '#0284c7' : '#00e5ff',
+                  borderWidth: 1,
+                  order: 2
+                },
+                {
+                  type: 'line',
+                  label: 'Nominal Coverage Target (%)',
+                  data: nominalData,
+                  borderColor: isLight ? '#d97706' : '#f59e0b',
+                  borderDash: [6, 4],
+                  borderWidth: 2,
+                  pointRadius: 2,
+                  fill: false,
+                  order: 1
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              interaction: { mode: 'index', intersect: false },
+              plugins: {
+                legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+                tooltip: {
+                  callbacks: {
+                    label: ctx => `${ctx.dataset.label}: ${ctx.raw === null ? 'N/A' : ctx.raw + '%'}`
+                  }
+                }
+              },
+              scales: {
+                y: { min: 0, max: 105, title: { display: true, text: 'Coverage (%)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+                x: { grid: { display: false }, ticks: { color: tickColor, maxRotation: 45, autoSkip: labels.length > 24, maxTicksLimit: xTicksLimit, font: { size: 10 } } }
+              }
+            }
+          });
+        }
+
+        const mpiwCtx = document.getElementById('relMpiwChart');
+        if (mpiwCtx) {
+          relChartRegistry.mpiw = new Chart(mpiwCtx, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [
+                {
+                  label: 'MPIW (ft)',
+                  data: mpiwData,
+                  backgroundColor: isLight ? 'rgba(124, 58, 237, 0.72)' : 'rgba(168, 85, 247, 0.72)',
+                  borderColor: isLight ? '#7c3aed' : '#a855f7',
+                  borderWidth: 1
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              interaction: { mode: 'index', intersect: false },
+              plugins: {
+                legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+                tooltip: {
+                  callbacks: {
+                    label: (ctx) => {
+                      const row = regimeRows[ctx.dataIndex];
+                      if (ctx.raw === null) return `MPIW: ${formatIntervalMetric(null, row)}`;
+                      return `MPIW: ${ctx.raw} ft`;
+                    }
+                  }
+                }
+              },
+              scales: {
+                y: { beginAtZero: true, title: { display: true, text: 'Width (ft)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+                x: { grid: { display: false }, ticks: { color: tickColor, maxRotation: 45, autoSkip: labels.length > 24, maxTicksLimit: xTicksLimit, font: { size: 10 } } }
+              }
+            }
+          });
+        }
+      }
+
+      const wcRows = data.warmColdSummary || [];
+      const cohortCtx = document.getElementById('relCohortChart');
+      if (cohortCtx && wcRows.length > 0) {
+        const pairKeys = [];
+        const pairMap = {};
+        wcRows.forEach(r => {
+          const k = `${r.regime.replace('_Grouped_Well', '')} • ${r.approach} ${r.method} (${r.level}%)`;
+          if (!pairMap[k]) {
+            pairMap[k] = { Cold_Start: null, Warm_Start: null };
+            pairKeys.push(k);
+          }
+          if (typeof r.picp === 'number' && Number.isFinite(r.picp)) {
+            pairMap[k][r.cohort] = Number((r.picp * 100).toFixed(2));
+          }
+        });
+        const cohortChartWidth = pairKeys.length > 20 ? `${Math.max(600, pairKeys.length * 26)}px` : '100%';
+        const cohortTicksLimit = pairKeys.length > 20 ? Math.min(pairKeys.length, 48) : pairKeys.length;
+        const cohortInner = document.getElementById('relCohortChartInner');
+        if (cohortInner) cohortInner.style.width = cohortChartWidth;
+
+        relChartRegistry.cohort = new Chart(cohortCtx, {
+          type: 'bar',
+          data: {
+            labels: pairKeys,
+            datasets: [
+              {
+                label: 'Cold_Start PICP (%)',
+                data: pairKeys.map(k => pairMap[k].Cold_Start),
+                backgroundColor: isLight ? 'rgba(217, 119, 6, 0.75)' : 'rgba(245, 158, 11, 0.75)',
+                borderColor: '#f59e0b',
+                borderWidth: 1
+              },
+              {
+                label: 'Warm_Start PICP (%)',
+                data: pairKeys.map(k => pairMap[k].Warm_Start),
+                backgroundColor: isLight ? 'rgba(5, 150, 105, 0.75)' : 'rgba(16, 185, 129, 0.75)',
+                borderColor: '#10b981',
+                borderWidth: 1
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+              tooltip: {
+                callbacks: {
+                  label: ctx => `${ctx.dataset.label}: ${ctx.raw === null ? 'N/A — insufficient data' : ctx.raw + '%'}`
+                }
+              }
+            },
+            scales: {
+              y: { min: 0, max: 105, title: { display: true, text: 'Cohort PICP (%)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+              x: { grid: { display: false }, ticks: { color: tickColor, maxRotation: 45, autoSkip: pairKeys.length > 24, maxTicksLimit: cohortTicksLimit, font: { size: 10 } } }
+            }
+          }
+        });
+      }
+    }
+
+    // ========================================================
+    // MODULE B: MONITORING PRIORITY DASHBOARD (GET /api/v1/monitoring-priority)
+    // ========================================================
+    const monitoringState = {
+      controller: null,
+      timeoutId: null,
+      requestSeq: 0,
+      lastData: null,
+      loadedRows: [],
+      seenRowKeys: new Set(),
+      budgetViewMode: 'byRegime',
+      lastQuery: null
+    };
+
+    const monChartRegistry = {
+      component: null,
+      evaluability: null,
+      capture: null
+    };
+
+    function abortMonitoringRequest() {
+      if (monitoringState.timeoutId) {
+        clearTimeout(monitoringState.timeoutId);
+        monitoringState.timeoutId = null;
+      }
+      if (monitoringState.controller) {
+        monitoringState.controller.abort();
+        monitoringState.controller = null;
+      }
+    }
+
+    function destroyMonitoringCharts() {
+      ['component', 'evaluability', 'capture'].forEach(key => {
+        if (monChartRegistry[key]) {
+          monChartRegistry[key].destroy();
+          monChartRegistry[key] = null;
+        }
+      });
+    }
+
+    function getMonitoringFilters(offsetOverride = 0) {
+      const dateEl = document.getElementById('mon-filter-date');
+      const regEl = document.getElementById('mon-filter-regime');
+      const budEl = document.getElementById('mon-filter-budget');
+      const wellEl = document.getElementById('mon-filter-well');
+      const limEl = document.getElementById('mon-page-limit');
+      const wellTrimmed = wellEl ? wellEl.value.trim() : '';
+      const rawLimit = limEl ? parseInt(limEl.value, 10) : 25;
+      return {
+        decision_date: dateEl ? dateEl.value : '2023-01-01',
+        regime: regEl ? regEl.value : 'Temporal_Holdout',
+        budget_k: budEl ? budEl.value : '16',
+        well_id: wellTrimmed || '',
+        limit: Number.isFinite(rawLimit) && rawLimit > 0 ? rawLimit : 25,
+        offset: Number.isFinite(offsetOverride) && offsetOverride >= 0 ? offsetOverride : 0
+      };
+    }
+
+    function buildMonitoringQueryUrl(filters) {
+      if (window.location.protocol === 'file:') {
+        const err = new Error('Direct file:// origin is unsupported for API requests. Serve index.html over HTTP (e.g. Vite or FastAPI).');
+        err.code = 'UNSUPPORTED_ORIGIN';
+        throw err;
+      }
+      if (!API_BASE_URL) {
+        const err = new Error('No backend API URL is configured for this host. Set window.AQUASENSE_API_URL to connect to FastAPI.');
+        err.code = 'OFFLINE_CONFIG';
+        throw err;
+      }
+      const params = new URLSearchParams();
+      if (filters.decision_date) params.set('decision_date', filters.decision_date);
+      if (filters.regime) params.set('regime', filters.regime);
+      if (filters.budget_k) params.set('budget_k', filters.budget_k);
+      if (filters.well_id) params.set('well_id', filters.well_id);
+      if (filters.limit !== null && filters.limit !== undefined) params.set('limit', String(filters.limit));
+      params.set('offset', String(filters.offset || 0));
+      return `${API_BASE_URL}/api/v1/monitoring-priority?${params.toString()}`;
+    }
+
+    function updateMonitoringFilterSummary(filters) {
+      const badge = document.getElementById('mon-active-filters-summary');
+      if (!badge) return;
+      const wellTxt = filters.well_id ? ` • Well: ${filters.well_id}` : '';
+      badge.textContent = `Date: ${filters.decision_date} • Regime: ${filters.regime} • Budget: K=${filters.budget_k}${wellTxt}`;
+    }
+
+    function setMonitoringBanner(mode, message) {
+      const banner = document.getElementById('mon-status-banner');
+      if (!banner) return;
+      if (mode === 'none') {
+        banner.className = 'hidden';
+        banner.innerHTML = '';
+        return;
+      }
+      if (mode === 'loading') {
+        banner.className = 'aqua-card p-4 border-l-4 border-l-sky-500 flex items-center space-x-3 text-xs text-sky-300 mon-panel-box';
+        banner.innerHTML = '';
+        const spin = document.createElement('span');
+        spin.className = 'w-4 h-4 rounded-full border-2 border-sky-400 border-t-transparent animate-spin shrink-0';
+        const txt = document.createElement('span');
+        txt.className = 'font-mono';
+        txt.textContent = message || 'Loading precomputed AquaSense_Priority_v1.0 rankings...';
+        banner.appendChild(spin);
+        banner.appendChild(txt);
+        return;
+      }
+      if (mode === 'error') {
+        banner.className = 'aqua-card p-4 border-l-4 border-l-rose-500 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs mon-panel-box';
+        banner.innerHTML = '';
+        const left = document.createElement('div');
+        left.className = 'space-y-1';
+        const title = document.createElement('div');
+        title.className = 'font-mono font-bold text-rose-400 uppercase';
+        title.textContent = 'Monitoring Priority Data Unavailable';
+        const msgEl = document.createElement('p');
+        msgEl.className = 'text-slate-300 mon-subtext';
+        msgEl.textContent = message || 'Failed to retrieve /api/v1/monitoring-priority.';
+        left.appendChild(title);
+        left.appendChild(msgEl);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = 'mon-retry-btn';
+        btn.className = 'px-3 py-1.5 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 border border-rose-500/40 text-rose-300 font-mono font-bold shrink-0 cursor-pointer';
+        btn.textContent = 'Retry';
+        btn.onclick = function () { retryMonitoringFetch(); };
+        banner.appendChild(left);
+        banner.appendChild(btn);
+      }
+    }
+
+    function clearMonitoringContentOnError() {
+      monitoringState.lastData = null;
+      monitoringState.loadedRows = [];
+      monitoringState.seenRowKeys = new Set();
+      destroyMonitoringCharts();
+      const wrap = document.getElementById('mon-content-container');
+      if (wrap) wrap.classList.add('hidden');
+    }
+
+    function resetMonitoringFilters() {
+      const dateEl = document.getElementById('mon-filter-date');
+      const regEl = document.getElementById('mon-filter-regime');
+      const budEl = document.getElementById('mon-filter-budget');
+      const wellEl = document.getElementById('mon-filter-well');
+      const limEl = document.getElementById('mon-page-limit');
+      if (dateEl) dateEl.value = '2023-01-01';
+      if (regEl) regEl.value = 'Temporal_Holdout';
+      if (budEl) budEl.value = '16';
+      if (wellEl) wellEl.value = '';
+      if (limEl) limEl.value = '25';
+      loadMonitoringPriorityDashboard({ append: false });
+    }
+
+    function onMonitoringFilterChange() {
+      loadMonitoringPriorityDashboard({ append: false });
+    }
+
+    function retryMonitoringFetch() {
+      const shouldAppend = monitoringState.lastQuery && monitoringState.lastQuery.append && monitoringState.loadedRows.length > 0;
+      loadMonitoringPriorityDashboard({ append: shouldAppend });
+    }
+
+    function loadMoreMonitoringRankings() {
+      if (!monitoringState.lastData) return;
+      loadMonitoringPriorityDashboard({ append: true });
+    }
+
+    function setMonitoringBudgetViewMode(mode) {
+      monitoringState.budgetViewMode = mode === 'overall' ? 'overall' : 'byRegime';
+      const btnReg = document.getElementById('mon-budget-mode-regime');
+      const btnAll = document.getElementById('mon-budget-mode-overall');
+      const activeCls = 'px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 cursor-pointer';
+      const inactiveCls = 'px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-800 text-slate-300 border border-slate-700 cursor-pointer mon-panel-box';
+      if (btnReg && btnAll) {
+        btnReg.className = monitoringState.budgetViewMode === 'byRegime' ? activeCls : inactiveCls;
+        btnAll.className = monitoringState.budgetViewMode === 'overall' ? activeCls : inactiveCls;
+      }
+      if (monitoringState.lastData) {
+        renderMonitoringBudgetComparison(monitoringState.lastData);
+        renderMonitoringBudgetCharts(monitoringState.lastData);
+      }
+    }
+
+    function formatMonNumber(val, decimals = 4) {
+      if (val === null || val === undefined || typeof val !== 'number' || !Number.isFinite(val)) {
+        return 'N/A';
+      }
+      return val.toFixed(decimals);
+    }
+
+    async function loadMonitoringPriorityDashboard(opts = {}) {
+      const append = Boolean(opts.append);
+      const offset = append ? monitoringState.loadedRows.length : 0;
+      const filters = getMonitoringFilters(offset);
+      monitoringState.lastQuery = { append, filters };
+      updateMonitoringFilterSummary(filters);
+      abortMonitoringRequest();
+
+      const seq = ++monitoringState.requestSeq;
+      let url = '';
+      try {
+        url = buildMonitoringQueryUrl(filters);
+      } catch (cfgErr) {
+        clearMonitoringContentOnError();
+        setMonitoringBanner('error', cfgErr.message);
+        return;
+      }
+
+      const controller = new AbortController();
+      monitoringState.controller = controller;
+      monitoringState.timeoutId = setTimeout(() => controller.abort(), 5000);
+
+      setMonitoringBanner(
+        'loading',
+        append
+          ? `Appending next rankings slice (offset=${filters.offset}) from /api/v1/monitoring-priority...`
+          : 'Fetching Module B AquaSense_Priority_v1.0 rankings from backend...'
+      );
+
+      try {
+        const res = await fetch(url, { signal: controller.signal });
+        if (seq !== monitoringState.requestSeq) return;
+
+        if (!res.ok) {
+          let detailText = `Backend returned HTTP ${res.status}.`;
+          try {
+            const errBody = await res.json();
+            if (errBody && typeof errBody.detail === 'string') {
+              detailText = `HTTP ${res.status}: ${errBody.detail}`;
+            } else if (errBody && Array.isArray(errBody.detail) && errBody.detail.length > 0) {
+              const firstMsg = errBody.detail[0]?.msg || 'Invalid parameter type or value.';
+              detailText = `HTTP ${res.status}: ${firstMsg}`;
+            }
+          } catch (_) {}
+          clearMonitoringContentOnError();
+          setMonitoringBanner('error', detailText);
+          return;
+        }
+
+        const data = await res.json();
+        if (seq !== monitoringState.requestSeq) return;
+
+        if (!data || !Array.isArray(data.rankings) || !data.budgetReferenceSummary || !Array.isArray(data.blockedStrategies)) {
+          clearMonitoringContentOnError();
+          setMonitoringBanner('error', 'Received malformed response schema from /api/v1/monitoring-priority.');
+          return;
+        }
+
+        if (!append) {
+          monitoringState.loadedRows = [];
+          monitoringState.seenRowKeys = new Set();
+        }
+        // Strictly append rows in the exact order returned by backend without deduplication drift or frontend re-sorting
+        data.rankings.forEach(row => {
+          const rowKey = `${row.rank}::${row.wellId}`;
+          if (!monitoringState.seenRowKeys.has(rowKey)) {
+            monitoringState.seenRowKeys.add(rowKey);
+            monitoringState.loadedRows.push(row);
+          }
+        });
+
+        monitoringState.lastData = data;
+        setMonitoringBanner('none');
+        const wrap = document.getElementById('mon-content-container');
+        if (wrap) wrap.classList.remove('hidden');
+        renderMonitoringPriorityDashboard(data, filters);
+      } catch (err) {
+        if (seq !== monitoringState.requestSeq) return;
+        clearMonitoringContentOnError();
+        if (err && err.name === 'AbortError') {
+          setMonitoringBanner('error', 'Request timed out or was cancelled while querying /api/v1/monitoring-priority.');
+          return;
+        }
+        setMonitoringBanner('error', 'Unable to connect to the backend API for /api/v1/monitoring-priority. Verify FastAPI is running and retry.');
+      } finally {
+        if (seq === monitoringState.requestSeq) {
+          if (monitoringState.timeoutId) {
+            clearTimeout(monitoringState.timeoutId);
+            monitoringState.timeoutId = null;
+          }
+          monitoringState.controller = null;
+        }
+      }
+    }
+
+    function renderMonitoringPriorityDashboard(data, filters) {
+      const policyBadge = document.getElementById('mon-policy-name-badge');
+      if (policyBadge && data.policyName) policyBadge.textContent = data.policyName;
+      const formulaEl = document.getElementById('mon-policy-formula');
+      if (formulaEl && data.formula) {
+        formulaEl.textContent = `Score(w, t_d) = ${data.formula}`;
+      }
+      const discEl = document.getElementById('mon-scope-disclaimer');
+      if (discEl && data.scopeDisclaimer) {
+        discEl.textContent = data.scopeDisclaimer;
+      }
+
+      // Blocked strategy notice from API
+      const blocked = Array.isArray(data.blockedStrategies) && data.blockedStrategies.length > 0
+        ? data.blockedStrategies[0]
+        : null;
+      const feasibleEl = document.getElementById('mon-blocked-feasible');
+      const blockedTxtEl = document.getElementById('mon-blocked-status-text');
+      const kpiTask19 = document.getElementById('mon-kpi-task19');
+      if (blocked) {
+        if (feasibleEl) feasibleEl.textContent = `${blocked.feasibleCombinations || '0/18'} feasible`;
+        if (blockedTxtEl) {
+          blockedTxtEl.textContent = `${blocked.status || 'BLOCKED — INSUFFICIENT DECISION-TIME INTERVAL DATA'}. ${blocked.strategy} (${blocked.task}) is excluded from comparisons and selections.`;
+        }
+        if (kpiTask19) kpiTask19.textContent = `BLOCKED (${blocked.feasibleCombinations || '0/18'})`;
+      }
+
+      // KPI Strip
+      const kpiPolicy = document.getElementById('mon-kpi-policy');
+      if (kpiPolicy) kpiPolicy.textContent = data.policyName || 'AquaSense_Priority_v1.0';
+      const kpiMeta = document.getElementById('mon-kpi-meta');
+      if (kpiMeta) kpiMeta.textContent = `${data.decisionDate} • ${data.regime}`;
+
+      const eligibleTotal = Number.isFinite(data.eligibleWellsCount) ? data.eligibleWellsCount : monitoringState.loadedRows.length;
+      const kpiElig = document.getElementById('mon-kpi-eligible');
+      if (kpiElig) kpiElig.textContent = Number.isFinite(data.eligibleWellsCount) ? `${data.eligibleWellsCount} wells` : 'N/A';
+
+      const kpiRet = document.getElementById('mon-kpi-returned');
+      if (kpiRet) {
+        kpiRet.textContent = filters.well_id
+          ? `${monitoringState.loadedRows.length} matching well`
+          : `Loaded ${monitoringState.loadedRows.length} of ${eligibleTotal} rows`;
+      }
+
+      const activeK = Number.isFinite(data.requestedBudgetK) ? data.requestedBudgetK : parseInt(filters.budget_k || '16', 10);
+      const budgetFlagKey = `selectedAtK${activeK}`;
+      const selectedInSlice = monitoringState.loadedRows.filter(r =>
+        typeof r.selectedAtRequestedBudget === 'boolean' ? r.selectedAtRequestedBudget : Boolean(r[budgetFlagKey])
+      ).length;
+
+      const kpiBudget = document.getElementById('mon-kpi-budget');
+      if (kpiBudget) kpiBudget.textContent = `K = ${activeK}`;
+      const kpiSelCnt = document.getElementById('mon-kpi-selected-count');
+      if (kpiSelCnt) kpiSelCnt.textContent = `${selectedInSlice} selected in loaded view`;
+
+      // Table Header & Rows (strictly persisted Rank ASC order)
+      const selTh = document.getElementById('mon-th-selected-budget');
+      if (selTh) selTh.textContent = `Selected (K=${activeK})`;
+
+      const rows = monitoringState.loadedRows;
+      const tbody = document.getElementById('mon-rankings-table-body');
+      const emptyBox = document.getElementById('mon-rankings-empty');
+      const tableWrap = document.getElementById('mon-rankings-table-wrap');
+
+      if (tbody) {
+        if (rows.length === 0) {
+          tbody.innerHTML = '';
+          if (emptyBox) emptyBox.classList.remove('hidden');
+          if (tableWrap) tableWrap.classList.add('hidden');
+        } else {
+          if (emptyBox) emptyBox.classList.add('hidden');
+          if (tableWrap) tableWrap.classList.remove('hidden');
+          tbody.innerHTML = rows.map(r => {
+            const isSelected = typeof r.selectedAtRequestedBudget === 'boolean'
+              ? r.selectedAtRequestedBudget
+              : Boolean(r[budgetFlagKey]);
+            const selBadge = isSelected
+              ? `<span class="px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 font-bold">SELECTED</span>`
+              : `<span class="text-slate-500">—</span>`;
+            const k16Mark = r.selectedAtK16 ? '<span class="text-emerald-400 font-bold">K16✓</span>' : '<span class="text-slate-600">—</span>';
+            const k32Mark = r.selectedAtK32 ? '<span class="text-sky-400 font-bold">K32✓</span>' : '<span class="text-slate-600">—</span>';
+            const k48Mark = r.selectedAtK48 ? '<span class="text-violet-400 font-bold">K48✓</span>' : '<span class="text-slate-600">—</span>';
+            const rowCls = isSelected
+              ? 'border-b border-slate-800/70 bg-cyan-950/20 mon-selected-row hover:bg-slate-800/40 transition-colors'
+              : 'border-b border-slate-800/70 hover:bg-slate-800/40 transition-colors';
+            return `
+              <tr class="${rowCls}">
+                <td class="py-2 px-3 font-bold text-white whitespace-nowrap">#${escapeHtml(r.rank)}</td>
+                <td class="py-2 px-3 text-cyan-300 font-semibold whitespace-nowrap">${escapeHtml(r.wellId)}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${Number.isFinite(r.stalenessDays) ? r.stalenessDays : 'N/A'}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${Number.isFinite(r.priorObsCount) ? r.priorObsCount : 'N/A'}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${formatMonNumber(r.rStale, 4)}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${formatMonNumber(r.rHistDeficit, 4)}</td>
+                <td class="py-2 px-3 font-bold text-white whitespace-nowrap">${formatMonNumber(r.priorityScore, 4)}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${selBadge}</td>
+                <td class="py-2 px-3 whitespace-nowrap">${k16Mark} / ${k32Mark} / ${k48Mark}</td>
+              </tr>
+            `;
+          }).join('');
+        }
+      }
+
+      // Pagination status & button
+      const pagStatus = document.getElementById('mon-pagination-status');
+      const pagDetail = document.getElementById('mon-pagination-detail');
+      const loadMoreBtn = document.getElementById('mon-load-more-btn');
+      if (pagStatus) {
+        pagStatus.textContent = filters.well_id
+          ? `${rows.length} matching well`
+          : `${rows.length} of ${eligibleTotal} wells`;
+      }
+      if (pagDetail) {
+        pagDetail.textContent = filters.well_id
+          ? `Showing filtered well match (${rows.length} row)`
+          : (rows.length > 0
+            ? `Showing 1–${rows.length} of ${eligibleTotal} eligible wells (persisted Rank ASC)`
+            : 'Showing 0 of 0 eligible wells');
+      }
+      if (loadMoreBtn) {
+        const canLoadMore = !filters.well_id && rows.length < eligibleTotal && data.rankings.length > 0;
+        loadMoreBtn.disabled = !canLoadMore;
+        loadMoreBtn.textContent = canLoadMore
+          ? `Load Next ${filters.limit} Wells (${eligibleTotal - rows.length} remaining)`
+          : (filters.well_id ? 'Well Filter Active' : `All ${eligibleTotal} Eligible Wells Loaded`);
+      }
+
+      renderMonitoringBudgetComparison(data);
+      renderMonitoringCharts(data);
+    }
+
+    function renderMonitoringBudgetComparison(data) {
+      const mode = monitoringState.budgetViewMode === 'overall' ? 'overall' : 'byRegime';
+      const rows = (data.budgetReferenceSummary && Array.isArray(data.budgetReferenceSummary[mode]))
+        ? data.budgetReferenceSummary[mode].filter(r => String(r.strategy) !== 'Widest_Interval')
+        : [];
+      const tbody = document.getElementById('mon-budget-table-body');
+      const emptyEl = document.getElementById('mon-budget-empty');
+      const tableWrap = document.getElementById('mon-budget-table-wrap');
+      const chartsGrid = document.getElementById('mon-budget-charts-grid');
+
+      if (rows.length === 0) {
+        if (tbody) tbody.innerHTML = '';
+        if (emptyEl) emptyEl.classList.remove('hidden');
+        if (tableWrap) tableWrap.classList.add('hidden');
+        if (chartsGrid) chartsGrid.classList.add('hidden');
+        return;
+      }
+      if (emptyEl) emptyEl.classList.add('hidden');
+      if (tableWrap) tableWrap.classList.remove('hidden');
+      if (chartsGrid) chartsGrid.classList.remove('hidden');
+
+      if (tbody) {
+        tbody.innerHTML = rows.map(r => {
+          const isAqua = String(r.strategy) === 'AquaSense_Priority';
+          const scopeTxt = r.regime ? escapeHtml(r.regime) : 'Overall (3 Regimes)';
+          return `
+            <tr class="border-b border-slate-800/70 ${isAqua ? 'bg-cyan-950/20 mon-selected-row' : ''} hover:bg-slate-800/40 transition-colors">
+              <td class="py-2 px-3 font-semibold ${isAqua ? 'text-cyan-300' : 'text-white'} whitespace-nowrap">${escapeHtml(r.strategy)}</td>
+              <td class="py-2 px-3 whitespace-nowrap">${scopeTxt}</td>
+              <td class="py-2 px-3 font-bold whitespace-nowrap">K=${escapeHtml(r.k)}</td>
+              <td class="py-2 px-3 whitespace-nowrap">${formatMonNumber(r.evaluableSelectedWells, 2)}</td>
+              <td class="py-2 px-3 font-semibold text-sky-300 whitespace-nowrap">${Number.isFinite(r.evaluabilityRatePct) ? r.evaluabilityRatePct.toFixed(2) + '%' : 'N/A'}</td>
+              <td class="py-2 px-3 whitespace-nowrap">${Number.isFinite(r.unevaluableRatePct) ? r.unevaluableRatePct.toFixed(2) + '%' : 'N/A'}</td>
+              <td class="py-2 px-3 whitespace-nowrap">${formatMonNumber(r.uniqueEventsCaptured, 2)}</td>
+              <td class="py-2 px-3 font-semibold text-emerald-300 whitespace-nowrap">${Number.isFinite(r.networkEventCaptureFractionPct) ? r.networkEventCaptureFractionPct.toFixed(2) + '%' : 'N/A'}</td>
+              <td class="py-2 px-3 whitespace-nowrap">${formatMonNumber(r.eventsPerSelectedWell, 3)}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+    }
+
+    function renderMonitoringCharts(data) {
+      destroyMonitoringCharts();
+      if (typeof Chart === 'undefined') return;
+
+      const isLight = document.documentElement.classList.contains('light');
+      const gridColor = isLight ? 'rgba(0, 0, 0, 0.06)' : 'rgba(255, 255, 255, 0.06)';
+      const tickColor = isLight ? '#64748b' : '#94a3b8';
+      const legendColor = isLight ? '#0f172a' : '#e2e8f0';
+      Chart.defaults.color = tickColor;
+
+      // 1. Score Component Stacked Bar Chart (strictly from persisted backend values, top 16 loaded rows)
+      const compWrap = document.getElementById('mon-component-chart-wrap');
+      const compEmpty = document.getElementById('mon-component-empty');
+      const compBadge = document.getElementById('mon-chart-count-badge');
+      const plotted = monitoringState.loadedRows.slice(0, 16);
+      if (compBadge) compBadge.textContent = `${plotted.length} wells plotted`;
+
+      if (plotted.length === 0) {
+        if (compWrap) compWrap.classList.add('hidden');
+        if (compEmpty) compEmpty.classList.remove('hidden');
+      } else {
+        if (compWrap) compWrap.classList.remove('hidden');
+        if (compEmpty) compEmpty.classList.add('hidden');
+        const compCtx = document.getElementById('monComponentChart');
+        if (compCtx) {
+          const labels = plotted.map(r => `#${r.rank} • ${r.wellId}`);
+          const staleContrib = plotted.map(r => Number.isFinite(r.rStale) ? Number((0.5 * r.rStale).toFixed(4)) : null);
+          const histContrib = plotted.map(r => Number.isFinite(r.rHistDeficit) ? Number((0.5 * r.rHistDeficit).toFixed(4)) : null);
+
+          monChartRegistry.component = new Chart(compCtx, {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [
+                {
+                  label: '0.5 × R_stale Contribution',
+                  data: staleContrib,
+                  backgroundColor: isLight ? 'rgba(2, 132, 199, 0.78)' : 'rgba(0, 229, 255, 0.78)',
+                  borderColor: isLight ? '#0284c7' : '#00e5ff',
+                  borderWidth: 1,
+                  stack: 'score'
+                },
+                {
+                  label: '0.5 × R_hist_deficit Contribution',
+                  data: histContrib,
+                  backgroundColor: isLight ? 'rgba(124, 58, 237, 0.78)' : 'rgba(168, 85, 247, 0.78)',
+                  borderColor: isLight ? '#7c3aed' : '#a855f7',
+                  borderWidth: 1,
+                  stack: 'score'
+                }
+              ]
+            },
+            options: {
+              indexAxis: 'y',
+              responsive: true,
+              maintainAspectRatio: false,
+              interaction: { mode: 'index', intersect: false },
+              plugins: {
+                legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+                tooltip: {
+                  callbacks: {
+                    label: (ctx) => `${ctx.dataset.label}: ${ctx.raw === null ? 'N/A' : ctx.raw.toFixed(4)}`,
+                    afterBody: (items) => {
+                      if (!items || items.length === 0) return [];
+                      const row = plotted[items[0].dataIndex];
+                      if (!row) return [];
+                      return [
+                        `Persisted Priority Score: ${formatMonNumber(row.priorityScore, 4)}`,
+                        `Staleness: ${row.stalenessDays}d | Prior Obs: ${row.priorObsCount}`
+                      ];
+                    }
+                  }
+                }
+              },
+              scales: {
+                x: { stacked: true, min: 0, max: 1.0, title: { display: true, text: 'Weighted Priority Score Contribution (Max = 1.0)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+                y: { stacked: true, grid: { display: false }, ticks: { color: tickColor, font: { family: 'JetBrains Mono', size: 10 } } }
+              }
+            }
+          });
+        }
+      }
+
+      renderMonitoringBudgetCharts(data);
+    }
+
+    function renderMonitoringBudgetCharts(data) {
+      ['evaluability', 'capture'].forEach(k => {
+        if (monChartRegistry[k]) {
+          monChartRegistry[k].destroy();
+          monChartRegistry[k] = null;
+        }
+      });
+      if (typeof Chart === 'undefined') return;
+
+      const isLight = document.documentElement.classList.contains('light');
+      const gridColor = isLight ? 'rgba(0, 0, 0, 0.06)' : 'rgba(255, 255, 255, 0.06)';
+      const tickColor = isLight ? '#64748b' : '#94a3b8';
+      const legendColor = isLight ? '#0f172a' : '#e2e8f0';
+
+      const mode = monitoringState.budgetViewMode === 'overall' ? 'overall' : 'byRegime';
+      const rows = (data.budgetReferenceSummary && Array.isArray(data.budgetReferenceSummary[mode]))
+        ? data.budgetReferenceSummary[mode].filter(r => String(r.strategy) !== 'Widest_Interval')
+        : [];
+      if (rows.length === 0) return;
+
+      const budgets = [16, 32, 48];
+      const labels = budgets.map(k => `K = ${k}`);
+      const strategies = [
+        { key: 'Random_Selection', label: 'Random_Selection', bg: isLight ? 'rgba(100, 116, 139, 0.72)' : 'rgba(148, 163, 184, 0.72)', border: '#64748b' },
+        { key: 'Stalest_First', label: 'Stalest_First', bg: isLight ? 'rgba(217, 119, 6, 0.75)' : 'rgba(245, 158, 11, 0.75)', border: '#f59e0b' },
+        { key: 'AquaSense_Priority', label: 'AquaSense_Priority', bg: isLight ? 'rgba(2, 132, 199, 0.80)' : 'rgba(0, 229, 255, 0.80)', border: isLight ? '#0284c7' : '#00e5ff' }
+      ];
+
+      const getVal = (strat, kVal, field) => {
+        const hit = rows.find(r => String(r.strategy) === strat && Number(r.k) === kVal);
+        return hit && typeof hit[field] === 'number' && Number.isFinite(hit[field]) ? Number(hit[field].toFixed(2)) : null;
+      };
+
+      const evalCtx = document.getElementById('monEvaluabilityChart');
+      if (evalCtx) {
+        monChartRegistry.evaluability = new Chart(evalCtx, {
+          type: 'bar',
+          data: {
+            labels,
+            datasets: strategies.map(s => ({
+              label: s.label,
+              data: budgets.map(k => getVal(s.key, k, 'evaluabilityRatePct')),
+              backgroundColor: s.bg,
+              borderColor: s.border,
+              borderWidth: 1
+            }))
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+              tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${ctx.raw === null ? 'N/A' : ctx.raw + '%'}` } }
+            },
+            scales: {
+              y: { beginAtZero: true, max: 100, title: { display: true, text: 'Evaluability Rate (%)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+              x: { grid: { display: false }, ticks: { color: tickColor } }
+            }
+          }
+        });
+      }
+
+      const capCtx = document.getElementById('monCaptureChart');
+      if (capCtx) {
+        monChartRegistry.capture = new Chart(capCtx, {
+          type: 'bar',
+          data: {
+            labels,
+            datasets: strategies.map(s => ({
+              label: s.label,
+              data: budgets.map(k => getVal(s.key, k, 'networkEventCaptureFractionPct')),
+              backgroundColor: s.bg,
+              borderColor: s.border,
+              borderWidth: 1
+            }))
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { labels: { color: legendColor, boxWidth: 12, font: { family: 'Inter', size: 11 } } },
+              tooltip: { callbacks: { label: ctx => `${ctx.dataset.label}: ${ctx.raw === null ? 'N/A' : ctx.raw + '%'}` } }
+            },
+            scales: {
+              y: { beginAtZero: true, max: 60, title: { display: true, text: 'Network Event Capture (%)', color: tickColor }, grid: { color: gridColor }, ticks: { color: tickColor } },
+              x: { grid: { display: false }, ticks: { color: tickColor } }
+            }
+          }
+        });
+      }
+    }
+
+    // ========================================================
+    // MODULE B GIS PRIORITY OVERLAY (INDEPENDENT LEAFLET LAYER)
+    // ========================================================
+    let priorityOverlayLayer = null;
+    const gisPriorityState = {
+      enabled: false,
+      controller: null,
+      timeoutId: null,
+      requestSeq: 0,
+      selectedItems: [],
+      skippedUnmatchedIds: [],
+      lastMeta: null,
+      lastBudgetK: 16
+    };
+
+    function abortGisPriorityRequest() {
+      if (gisPriorityState.timeoutId) {
+        clearTimeout(gisPriorityState.timeoutId);
+        gisPriorityState.timeoutId = null;
+      }
+      if (gisPriorityState.controller) {
+        gisPriorityState.controller.abort();
+        gisPriorityState.controller = null;
+      }
+    }
+
+    function getGisPriorityFilters() {
+      const dtEl = document.getElementById('gis-priority-date');
+      const regEl = document.getElementById('gis-priority-regime');
+      const budEl = document.getElementById('gis-priority-budget');
+      const kNum = budEl ? parseInt(budEl.value, 10) : 16;
+      return {
+        decision_date: dtEl ? dtEl.value : '2023-01-01',
+        regime: regEl ? regEl.value : 'Temporal_Holdout',
+        budget_k: Number.isFinite(kNum) ? kNum : 16
+      };
+    }
+
+    function setGisPriorityStatus(mode, message) {
+      const box = document.getElementById('gis-priority-status');
+      if (!box) return;
+      if (mode === 'none') {
+        box.className = 'hidden';
+        box.innerHTML = '';
+        return;
+      }
+      box.innerHTML = '';
+      if (mode === 'loading') {
+        box.className = 'p-2.5 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center gap-2 text-[11px] font-mono text-sky-300';
+        const spin = document.createElement('span');
+        spin.className = 'w-3.5 h-3.5 rounded-full border-2 border-sky-400 border-t-transparent animate-spin shrink-0';
+        const txt = document.createElement('span');
+        txt.textContent = message || 'Loading AquaSense Priority selections...';
+        box.appendChild(spin);
+        box.appendChild(txt);
+        return;
+      }
+      if (mode === 'warning' || mode === 'error') {
+        const isErr = mode === 'error';
+        box.className = isErr
+          ? 'p-2.5 rounded-lg bg-rose-500/15 border border-rose-500/40 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-rose-300'
+          : 'p-2.5 rounded-lg bg-amber-500/15 border border-amber-500/40 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-amber-300';
+        const txt = document.createElement('span');
+        txt.textContent = message;
+        box.appendChild(txt);
+        if (isErr) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.id = 'gis-priority-retry-btn';
+          btn.className = 'px-2.5 py-1 rounded bg-rose-500/25 hover:bg-rose-500/35 border border-rose-500/50 text-rose-200 font-bold cursor-pointer';
+          btn.textContent = 'Retry';
+          btn.onclick = function () { retryGisPriorityOverlay(); };
+          box.appendChild(btn);
+        }
+      }
+    }
+
+    function updateGisPriorityBadges(text, legendText) {
+      const pill = document.getElementById('gis-priority-count-badge');
+      if (pill && text) pill.textContent = text;
+      const leg = document.getElementById('gis-legend-budget-text');
+      if (leg && legendText) leg.textContent = legendText;
+    }
+
+    function toggleGisPriorityOverlay(enabled) {
+      gisPriorityState.enabled = Boolean(enabled);
+      const toggleEl = document.getElementById('gis-priority-toggle');
+      if (toggleEl && toggleEl.checked !== gisPriorityState.enabled) {
+        toggleEl.checked = gisPriorityState.enabled;
+      }
+
+      if (!gisPriorityState.enabled) {
+        abortGisPriorityRequest();
+        gisPriorityState.selectedItems = [];
+        gisPriorityState.skippedUnmatchedIds = [];
+        gisPriorityState.lastMeta = null;
+        if (priorityOverlayLayer) {
+          priorityOverlayLayer.clearLayers();
+        }
+        setGisPriorityStatus('none');
+        updateGisPriorityBadges('Overlay OFF', 'Priority Selected Marker (Overlay OFF)');
+        return;
+      }
+      refreshGisPriorityOverlay();
+    }
+
+    function onGisPriorityFilterChange() {
+      if (!gisPriorityState.enabled) {
+        const f = getGisPriorityFilters();
+        updateGisPriorityBadges(`Overlay OFF (K=${f.budget_k})`, `Priority Selected Marker (Overlay OFF • K=${f.budget_k})`);
+        return;
+      }
+      refreshGisPriorityOverlay();
+    }
+
+    function retryGisPriorityOverlay() {
+      if (!gisPriorityState.enabled) return;
+      refreshGisPriorityOverlay();
+    }
+
+    function buildGisPriorityPageUrl(filters, limit, offset) {
+      if (window.location.protocol === 'file:') {
+        const err = new Error('Direct file:// origin is unsupported for API requests. Serve index.html over HTTP.');
+        err.code = 'UNSUPPORTED_ORIGIN';
+        throw err;
+      }
+      if (!API_BASE_URL) {
+        const err = new Error('No backend API URL is configured for this host.');
+        err.code = 'OFFLINE_CONFIG';
+        throw err;
+      }
+      const params = new URLSearchParams();
+      params.set('decision_date', filters.decision_date);
+      params.set('regime', filters.regime);
+      params.set('budget_k', String(filters.budget_k));
+      params.set('limit', String(limit));
+      params.set('offset', String(offset));
+      return `${API_BASE_URL}/api/v1/monitoring-priority?${params.toString()}`;
+    }
+
+    async function refreshGisPriorityOverlay() {
+      if (!gisPriorityState.enabled) return;
+      const filters = getGisPriorityFilters();
+      abortGisPriorityRequest();
+
+      const seq = ++gisPriorityState.requestSeq;
+      const controller = new AbortController();
+      gisPriorityState.controller = controller;
+      gisPriorityState.timeoutId = setTimeout(() => controller.abort(), 5000);
+
+      if (priorityOverlayLayer) {
+        priorityOverlayLayer.clearLayers();
+      }
+      setGisPriorityStatus('loading', `Fetching K=${filters.budget_k} selected priority wells (${filters.decision_date}, ${filters.regime})...`);
+
+      const pageLimit = 200;
+      let offset = 0;
+      const allFetched = [];
+      const seenKeys = new Set();
+      let selectedRows = [];
+      let lastPage = null;
+
+      try {
+        while (true) {
+          const url = buildGisPriorityPageUrl(filters, pageLimit, offset);
+          const res = await fetch(url, { signal: controller.signal });
+          if (seq !== gisPriorityState.requestSeq || !gisPriorityState.enabled) return;
+
+          if (!res.ok) {
+            let detailText = `Backend returned HTTP ${res.status}.`;
+            try {
+              const errBody = await res.json();
+              if (errBody && typeof errBody.detail === 'string') {
+                detailText = `HTTP ${res.status}: ${errBody.detail}`;
+              } else if (errBody && Array.isArray(errBody.detail) && errBody.detail.length > 0) {
+                detailText = `HTTP ${res.status}: ${errBody.detail[0]?.msg || 'Invalid overlay parameter.'}`;
+              }
+            } catch (_) {}
+            throw new Error(detailText);
+          }
+
+          const page = await res.json();
+          if (seq !== gisPriorityState.requestSeq || !gisPriorityState.enabled) return;
+
+          if (!page || !Array.isArray(page.rankings)) {
+            throw new Error('Malformed /api/v1/monitoring-priority response received.');
+          }
+          lastPage = page;
+
+          const flagKey = `selectedAtK${filters.budget_k}`;
+          page.rankings.forEach(r => {
+            const rk = `${r.rank}::${r.wellId}`;
+            if (!seenKeys.has(rk)) {
+              seenKeys.add(rk);
+              allFetched.push(r);
+              const isSel = typeof r.selectedAtRequestedBudget === 'boolean'
+                ? r.selectedAtRequestedBudget
+                : Boolean(r[flagKey]);
+              if (isSel) {
+                selectedRows.push(r);
+              }
+            }
+          });
+
+          offset += page.rankings.length;
+          const eligibleTotal = Number.isFinite(page.eligibleWellsCount) ? page.eligibleWellsCount : allFetched.length;
+          const expectedCount = Math.min(filters.budget_k, eligibleTotal);
+
+          if (page.rankings.length === 0 || offset >= eligibleTotal || selectedRows.length >= expectedCount) {
+            break;
+          }
+        }
+
+        if (seq !== gisPriorityState.requestSeq || !gisPriorityState.enabled) return;
+
+        const eligibleTotal = lastPage && Number.isFinite(lastPage.eligibleWellsCount) ? lastPage.eligibleWellsCount : 0;
+        const expectedCount = Math.min(filters.budget_k, eligibleTotal);
+
+        gisPriorityState.selectedItems = selectedRows;
+        gisPriorityState.lastMeta = {
+          decisionDate: lastPage ? lastPage.decisionDate : filters.decision_date,
+          regime: lastPage ? lastPage.regime : filters.regime,
+          eligibleWellsCount: eligibleTotal,
+          budgetK: filters.budget_k,
+          expectedCount
+        };
+        gisPriorityState.lastBudgetK = filters.budget_k;
+
+        if (selectedRows.length !== expectedCount || eligibleTotal === 0) {
+          if (priorityOverlayLayer) priorityOverlayLayer.clearLayers();
+          updateGisPriorityBadges(
+            `Incomplete (${selectedRows.length}/${expectedCount})`,
+            `Priority Selected Marker (Incomplete: ${selectedRows.length}/${expectedCount})`
+          );
+          setGisPriorityStatus(
+            'warning',
+            eligibleTotal === 0
+              ? 'No eligible priority wells returned for this decision date and regime.'
+              : `Incomplete priority selection returned: expected ${expectedCount} selected wells for K=${filters.budget_k}, received ${selectedRows.length}.`
+          );
+          return;
+        }
+
+        renderPriorityOverlayMarkers();
+      } catch (err) {
+        if (seq !== gisPriorityState.requestSeq || !gisPriorityState.enabled) return;
+        if (priorityOverlayLayer) priorityOverlayLayer.clearLayers();
+        gisPriorityState.selectedItems = [];
+        updateGisPriorityBadges('Overlay Error', 'Priority Selected Marker (Unavailable)');
+        if (err && err.name === 'AbortError') {
+          setGisPriorityStatus('error', 'Priority overlay request timed out after 5s.');
+          return;
+        }
+        const msg = (err && err.message && err.message !== 'Failed to fetch')
+          ? err.message
+          : 'Unable to fetch priority selections from /api/v1/monitoring-priority.';
+        setGisPriorityStatus('error', msg);
+      } finally {
+        if (seq === gisPriorityState.requestSeq) {
+          if (gisPriorityState.timeoutId) {
+            clearTimeout(gisPriorityState.timeoutId);
+            gisPriorityState.timeoutId = null;
+          }
+          gisPriorityState.controller = null;
+        }
+      }
+    }
+
+    function renderPriorityOverlayMarkers() {
+      if (!priorityOverlayLayer || !gisPriorityState.enabled) return;
+      priorityOverlayLayer.clearLayers();
+
+      const items = gisPriorityState.selectedItems || [];
+      const meta = gisPriorityState.lastMeta || getGisPriorityFilters();
+      const budgetK = meta.budgetK || gisPriorityState.lastBudgetK || 16;
+
+      // Exact wellId === existingWell.id join using authoritative allWells coordinates
+      const wellLookup = new Map();
+      (Array.isArray(allWells) ? allWells : []).forEach(w => {
+        if (w && w.id !== undefined && w.id !== null) {
+          wellLookup.set(String(w.id).trim(), w);
+        }
+      });
+
+      const skippedUnmatchedIds = [];
+      const coordBuckets = new Map();
+      let renderedCount = 0;
+
+      items.forEach(item => {
+        const wid = String(item.wellId).trim();
+        const well = wellLookup.get(wid);
+        const hasValidCoords = Boolean(
+          well &&
+          typeof well.lat === 'number' && Number.isFinite(well.lat) && well.lat >= -90 && well.lat <= 90 &&
+          typeof well.lon === 'number' && Number.isFinite(well.lon) && well.lon >= -180 && well.lon <= 180
+        );
+        if (!hasValidCoords) {
+          skippedUnmatchedIds.push(wid);
+          return;
+        }
+
+        // Preserve exact coordinates in popups; add tiny deterministic radial offset only when two markers coincide on the same point
+        const coordKey = `${well.lat.toFixed(6)},${well.lon.toFixed(6)}`;
+        const dupIdx = coordBuckets.get(coordKey) || 0;
+        coordBuckets.set(coordKey, dupIdx + 1);
+        let plotLat = well.lat;
+        let plotLon = well.lon;
+        if (dupIdx > 0) {
+          const angle = (dupIdx * 2 * Math.PI) / 6;
+          plotLat += 0.0012 * Math.sin(angle);
+          plotLon += 0.0012 * Math.cos(angle);
+        }
+
+        const icon = L.divIcon({
+          className: 'gis-priority-icon-wrap',
+          iconSize: [28, 28],
+          iconAnchor: [0, 0],
+          html: `<div class="gis-priority-pin" data-priority-well="${escapeHtml(wid)}" data-priority-rank="${escapeHtml(item.rank)}">#${escapeHtml(item.rank)}</div>`
+        });
+
+        const marker = L.marker([plotLat, plotLon], {
+          icon,
+          zIndexOffset: 500 - (Number(item.rank) || 0),
+          title: `Priority Rank #${item.rank}: ${wid}`
+        });
+
+        const staleTxt = Number.isFinite(item.stalenessDays) ? `${item.stalenessDays} days` : 'N/A';
+        const priorTxt = Number.isFinite(item.priorObsCount) ? `${item.priorObsCount}` : 'N/A';
+        const scoreTxt = formatMonNumber(item.priorityScore, 4);
+        const rStaleTxt = formatMonNumber(item.rStale, 4);
+        const rHistTxt = formatMonNumber(item.rHistDeficit, 4);
+        const k16Txt = item.selectedAtK16 ? 'Yes' : 'No';
+        const k32Txt = item.selectedAtK32 ? 'Yes' : 'No';
+        const k48Txt = item.selectedAtK48 ? 'Yes' : 'No';
+
+        marker.bindPopup(`
+          <div style="font-family: 'Inter', sans-serif; font-size: 11px; padding: 4px; min-width: 215px; max-width: 260px; color: #f1f5f9;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; border-bottom:1px solid rgba(148,163,184,0.25); padding-bottom:4px;">
+              <span style="font-weight:800; color:#fde68a; font-family:'JetBrains Mono',monospace;">Rank #${escapeHtml(item.rank)}</span>
+              <span style="font-size:10px; padding:1px 6px; border-radius:4px; background:rgba(245,158,11,0.2); border:1px solid rgba(245,158,11,0.5); color:#fcd34d; font-family:'JetBrains Mono',monospace;">Budget K=${escapeHtml(budgetK)}</span>
+            </div>
+            <div style="margin-top:5px; font-family:'JetBrains Mono',monospace; font-weight:700; color:#38bdf8;">${escapeHtml(wid)}</div>
+            <div style="margin-top:4px; font-size:10px; color:#cbd5e1;">
+              <div><strong>Decision Date:</strong> ${escapeHtml(meta.decisionDate)}</div>
+              <div><strong>Regime:</strong> ${escapeHtml(meta.regime)}</div>
+              <div><strong>Priority Score:</strong> ${scoreTxt}</div>
+              <div><strong>Staleness:</strong> ${staleTxt} | <strong>Prior Obs:</strong> ${priorTxt}</div>
+              <div><strong>R_stale:</strong> ${rStaleTxt} | <strong>R_hist_deficit:</strong> ${rHistTxt}</div>
+              <div><strong>Selection:</strong> Selected at K=${escapeHtml(budgetK)} (K16: ${k16Txt}, K32: ${k32Txt}, K48: ${k48Txt})</div>
+              <div><strong>WGS84:</strong> ${well.lat.toFixed(4)}° N, ${Math.abs(well.lon).toFixed(4)}° W</div>
+            </div>
+            <div style="margin-top:6px; padding-top:4px; border-top:1px solid rgba(148,163,184,0.2); font-size:9.5px; color:#94a3b8; line-height:1.3;">
+              Retrospective monitoring-priority baseline (pre-decision inputs); not a prediction of future groundwater depletion.
+            </div>
+          </div>
+        `, { maxWidth: 280 });
+
+        priorityOverlayLayer.addLayer(marker);
+        renderedCount += 1;
+      });
+
+      gisPriorityState.skippedUnmatchedIds = skippedUnmatchedIds;
+
+      updateGisPriorityBadges(
+        `${renderedCount} of ${meta.eligibleWellsCount || items.length} selected (K=${budgetK})`,
+        `Priority Selected Marker (K=${budgetK}: ${renderedCount} shown • ${meta.decisionDate})`
+      );
+
+      if (skippedUnmatchedIds.length > 0) {
+        setGisPriorityStatus(
+          'warning',
+          `Skipped ${skippedUnmatchedIds.length} priority well(s) lacking valid map coordinate match: ${skippedUnmatchedIds.slice(0, 5).join(', ')}${skippedUnmatchedIds.length > 5 ? '...' : ''}`
+        );
+      } else {
+        setGisPriorityStatus('none');
+      }
     }
 
     // ========================================================

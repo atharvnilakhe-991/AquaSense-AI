@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-09T12:24:35.022451+00:00",
+  "backup_395_intact": true,
+  "recovered_files": [
+    {
+      "path": "docs/research_extensions/g6_integration/g6_step2a_remote_sync_audit.md",
+      "source": "Antigravity session history",
+      "sha256": "0edd19bcde321e77db6fd3b19edce20e4d51c23f055d0ee2112b9e14ae647d5d",
+      "exact_match": true
+    },
+    {
+      "path": "docs/research_extensions/g6_integration/g6_step2a_merge_readiness.md",
+      "source": "Antigravity session history",
+      "sha256": "14459ecb2cbab9e5cb211b3485491b9dcffc0ab259816397b6e162f454d2e387",
+      "exact_match": true
+    }
+  ],
+  "already_intact_step2a": [
+    {
+      "path": "docs/research_extensions/g6_integration/g6_step2a_safety_backup_manifest.json",
+      "sha256": "a2103a9190befaad51476c4759995410a888a0514e5e80effaf9acbbd861de55"
+    },
+    {
+      "path": "docs/research_extensions/g6_integration/g6_step2a_branch_comparison.csv",
+      "sha256": "7dd048fe8e14ca57374a3a2634f696aca1f123e4892db8aa297edb7fbf89477d"
+    }
+  ]
+}

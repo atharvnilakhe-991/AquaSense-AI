@@ -1,0 +1,9 @@
+Layer,Role
+A. Historical Observation,"Source groundwater observations (3,844 rows, 170 wells, 2000-04-04 to 2024-05-01)"
+B. Decision-Date,Historical decision cutoffs t_d where monitoring allocation is simulated
+C. Eligibility,Identifies wells eligible for selection at t_d (finalized in Task 15)
+D. Decision-Time Feature,"Strictly pre-t_d features (staleness, prior count, pre-t_d uncertainty)"
+E. Monitoring Strategy,"4 strategies: Random, Stalest-First, Widest-Interval, AquaSense Priority"
+F. Monitoring Budget,Capacity constraint K_d per decision date (finalized in Task 15)
+G. Historical Outcome Evaluation,"Evaluates selected wells on subsequent historical observations in (t_d, t_d + W]"
+H. Comparison & Reporting,"Regime-separated comparison under identical eligibility, dates, and budgets"

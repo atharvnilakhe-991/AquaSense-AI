@@ -1,0 +1,6 @@
+Metric,Definition
+Evaluability_Rate,Evaluable_Selected_Wells / K
+Unique_Event_Capture,"Sum of unique (CSD_ID, DateMsr) events in (t_d, t_d+365d] for selected wells"
+Network_Event_Capture_Fraction,Unique_Event_Capture / All_Unique_Events_Among_Eligible_Wells
+Events_Per_Selected_Well,Unique_Event_Capture / K
+Unevaluable_Rate,Unevaluable_Selected_Wells / K

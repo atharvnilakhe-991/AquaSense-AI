@@ -1,0 +1,16 @@
+Test,Passed
+T01_Strict_Pre_Decision_Eligibility,True
+T02_Staleness_Non_Negative,True
+T03_Descending_Staleness_Order,True
+T04_Deterministic_Tie_Break,True
+T05_Exact_K_Selected,True
+T06_No_Duplicate_Selected_In_Combo,True
+T07_All_Selected_Eligible,True
+T08_Six_Decision_Dates,True
+T09_Three_Budgets,True
+T10_Three_Regimes_Preserved,True
+T11_Nested_Budget_Consistency,True
+T12_Duplicate_Well_Date_Preserved,True
+T13_No_Future_Info_In_Ranking,True
+T14_Repeated_Execution_Identical,True
+T15_Source_Dataset_Unchanged,True

@@ -1,0 +1,9 @@
+Area,Requirement,Status,Evidence
+Architecture,Hybrid separation preserved (CSV/JSON scientific + SQLAlchemy relational),PASS,data_adapter.py + database.py
+Database,aquasense_dev.db preserved untouched (7 tables / 0 rows documented),PASS,SHA-256 2c93bb29...
+Migration,Alembic upgrade head idempotent on disposable SQLite DB,PASS,test_alembic_upgrade_on_disposable_db_and_safe_downgrade
+Schema,Unique wells.well_id & 3 FKs (ondelete=RESTRICT) enforced,PASS,test_relational_constraints_and_duplicate_well_date_preservation
+Persistence,HTTP POST/GET CRUD roundtrip + 401/422 + rollback on disposable DB,PASS,test_api_persistence_roundtrip_on_disposable_db
+PostgreSQL,URL construction & production guard (runtime not tested locally),PASS WITH LIMITATIONS,test_postgresql_env_validation_without_live_pg
+Scientific Parity,Module A/B CSV hashes + nulls + Rank ASC + Task 19 blocked,PASS,test_dashboard_api_g6.py (21/21 passed)
+Frontend,All 11 components in index.html consume /api/v1/* unchanged,PASS,index.html SHA-256 301cd4bd...

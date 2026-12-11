@@ -1,0 +1,4 @@
+Regime,Available_Period,Pre_td_Feasible_2018_2022,Pre_td_Feasible_2023,Status
+Temporal_Holdout,2023-2024 (188 rows),False,True,NOT YET FEASIBLE (for 2018-2022 t_d)
+Repeated_Grouped_Well,Pooled 2000-2024,False,False,NOT YET FEASIBLE
+Spatial_Cluster,Pooled 2000-2024,False,False,NOT YET FEASIBLE

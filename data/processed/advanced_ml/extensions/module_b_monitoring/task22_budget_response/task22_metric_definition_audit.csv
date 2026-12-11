@@ -1,0 +1,8 @@
+Metric,Numerator,Denominator,Zero_Denom
+Evaluability_Rate_Pct,Evaluable_Selected_Wells,K,"Never zero (K in {16,32,48})"
+Unevaluable_Rate_Pct,Unevaluable_Selected_Wells,K,Never zero
+Unique_Events_Captured,"Unique (CSD_ID, DateMsr) events among selected wells",None,N/A
+Network_Event_Capture_Fraction_Pct,Unique_Events_Captured,Total_Eligible_Unique_Events,NaN if zero
+Events_Per_Selected_Well,Unique_Events_Captured,K,Never zero
+Events_Per_Evaluable_Selected_Well,Unique_Events_Captured,Evaluable_Selected_Wells,NaN if 0 evaluable
+Marginal_Events_Per_Added_Slot,Events(K_high) - Events(K_low),K_high - K_low (16),Never zero

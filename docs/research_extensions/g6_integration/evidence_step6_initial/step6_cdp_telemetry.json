@@ -1,0 +1,55 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "timingsMs": {
+    "initialLoad": 1791
+  },
+  "views": {
+    "home": true,
+    "dashboardAndExplorer": {
+      "chart": true,
+      "explorerRows": 20
+    },
+    "mapAndGis": {
+      "risk": 170,
+      "priority": 16
+    },
+    "predictionAndXai": {
+      "pred": true,
+      "shap": 4
+    },
+    "recharge": true,
+    "risk": 15,
+    "reliability": 96,
+    "monitoringPriority": 25
+  },
+  "viewports": {
+    "1536_dark": {
+      "sw": 1529,
+      "iw": 1536,
+      "overflowX": false
+    },
+    "1280_light": {
+      "sw": 1273,
+      "iw": 1280,
+      "overflowX": false
+    },
+    "375_dark": {
+      "sw": 375,
+      "iw": 375,
+      "overflowX": false
+    }
+  },
+  "runtimeExceptions": [],
+  "screenshots": [
+    "step6_home_1536_dark.png",
+    "step6_dashboard_1536_dark.png",
+    "step6_map_overlay_1536_dark.png",
+    "step6_reliability_1536_dark.png",
+    "step6_priority_1536_dark.png",
+    "step6_mobile_375_dark.png"
+  ],
+  "domIds": {
+    "total": 169,
+    "unique": 169
+  }
+}

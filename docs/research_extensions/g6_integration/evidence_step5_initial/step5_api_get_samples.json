@@ -1,0 +1,72 @@
+{
+  "/api/v1/health": {
+    "status": 200,
+    "type": "dict",
+    "len": 6
+  },
+  "/api/v1/wells": {
+    "status": 200,
+    "type": "list",
+    "len": 170
+  },
+  "/api/v1/groundwater": {
+    "status": 200,
+    "type": "dict",
+    "len": 3
+  },
+  "/api/v1/predictions": {
+    "status": 200,
+    "type": "dict",
+    "len": 9
+  },
+  "/api/v1/recharge": {
+    "status": 200,
+    "type": "dict",
+    "len": 4
+  },
+  "/api/v1/risk": {
+    "status": 200,
+    "type": "dict",
+    "len": 2
+  },
+  "/api/v1/amdfe": {
+    "status": 200,
+    "type": "dict",
+    "len": 2
+  },
+  "/api/v1/xai": {
+    "status": 200,
+    "type": "dict",
+    "len": 3
+  },
+  "/api/v1/reliability": {
+    "status": 200,
+    "type": "dict",
+    "len": 8
+  },
+  "/api/v1/monitoring-priority?decision_date=2023-01-01&regime=Temporal_Holdout&budget_k=16&limit=5&offset=0": {
+    "status": 200,
+    "type": "dict",
+    "len": 15
+  },
+  "/wells/": {
+    "status": 401,
+    "type": "dict",
+    "len": 1
+  },
+  "/groundwater/": {
+    "status": 200,
+    "type": "list",
+    "len": 0
+  },
+  "/predictions/": {
+    "status": 200,
+    "type": "list",
+    "len": 0
+  },
+  "/alerts/": {
+    "status": 200,
+    "type": "list",
+    "len": 0
+  }
+}
